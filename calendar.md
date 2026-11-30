@@ -99,6 +99,10 @@ seed, or evidence published before a seed.
 
 - **TX**: Cameron County reviews three races for the statewide audits, 9 am CT (15:00 UTC). · _news ([KRGV](https://www.krgv.com/news/cameron-county-elections-department-to-review-three-races-as-part-of-first-statewide-audit/))_.
 
+### by Nov 26
+
+- **TX**: The RLA of U.S. Senate, at a 10% risk limit, reportedly supported the reported winner. · _news ([Texas Scorecard](https://texasscorecard.com/state/texas-first-risk-limiting-audit-supports-talarico-win/))_. The Secretary of State's advisory says results are posted on its website within three days of the audit's completion; not found there yet
+
 ### Fri Nov 20
 
 - **WI**: City of Madison post-election voting equipment audit, 8:30 am CT (14:30 UTC), Madison Municipal Building, Room 215, 215 Martin Luther King Jr Blvd; Wards 25, 98 and 101 (ES&S DS200), reporting units and contests drawn by the Wisconsin Elections Commission; open to the public; resumes Mon Nov 23 if needed. · _official ([Madison notice, posted Nov 16](https://www.cityofmadison.com/city-hall/committees/meeting-schedule/documents/agendas/Public%20Notice_1.pdf))_. The Commission's 2026 statewide selection list hasn't been found
@@ -110,11 +114,19 @@ seed, or evidence published before a seed.
 
 ### Mon Nov 23
 
-- **MD**: State Board sets RLA parameters and selects contests (at least 1 statewide + 1 local per county). · _official_. First Maryland general-election RLA under the 2025 law; seed meeting date not found; RLAs due by Wed Dec 2
+- **MD**: State Board's RLA dice roll ceremony, 10 am ET (15:00 UTC), livestreamed ([recording](https://www.youtube.com/watch?v=k4KqqLKTJjY)). The statewide contest, drawn at random on Nov 12 at 1:15 pm ET (18:15 UTC) ([recording](https://youtube.com/shorts/ZzU4GtHCQ4o)), is Comptroller. · _official ([SBE RLA page](https://elections.maryland.gov/voting_system/ballot_audit_plan_manual.html))_. First Maryland general-election RLA under the 2025 law; the seed isn't yet posted in text (the recording's captions are to be checked); RLAs due by Wed Dec 2
+
+### Tue Dec 1
+
+- **MD**: Anne Arundel County RLA, 9 am ET (14:00 UTC)–5 pm ET (22:00 UTC), Board of Elections, 6740 Baymeadow Drive, Glen Burnie; open to the public; the county posts the batches chosen with their machine and hand counts. · _official ([Anne Arundel County](https://www.aacounty.org/elections/meeting-calendar/2026-general-election-risk-limiting-audit))_.
 
 ### Tue Nov 24
 
 - **CO**: Last day for the RLA. · _official (El Paso County)_.
+
+### Fri Nov 27
+
+- **CO**: Secretary of State certified the statewide 2026 general election (2,738,648 ballots, 66.68% turnout of active voters), after the RLA and county canvasses; Boulder County's canvass certified on Nov 24 after its part of the RLA found zero discrepancies in its targeted contests. · _official ([SOS release, Nov 27](https://content.govdelivery.com/accounts/COSOS/bulletins/431cd09); [Boulder County, Nov 24](https://content.govdelivery.com/accounts/COBOULDER/bulletins/43407ee))_.
 
 
 ## Already happened (selections, seeds and draws)
@@ -202,7 +214,7 @@ seed, or evidence published before a seed.
 | about Nov 20 | GA | State certification | unverified | — |
 | Nov 21 | DC | Public manual audit begins, 10 am ET (15:00 UTC) (tentative) | official | [dcboe.org](https://www.dcboe.org/getContentAsset/13a662ac-2a85-4d4a-9540-2de88e176abc/5ebbd046-860b-4ee1-81c8-43d0e3bc446e/GE2026_Election-Audit-selections_10022026_FINAL.pdf?language=en) |
 | Nov 23 | PA | Counties certify results to the Department of State | official | [pa.gov](https://www.pa.gov/agencies/dos/newsroom/risk-limiting-audit-2026-general-election) |
-| Nov 23 | MD | RLA parameters set and contests selected | official | [elections.maryland.gov](https://elections.maryland.gov/elections/2026/2026_Election_Calendar.pdf) |
+| Nov 23 | MD | RLA dice roll ceremony, 10 am ET (15:00 UTC) (Comptroller, drawn Nov 12) | official | [elections.maryland.gov](https://elections.maryland.gov/voting_system/ballot_audit_plan_manual.html) |
 | Nov 23 | MI | Board of State Canvassers certifies | computed | [protectdemocracy.org](https://protectdemocracy.org/wp-content/uploads/2026/08/2026-Michigan-Certification-Guide_Final.pdf) |
 | Nov 23 | AZ | State canvass | official | [azsos.gov](https://azsos.gov/node/876) |
 | Nov 23 | IA | County audit reports due to SOS | computed | [rules.iowa.gov](https://rules.iowa.gov/Notice/Details/4017C) |
@@ -224,6 +236,7 @@ seed, or evidence published before a seed.
 | Nov 30 | OR | Hand count must begin; county certification | computed | [oregon.public.law](https://oregon.public.law/statutes/ors_254.529) |
 | from Nov 30 | OH | Audit may begin (6 days after results are declared) | computed | [codes.ohio.gov](https://codes.ohio.gov/ohio-revised-code/section-3505.331) |
 | Dec 1 | WI | WEC state certification (audit due before it in 2024) | computed | [docs.legis.wisconsin.gov](https://docs.legis.wisconsin.gov/statutes/statutes/7/70) |
+| Dec 1 | MD | Anne Arundel County RLA, 9 am ET (14:00 UTC), Glen Burnie | official | [aacounty.org](https://www.aacounty.org/elections/meeting-calendar/2026-general-election-risk-limiting-audit) |
 | Dec 2 | MD | RLA completion deadline | official | [elections.maryland.gov](https://elections.maryland.gov/elections/2026/2026_Election_Calendar.pdf) |
 | Dec 3 | MD | State Board of Canvassers certifies | official | [elections.maryland.gov](https://elections.maryland.gov/elections/2026/2026_Election_Calendar.pdf) |
 | Dec 3 | CA | County canvass deadline (1% manual tallies done before it) | computed | [sos.ca.gov](https://www.sos.ca.gov/administration/news-releases-and-advisories/2026-news-releases-and-advisories/office-california-secretary-state-issues-unprocessed-ballot-report) |

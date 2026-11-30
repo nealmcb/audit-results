@@ -12,7 +12,8 @@ title: Maryland
 
 ### Watch now (Nov 10–24)
 
-- **Mon Nov 23**: State Board sets RLA parameters and selects contests (at least 1 statewide + 1 local per county). · _official_. First Maryland general-election RLA under the 2025 law; seed meeting date not found; RLAs due by Wed Dec 2
+- **Mon Nov 23**: State Board's RLA dice roll ceremony, 10 am ET (15:00 UTC), livestreamed ([recording](https://www.youtube.com/watch?v=k4KqqLKTJjY)). The statewide contest, drawn at random on Nov 12 at 1:15 pm ET (18:15 UTC) ([recording](https://youtube.com/shorts/ZzU4GtHCQ4o)), is Comptroller. · _official ([SBE RLA page](https://elections.maryland.gov/voting_system/ballot_audit_plan_manual.html))_. First Maryland general-election RLA under the 2025 law; the seed isn't yet posted in text (the recording's captions are to be checked); RLAs due by Wed Dec 2
+- **Tue Dec 1**: Anne Arundel County RLA, 9 am ET (14:00 UTC)–5 pm ET (22:00 UTC), Board of Elections, 6740 Baymeadow Drive, Glen Burnie; open to the public; the county posts the batches chosen with their machine and hand counts. · _official ([Anne Arundel County](https://www.aacounty.org/elections/meeting-calendar/2026-general-election-risk-limiting-audit))_.
 
 ### Already happened (selections, seeds and draws)
 
@@ -22,14 +23,24 @@ title: Maryland
 
 - **Nov 12**: Provisional canvass, 10 am ET (15:00 UTC). · _official_. <https://elections.maryland.gov/elections/2026/2026_Election_Calendar.pdf>
 - **Nov 13**: Second mail-in canvass; non-RLA verification due; local certification begins. · _official_. <https://elections.maryland.gov/elections/2026/2026_Election_Calendar.pdf>
-- **Nov 23**: RLA parameters set and contests selected. · _official_. <https://elections.maryland.gov/elections/2026/2026_Election_Calendar.pdf>
+- **Nov 23**: RLA dice roll ceremony, 10 am ET (15:00 UTC) (Comptroller, drawn Nov 12). · _official_. <https://elections.maryland.gov/voting_system/ballot_audit_plan_manual.html>
 - **from Nov 24**: County RLAs may start (county notices expected). · _official (calendar)_. <https://elections.maryland.gov/elections/2026/2026_Election_Calendar.pdf>
+- **Dec 1**: Anne Arundel County RLA, 9 am ET (14:00 UTC), Glen Burnie. · _official_. <https://www.aacounty.org/elections/meeting-calendar/2026-general-election-risk-limiting-audit>
 - **Dec 2**: RLA completion deadline. · _official_. <https://elections.maryland.gov/elections/2026/2026_Election_Calendar.pdf>
 - **Dec 3**: State Board of Canvassers certifies. · _official_. <https://elections.maryland.gov/elections/2026/2026_Election_Calendar.pdf>
 
 ## Watched pages
 
 - <https://elections.maryland.gov/elections/2026/2026_Election_Calendar.pdf> (RLA contest selection Nov 23, due Dec 2; fetched regularly; 2 saved copies)
-- <https://elections.maryland.gov/voting_system/ballot_audit_plan_manual.html> (RLA results and ceremony posting; fetched regularly; 2 saved copies)
+- <https://elections.maryland.gov/voting_system/ballot_audit_plan_manual.html> (RLA results and ceremony posting; fetched regularly; 3 saved copies)
 - <https://elections.maryland.gov/voting_system/ballot_audit_plan.html> (2026 audit plan; fetched regularly; 4 saved copies)
+- <https://www.aacounty.org/elections/meeting-calendar/2026-general-election-risk-limiting-audit> (Anne Arundel County RLA notice, Dec 1; batches and counts to be posted; fetched regularly; 1 saved copy)
+
+## In the news
+
+Articles and posts from the site's [news log](../news.md), newest first. They are leads, not evidence: the dates above rest on official sources where we have them.
+
+- 2026-11-30 · Anne Arundel County Government: [2026 General Election Risk Limiting Audit \| Anne Arundel County Government](https://www.aacounty.org/elections/meeting-calendar/2026-general-election-risk-limiting-audit)
+- 2026-11-30 · The BayNet: [Maryland Begins Random Ballot Audit To Verify 2026 Election Results - The BayNet](https://thebaynet.com/maryland-begins-random-ballot-audit-to-verify-2026-election-results/)
+- 2026-11-30 · Wisevoter: [Maryland Begins Risk-Limiting Audit of 2026 Election - Wisevoter](https://wisevoter.com/world/us/md/2026/11/24/maryland-risk-limiting-audit-2026-election)
 

@@ -110,8 +110,8 @@ _Not yet confirmed by an official source:_
 - <https://www.crawfordcountyga.org/notice-risk-limiting-audit-4/> (county count Nov 13; fetched regularly; 5 saved copies)
 - <https://www.gwinnettcounty.com/documents/d/gwinnett-county/notice-november-3-general-special-election-risk-limiting-ballot-image-audit?download=true> (county RLA notice: starts Nov 12, 12 pm; fetched regularly; 1 saved copy)
 - <https://forsythco.b-cdn.net/app/uploads/2026/11/Public-Notice-of-RLA-11-03-26-General-General-Election-Special-Elections-UA-1.pdf> (county RLA notice: starts Nov 12, 1 pm; fetched regularly; 1 saved copy)
-- <https://www.forsythco.com/government/departments/voter-registrations-elections/current-upcoming-elections/> (RLA results to be posted here; fetched regularly; 4 saved copies)
-- <https://www.augustaga.gov/m/newsflash/Home/Detail/4291> (county RLA notice: starts Nov 13, 9 am; fetched regularly; 6 saved copies)
+- <https://www.forsythco.com/government/departments/voter-registrations-elections/current-upcoming-elections/> (RLA results to be posted here; fetched regularly; 5 saved copies)
+- <https://www.augustaga.gov/m/newsflash/Home/Detail/4291> (county RLA notice: starts Nov 13, 9 am; fetched regularly; 7 saved copies)
 - <https://www.cobbcounty.gov/news/cobb-county-certifies-results-november-3-general-electionspecial-election> (audits Nov 13, 16, 17; enhanced ballot-image audit; fetched regularly; 1 saved copy)
 - <https://www.claytoncountyga.gov/news/risk-limiting-audit-november-3-2026-general-election/> (county RLA notice: starts Nov 12, 12 pm (site may block scripts); blocked to scripts; 0 saved copies)
 - <https://forsythco.b-cdn.net/app/uploads/2026/11/Public-Notice-of-Audit-Results-11-17-2026-with-links-UA-rev.pdf> (RLA results notice, posted Nov 17; fetched regularly; 1 saved copy)
@@ -126,6 +126,8 @@ _Not yet confirmed by an official source:_
 
 Articles and posts from the site's [news log](../news.md), newest first. They are leads, not evidence: the dates above rest on official sources where we have them.
 
+- 2026-11-30 · WNEG: [Historic Number of Risk-Limiting Audits Confirm Election Outcomes - WNEG](https://wnegradio.com/historic-number-of-risk-limiting-audits-confirm-election-outcomes/)
+- 2026-11-30 · American Greatness: [The Case for Full Forensic Audits of the 2026 Midterms › American Greatness](https://amgreatness.com/2026/11/30/the-case-for-full-forensic-audits-of-the-2026-midterms/)
 - 2026-11-21 · Georgia Secretary of State: [Historic Number of Risk-Limiting Audits Confirm Election Outcomes \| Georgia Secretary of State](https://sos.ga.gov/news/historic-number-risk-limiting-audits-confirm-election-outcomes)
 - 2026-11-21 · Atlanta News First: [Record audits confirm Georgia midterm election results, officials say - Atlanta News First](https://www.atlantanewsfirst.com/2026/11/19/record-audits-confirm-georgia-midterm-election-results-officials-say/)
 - 2026-11-21 · James Magazine: [Georgia completes election audits \| James Magazine Online](https://jamesmagazinega.com/2026/11/20/georgia-completes-election-audits/)

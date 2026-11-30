@@ -13,7 +13,7 @@ title: States
 | [Arizona](AZ.md) | 3 | 1 |
 | [Arkansas](AR.md) | 1 | 0 |
 | [California](CA.md) | 2 | 0 |
-| [Colorado](CO.md) | 13 | 26 |
+| [Colorado](CO.md) | 14 | 28 |
 | [Connecticut](CT.md) | 1 | 0 |
 | [Delaware](DE.md) | 1 | 0 |
 | [District of Columbia](DC.md) | 3 | 1 |
@@ -28,7 +28,7 @@ title: States
 | [Kentucky](KY.md) | 1 | 0 |
 | [Louisiana](LA.md) | 1 | 0 |
 | [Maine](ME.md) | 0 | 0 |
-| [Maryland](MD.md) | 8 | 3 |
+| [Maryland](MD.md) | 10 | 4 |
 | [Massachusetts](MA.md) | 1 | 0 |
 | [Michigan](MI.md) | 4 | 0 |
 | [Minnesota](MN.md) | 4 | 1 |
@@ -51,7 +51,7 @@ title: States
 | [South Carolina](SC.md) | 1 | 2 |
 | [South Dakota](SD.md) | 0 | 0 |
 | [Tennessee](TN.md) | 1 | 0 |
-| [Texas](TX.md) | 6 | 4 |
+| [Texas](TX.md) | 7 | 4 |
 | [Utah](UT.md) | 4 | 0 |
 | [Vermont](VT.md) | 2 | 0 |
 | [Virginia](VA.md) | 4 | 1 |

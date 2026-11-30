@@ -27,6 +27,7 @@ Watched since 2026-11-17T01:29:58Z.
 | Changed at (UTC) | sha256 | Copy |
 |---|---|---|
 | 2026-11-17T01:29:58Z | `cf1fdd85681b27dd…` | [20261117T012958Z.bin](captures/co-arapahoe-calendar-data/20261117T012958Z.bin) |
+| 2026-11-30T20:27:34Z | `1a60b368cbf6ddd4…` | [20261130T202734Z.bin](captures/co-arapahoe-calendar-data/20261130T202734Z.bin) |
 
 ## CO: co-audit-center
 
@@ -45,6 +46,30 @@ Watched since 2026-11-13T20:01:55Z.
 | 2026-11-17T17:49:05Z | `075a3db202f53d10…` | [20261117T174905Z.html](captures/co-audit-center/20261117T174905Z.html) |
 | 2026-11-18T22:24:01Z | `e7c6d05b343f2a5d…` | [20261118T222401Z.html](captures/co-audit-center/20261118T222401Z.html) |
 | 2026-11-19T18:40:11Z | `1fb721b42867d61f…` | [20261119T184011Z.html](captures/co-audit-center/20261119T184011Z.html) |
+
+## CO: co-boulder-results-release
+
+https://content.govdelivery.com/accounts/COBOULDER/bulletins/43407ee
+
+Boulder County results after RLA, Nov 24
+
+Watched since 2026-11-30T20:29:03Z.
+
+| Changed at (UTC) | sha256 | Copy |
+|---|---|---|
+| 2026-11-30T20:29:03Z | `525f5b7f086a0cba…` | [20261130T202903Z.html](captures/co-boulder-results-release/20261130T202903Z.html) |
+
+## CO: co-certification-release
+
+https://content.govdelivery.com/accounts/COSOS/bulletins/431cd09
+
+Colorado statewide certification release, Nov 27
+
+Watched since 2026-11-30T20:29:01Z.
+
+| Changed at (UTC) | sha256 | Copy |
+|---|---|---|
+| 2026-11-30T20:29:01Z | `dbb448bf5131b61a…` | [20261130T202901Z.html](captures/co-certification-release/20261130T202901Z.html) |
 
 ## CO: co-rla-2026-general-batch-comparison
 
@@ -421,6 +446,7 @@ Watched since 2026-11-12T05:24:55Z.
 | 2026-11-14T05:42:35Z | `d3b1f504b4df9275…` | [20261114T054235Z.html](captures/ga-forsyth-elections/20261114T054235Z.html) |
 | 2026-11-17T22:26:54Z | `bc137bcbe571ce81…` | [20261117T222654Z.html](captures/ga-forsyth-elections/20261117T222654Z.html) |
 | 2026-11-23T19:45:38Z | `e9366690ea36cc95…` | [20261123T194538Z.html](captures/ga-forsyth-elections/20261123T194538Z.html) |
+| 2026-11-30T20:26:55Z | `dcdc446e44b15f89…` | [20261130T202655Z.html](captures/ga-forsyth-elections/20261130T202655Z.html) |
 
 ## GA: ga-forsyth-rla-notice
 
@@ -522,6 +548,7 @@ Watched since 2026-11-12T05:24:58Z.
 | 2026-11-21T15:41:00Z | `e6fcacf5314146a5…` | [20261121T154100Z.html](captures/ga-richmond-rla-notice/20261121T154100Z.html) |
 | 2026-11-21T19:19:42Z | `c0759d760c04fef9…` | [20261121T191942Z.html](captures/ga-richmond-rla-notice/20261121T191942Z.html) |
 | 2026-11-23T19:45:41Z | `868286a746a4bd3b…` | [20261123T194541Z.html](captures/ga-richmond-rla-notice/20261123T194541Z.html) |
+| 2026-11-30T20:26:58Z | `49b74c8fde44a1eb…` | [20261130T202658Z.html](captures/ga-richmond-rla-notice/20261130T202658Z.html) |
 
 ## GA: ga-sos-audit-information
 
@@ -592,6 +619,18 @@ Watched since 2026-11-10T15:17:07Z.
 | 2026-11-10T15:17:07Z | `21225ab8a188feb3…` | [20261110T151707Z.pdf](captures/md-2026-calendar/20261110T151707Z.pdf) |
 | 2026-11-19T20:46:07Z | `8319b01f12e0c257…` | [20261119T204607Z.pdf](captures/md-2026-calendar/20261119T204607Z.pdf) |
 
+## MD: md-anne-arundel-rla
+
+https://www.aacounty.org/elections/meeting-calendar/2026-general-election-risk-limiting-audit
+
+Anne Arundel County RLA notice, Dec 1; batches and counts to be posted
+
+Watched since 2026-11-30T20:28:58Z.
+
+| Changed at (UTC) | sha256 | Copy |
+|---|---|---|
+| 2026-11-30T20:28:58Z | `ac6e2f24e30ff083…` | [20261130T202858Z.html](captures/md-anne-arundel-rla/20261130T202858Z.html) |
+
 ## MD: md-ballot-audit-plan
 
 https://elections.maryland.gov/voting_system/ballot_audit_plan.html
@@ -619,6 +658,7 @@ Watched since 2026-11-10T15:19:26Z.
 |---|---|---|
 | 2026-11-10T15:19:26Z | `333c0123002fa005…` | [20261110T151926Z.html](captures/md-rla-page/20261110T151926Z.html) |
 | 2026-11-10T15:50:37Z | `8f71ce59a6ef2ec7…` | [20261110T155037Z.html](captures/md-rla-page/20261110T155037Z.html) |
+| 2026-11-30T20:26:44Z | `e0606d8e7e95b92d…` | [20261130T202644Z.html](captures/md-rla-page/20261130T202644Z.html) |
 
 ## MN: mn-post-election-reviews
 
@@ -655,6 +695,7 @@ Watched since 2026-11-10T15:17:26Z.
 | 2026-11-13T16:28:21Z | `94ef572588fec23c…` | [20261113T162821Z.html](captures/nc-election-results-releases/20261113T162821Z.html) |
 | 2026-11-20T22:37:17Z | `34ad3962cd616b73…` | [20261120T223717Z.html](captures/nc-election-results-releases/20261120T223717Z.html) |
 | 2026-11-23T19:45:03Z | `12282c0160a8a836…` | [20261123T194503Z.html](captures/nc-election-results-releases/20261123T194503Z.html) |
+| 2026-11-30T20:26:16Z | `d53f8e37e8cfb988…` | [20261130T202616Z.html](captures/nc-election-results-releases/20261130T202616Z.html) |
 
 ## ND: nd-post-election-audits
 
@@ -701,6 +742,7 @@ Watched since 2026-11-10T15:17:41Z.
 | 2026-11-10T15:17:41Z | `94c84a2043e41d38…` | [20261110T151741Z.html](captures/or-current-election/20261110T151741Z.html) |
 | 2026-11-10T15:19:17Z | `25a7c134a84187b8…` | [20261110T151917Z.html](captures/or-current-election/20261110T151917Z.html) |
 | 2026-11-10T15:50:27Z | `e260342109130b16…` | [20261110T155027Z.html](captures/or-current-election/20261110T155027Z.html) |
+| 2026-11-24T08:14:32Z | `66b00285fdbce8ee…` | [20261124T081432Z.html](captures/or-current-election/20261124T081432Z.html) |
 
 ## PA: pa-dos-newsroom
 
@@ -845,6 +887,7 @@ Watched since 2026-11-10T15:17:36Z.
 | 2026-11-12T20:43:33Z | `34cf2cd0b83c5bd0…` | [20261112T204333Z.html](captures/sc-election-audits/20261112T204333Z.html) |
 | 2026-11-12T21:46:47Z | `f28770fca54a0815…` | [20261112T214647Z.html](captures/sc-election-audits/20261112T214647Z.html) |
 | 2026-11-12T22:48:44Z | `f28770fca54a0815…` | [20261112T224844Z.html](captures/sc-election-audits/20261112T224844Z.html) |
+| 2026-11-30T20:26:24Z | `668c62d7e2453d96…` | [20261130T202624Z.html](captures/sc-election-audits/20261130T202624Z.html) |
 
 ## SC: sc-hand-count-audit-2026
 
@@ -893,6 +936,7 @@ Watched since 2026-11-18T20:38:58Z.
 |---|---|---|
 | 2026-11-18T20:38:58Z | `9f32f2b4ff871f4d…` | [20261118T203858Z.html](captures/tx-sos-audit-program/20261118T203858Z.html) |
 | 2026-11-21T01:13:12Z | `a9b16976c9d9a4d5…` | [20261121T011312Z.html](captures/tx-sos-audit-program/20261121T011312Z.html) |
+| 2026-11-30T20:27:55Z | `6822637b6662a2f1…` | [20261130T202755Z.html](captures/tx-sos-audit-program/20261130T202755Z.html) |
 
 ## TX: tx-sos-rla-release-2026-11-16
 
@@ -907,6 +951,7 @@ Watched since 2026-11-17T18:48:04Z.
 | 2026-11-17T18:48:04Z | `b59f56781b9a49c2…` | [20261117T184804Z.html](captures/tx-sos-rla-release-2026-11-16/20261117T184804Z.html) |
 | 2026-11-18T20:21:13Z | `c90a541c4b978eef…` | [20261118T202113Z.html](captures/tx-sos-rla-release-2026-11-16/20261118T202113Z.html) |
 | 2026-11-21T12:04:35Z | `456e780c0b93277a…` | [20261121T120435Z.html](captures/tx-sos-rla-release-2026-11-16/20261121T120435Z.html) |
+| 2026-11-30T20:27:38Z | `cc666387f48b811c…` | [20261130T202738Z.html](captures/tx-sos-rla-release-2026-11-16/20261130T202738Z.html) |
 
 ## VA: va-rla
 
@@ -937,6 +982,8 @@ Watched since 2026-11-18T17:10:19Z.
 | 2026-11-19T23:54:56Z | `c80e72e62dc128cf…` | [20261119T235456Z.html](captures/wa-king-observing/20261119T235456Z.html) |
 | 2026-11-20T05:52:14Z | `6dd9b9ec971a8566…` | [20261120T055214Z.html](captures/wa-king-observing/20261120T055214Z.html) |
 | 2026-11-23T19:46:36Z | `26fa8671ad414f31…` | [20261123T194636Z.html](captures/wa-king-observing/20261123T194636Z.html) |
+| 2026-11-23T21:20:16Z | `090bb2d513c41d9c…` | [20261123T212016Z.html](captures/wa-king-observing/20261123T212016Z.html) |
+| 2026-11-30T20:27:52Z | `9a7864006bf5a2c3…` | [20261130T202752Z.html](captures/wa-king-observing/20261130T202752Z.html) |
 
 ## WA: wa-post-election-audits
 

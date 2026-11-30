@@ -8,6 +8,17 @@ title: News
 
 Articles and official posts about post-election audits of the November 3, 2026 general election, newest first, from Google Alerts and our own searches. State tags link to the state pages.
 
+## 2026-11-30
+
+- **[Historic Number of Risk-Limiting Audits Confirm Election Outcomes - WNEG](https://wnegradio.com/historic-number-of-risk-limiting-audits-confirm-election-outcomes/)**, WNEG. Georgia county election officials have completed Risk-Limiting Audits (RLAs) of 6 statewide contests and all 14 Congressional contests from the ... [GA](states/GA.md)
+- **[Democrats now hold slim majority on Texas State Board of Education after Audrey Young concedes](https://www.tpr.org/education/2026-11-23/democrats-now-hold-slim-majority-on-texas-state-board-of-education-after-audrey-young-concedes)**, Texas Public Radio. ... Verified Voting, said. In District 8, which includes roughly 500 precincts, the down payment for a recount could cost the candidate as much as ... [TX](states/TX.md)
+- **[Texas' First 'Risk-Limiting Audit' Supports Talarico Win](https://texasscorecard.com/state/texas-first-risk-limiting-audit-supports-talarico-win/)**, Texas Scorecard. The risk-limiting audit set a risk limit of 10 percent. The risk limit is the maximum amount of determined risk that the auditor is willing to accept ... [TX](states/TX.md)
+- **[2026 General Election Risk Limiting Audit \| Anne Arundel County Government](https://www.aacounty.org/elections/meeting-calendar/2026-general-election-risk-limiting-audit)**, Anne Arundel County Government. Maryland State law requires that election officials conduct a risk-limiting audit after each primary and general election. [MD](states/MD.md)
+- **[Maryland Begins Random Ballot Audit To Verify 2026 Election Results - The BayNet](https://thebaynet.com/maryland-begins-random-ballot-audit-to-verify-2026-election-results/)**, The BayNet. A risk-limiting audit checks a sample of voter-verifiable paper ballots against the results produced by voting equipment. Election workers manually ... [MD](states/MD.md)
+- **[Maryland Begins Risk-Limiting Audit of 2026 Election - Wisevoter](https://wisevoter.com/world/us/md/2026/11/24/maryland-risk-limiting-audit-2026-election)**, Wisevoter. The Maryland State Board of Elections has begun a risk-limiting audit of the Nov. 3, 2026 election results, which checks a sample of paper ballots ... [MD](states/MD.md)
+- **[Colorado election audits: Hand count denied after 2022 law - Rocky Mountain Voice](https://rockymountainvoice.com/2026/11/27/chaffee-audits-hand-count/)**, Rocky Mountain Voice. Risk-limiting audits examine only the contest or contests selected by the secretary of state—generally only one local race per county—and use ... [CO](states/CO.md)
+- **[The Case for Full Forensic Audits of the 2026 Midterms › American Greatness](https://amgreatness.com/2026/11/30/the-case-for-full-forensic-audits-of-the-2026-midterms/)**, American Greatness. Most are "traditional" audits that hand-count a sample of precincts or machines, and a growing number use risk-limiting audits (RLAs). Georgia ... [GA](states/GA.md)
+
 ## 2026-11-22
 
 - **[Cameron County Elections Department to review three races as part of first statewide audit](https://www.youtube.com/watch?v=7zGFkbmSd18)**, YouTube. The Texas Secretary of State ordered statewide risk-limiting audits, including 3 Cameron County races set for recount. [TX](states/TX.md)

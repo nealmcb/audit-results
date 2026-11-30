@@ -90,6 +90,7 @@ for how observers can fix the evidence in time before an audit.
 _Not yet confirmed by an official source:_
 
 - Thu Nov 19: Cameron County reviews three races for the statewide audits, 9 am CT (15:00 UTC). · _news ([KRGV](https://www.krgv.com/news/cameron-county-elections-department-to-review-three-races-as-part-of-first-statewide-audit/))_.
+- by Nov 26: The RLA of U.S. Senate, at a 10% risk limit, reportedly supported the reported winner. · _news ([Texas Scorecard](https://texasscorecard.com/state/texas-first-risk-limiting-audit-supports-talarico-win/))_. The Secretary of State's advisory says results are posted on its website within three days of the audit's completion; not found there yet
 
 ### Full calendar, Nov 10 – Jan 2027
 
@@ -101,13 +102,15 @@ _Not yet confirmed by an official source:_
 
 - <https://www.sos.texas.gov/elections/forms/seminar/2026/planning-risk-limiting-audits.pdf> (first SB 827 RLA Nov 19-20; fetched regularly; 1 saved copy)
 - <https://www.sos.texas.gov/elections/> (RLA seed event notice; blocked to scripts; 0 saved copies)
-- <https://www.sos.state.tx.us/about/newsreleases/2026/111626.shtml> (release: seed generated Nov 18, 2:30 pm CT; U.S. Senate; fetched regularly; 3 saved copies)
-- <https://www.sos.state.tx.us/elections/fad/index.shtml> (SOS Audit Program page, where RLA results are expected; fetched regularly; 2 saved copies)
+- <https://www.sos.state.tx.us/about/newsreleases/2026/111626.shtml> (release: seed generated Nov 18, 2:30 pm CT; U.S. Senate; fetched regularly; 4 saved copies)
+- <https://www.sos.state.tx.us/elections/fad/index.shtml> (SOS Audit Program page, where RLA results are expected; fetched regularly; 3 saved copies)
 
 ## In the news
 
 Articles and posts from the site's [news log](../news.md), newest first. They are leads, not evidence: the dates above rest on official sources where we have them.
 
+- 2026-11-30 · Texas Public Radio: [Democrats now hold slim majority on Texas State Board of Education after Audrey Young concedes](https://www.tpr.org/education/2026-11-23/democrats-now-hold-slim-majority-on-texas-state-board-of-education-after-audrey-young-concedes)
+- 2026-11-30 · Texas Scorecard: [Texas' First 'Risk-Limiting Audit' Supports Talarico Win](https://texasscorecard.com/state/texas-first-risk-limiting-audit-supports-talarico-win/)
 - 2026-11-22 · YouTube: [Cameron County Elections Department to review three races as part of first statewide audit](https://www.youtube.com/watch?v=7zGFkbmSd18)
 - 2026-11-21 · Newsweek: [Texas Launches Audit of Senate Race Results after Democratic Sweep - Newsweek](https://www.newsweek.com/texas-launches-audit-of-senate-race-results-after-democratic-sweep-12744250)
 - 2026-11-21 · KERA: [Texas Secretary of State launches first-of-its-kind audit of U.S. Senate election, newly required by state law](https://www.kera.org/2026/11/19/texas-secretary-of-state-launches-first-of-its-kind-audit-of-u-s-senate-election-newly-required-by-state-law/)
