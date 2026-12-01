@@ -503,5 +503,11 @@
   "state": "CO",
   "url": "https://content.govdelivery.com/accounts/COBOULDER/bulletins/43407ee",
   "why": "Boulder County results after RLA, Nov 24"
+ },
+ {
+  "slug": "ca-1pct-manual-tally",
+  "state": "CA",
+  "url": "https://www.sos.ca.gov/elections/post-election-audits/1percent-manual-tally",
+  "why": "SOS index of county 1% manual tally reports; the 2026 general section is expected with certification (counties by Dec 3, SOS Dec 11)"
  }
 ]

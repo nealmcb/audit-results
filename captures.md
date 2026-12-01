@@ -16,6 +16,18 @@ hand count before canvass
 
 Watched since 2026-11-10T15:17:39Z; every fetch has been refused (HTTP 403), so a browser capture is needed.
 
+## CA: ca-1pct-manual-tally
+
+https://www.sos.ca.gov/elections/post-election-audits/1percent-manual-tally
+
+SOS index of county 1% manual tally reports; the 2026 general section is expected with certification (counties by Dec 3, SOS Dec 11)
+
+Watched since 2026-12-01T17:51:11Z.
+
+| Changed at (UTC) | sha256 | Copy |
+|---|---|---|
+| 2026-12-01T17:51:11Z | `9fe599982a68d5ce…` | [20261201T175111Z.html](captures/ca-1pct-manual-tally/20261201T175111Z.html) |
+
 ## CO: co-arapahoe-calendar-data
 
 https://www.arapahoeco.gov/_assets_/plugins/revizeCalendar/calendar_data_handler.php?webspace=arapahoe&relative_revize_url=//cms2.revize.com&protocol=https:

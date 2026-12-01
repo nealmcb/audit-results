@@ -17,5 +17,5 @@ title: California
 
 ## Watched pages
 
-None yet. Suggestions welcome.
+- <https://www.sos.ca.gov/elections/post-election-audits/1percent-manual-tally> (SOS index of county 1% manual tally reports; the 2026 general section is expected with certification (counties by Dec 3, SOS Dec 11); fetched regularly; 1 saved copy)
 

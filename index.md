@@ -45,6 +45,9 @@ record what each state had published, and when.
 
 - [auditAnation](https://auditanation.org/): Tom Ryan's comparison of the 2024 audits in all
   50 states and DC, the inspiration for this site.
+- [VoteWell.net election audits](https://docs.google.com/document/d/1so60R0ML3qdfJvX0JwQo72MOxNXa8rs6oQ8QlHIdYkY/edit):
+  a state-by-state directory of past audit reports, with a map of audit rules, audit costs, and a
+  collection of 2020 audit data.
 - [Verified Voting audit law database](https://verifiedvoting.org/auditlaw/).
 - [Citizen Election Verification](https://sites.google.com/view/auditenhancement): how
   citizen verifiers in Colorado obtain and timestamp the audit's evidence before the random draw
