@@ -1,0 +1,37 @@
+Gemini's reading of the Maryland State Board of Elections' recording "RLA Dice Roll Ceremony @ 10:00 AM"
+(https://www.youtube.com/watch?v=k4KqqLKTJjY; livestream started 2026-11-23T15:07:34Z, 6:04 long, per yt-dlp),
+pasted to us by Neal McBurnett on 2026-11-30. Verbatim except that a staff member's login name shown on screen
+is replaced by [staff login]. Not yet checked against the video's captions (YouTube refused our caption
+requests on Nov 30 with HTTP 429).
+
+=== MD SEED CEREMONY 2026-11-23 ===
+VIDEO: https://www.youtube.com/watch?v=k4KqqLKTJjY
+ROLLS:
+1 | 8 | 02:04
+2 | 5 | 02:12
+3 | 1 | 02:19
+4 | 2 | 02:24
+5 | 5 | 02:32
+6 | 8 | 02:38
+7 | 9 | 03:05
+8 | 3 | 03:11
+9 | 8 | 03:15
+10 | 3 | 03:21
+11 | 4 | 03:26
+12 | 3 | 03:35
+13 | 9 | 03:41
+14 | 1 | 04:14
+15 | 9 | 04:19
+16 | 1 | 04:23
+17 | 7 | 04:28
+18 | 8 | 04:42
+19 | 1 | 05:13
+20 | 5 | 05:19
+SEED: 85125893834391917815 | read back or shown at 05:36 | on screen
+PEOPLE: State Administrator Jared DeMarinis rolls the 10-sided dice and calls out the numbers. Off-camera staff enter the digits into the Arlo audit software on a computer in the background ("we have uh the computer up in the background here for when we uh take out the numbers that will enter it in" at 01:36, and at 04:33 DeMarinis asks "What are we up to here?" and an off-camera voice answers "17"). At 05:59, the browser screen shows the Arlo user logged in as [staff login].
+CAMERA: Yes, each die is rolled in an overhead close-up view inside an octagonal white tray featuring the Maryland State Board of Elections logo, and every rolled result is clearly visible on the top face of the 10-sided die. DeMarinis rotates through four different 10-sided dice from a wooden container with a phases-of-the-moon lid (greenish-teal die for rolls 1-6, yellow-green with blue speckles for rolls 7-13, ruby-red with gold numbers for rolls 14-18, and translucent orange for rolls 19-20).
+CONTEST AND SETTINGS: At 00:21-00:49, Jared DeMarinis states: "today we do the dice roll for the risk limiting audit we had randomly selected the contest which was Comptroller and so now we do this this is the second part of the risk limiting audit which is the dice roll we have this is uh a audit post-election audit our second post-election audit to confirm the accuracy of the results and the tabulation that has occurred this is a gold standard post-election audit." He does not verbally state the risk limit, Arlo software name, or sample size, though on screen in Arlo at 05:57-05:59 the settings show: Election Name "2026 Gubernatorial General Election", Desired Risk Limit "10%", Contest "Comptroller" ("1 winner - 1 vote allowed - 2,281,329 total ballots cast"), and "24 of 24 jurisdictions have completed file uploads."
+MANIFESTS AND TALLIES: Not mentioned verbally. On screen in Arlo at 05:57-05:59, the interface states "Audit setup is complete. 24 of 24 jurisdictions have completed file uploads" and displays vote tallies for Comptroller (Brooke Elizabeth Lierman: 1,545,033 votes; [next candidate partially cut off/blurred]: 736,296 votes).
+NEXT STEPS: Not mentioned. At 05:24-05:41, DeMarinis only thanks viewers, wishes them a happy Thanksgiving, and displays the random seed on screen before asking at 06:01, "do we still need to stream this cuz is it is it streaming?"
+UNCLEAR: None - all 20 spoken digits match the top faces of the dice on camera and the 20-digit seed (85125893834391917815) entered into Arlo's "Enter Random Seed" modal at 05:36.
+=== END ===

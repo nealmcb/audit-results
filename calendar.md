@@ -114,7 +114,7 @@ seed, or evidence published before a seed.
 
 ### Mon Nov 23
 
-- **MD**: State Board's RLA dice roll ceremony, 10 am ET (15:00 UTC), livestreamed ([recording](https://www.youtube.com/watch?v=k4KqqLKTJjY)). The statewide contest, drawn at random on Nov 12 at 1:15 pm ET (18:15 UTC) ([recording](https://youtube.com/shorts/ZzU4GtHCQ4o)), is Comptroller. · _official ([SBE RLA page](https://elections.maryland.gov/voting_system/ballot_audit_plan_manual.html))_. First Maryland general-election RLA under the 2025 law; the seed isn't yet posted in text (the recording's captions are to be checked); RLAs due by Wed Dec 2
+- **MD**: State Board's RLA dice roll ceremony, 10 am ET (15:00 UTC), livestreamed ([recording](https://www.youtube.com/watch?v=k4KqqLKTJjY)). The statewide contest, drawn at random on Nov 12 at 1:15 pm ET (18:15 UTC) ([recording](https://youtube.com/shorts/ZzU4GtHCQ4o)), is Comptroller. · _official ([SBE RLA page](https://elections.maryland.gov/voting_system/ballot_audit_plan_manual.html))_. Seed 85125893834391917815, from 20 rolls of 10-sided dice shown on camera, as shown in Arlo's seed entry box at 5:36 into the recording, with a 10% risk limit and all 24 jurisdictions' files uploaded; the State Board's page doesn't give it in text yet. First Maryland general-election RLA under the 2025 law; RLAs due by Wed Dec 2
 
 ### Tue Dec 1
 
@@ -214,7 +214,7 @@ seed, or evidence published before a seed.
 | about Nov 20 | GA | State certification | unverified | — |
 | Nov 21 | DC | Public manual audit begins, 10 am ET (15:00 UTC) (tentative) | official | [dcboe.org](https://www.dcboe.org/getContentAsset/13a662ac-2a85-4d4a-9540-2de88e176abc/5ebbd046-860b-4ee1-81c8-43d0e3bc446e/GE2026_Election-Audit-selections_10022026_FINAL.pdf?language=en) |
 | Nov 23 | PA | Counties certify results to the Department of State | official | [pa.gov](https://www.pa.gov/agencies/dos/newsroom/risk-limiting-audit-2026-general-election) |
-| Nov 23 | MD | RLA dice roll ceremony, 10 am ET (15:00 UTC) (Comptroller, drawn Nov 12) | official | [elections.maryland.gov](https://elections.maryland.gov/voting_system/ballot_audit_plan_manual.html) |
+| Nov 23 | MD | RLA dice roll ceremony, 10 am ET (15:00 UTC) (Comptroller, drawn Nov 12); seed 85125893834391917815, 10% risk limit | official (recording) | [elections.maryland.gov](https://elections.maryland.gov/voting_system/ballot_audit_plan_manual.html) |
 | Nov 23 | MI | Board of State Canvassers certifies | computed | [protectdemocracy.org](https://protectdemocracy.org/wp-content/uploads/2026/08/2026-Michigan-Certification-Guide_Final.pdf) |
 | Nov 23 | AZ | State canvass | official | [azsos.gov](https://azsos.gov/node/876) |
 | Nov 23 | IA | County audit reports due to SOS | computed | [rules.iowa.gov](https://rules.iowa.gov/Notice/Details/4017C) |
