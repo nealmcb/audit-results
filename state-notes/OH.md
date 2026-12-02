@@ -19,9 +19,8 @@ ballots, per the amended canvass. Two contests were within Ohio's 0.5% automatic
 
 The "before" Issue 14 figures are from the certification reported by
 [NewsForce247](https://newsforce247.com/sylvanias-immigration-issue-passes-by-seven-votes-recount-set-for-december-3/).
-The board's site now offers only the amended canvass, so the change in other contests can't yet be
-shown; the next closest, Monclova's home rule question (lost by 90 of 8,064) and Swanton's library
-levy (passed by 16 of 1,038), were well outside the recount margin. Secretary of State Frank LaRose
+In the amended results the next closest contests, Monclova's home rule question (lost by 90 of
+8,064) and Swanton's library levy (passed by 16 of 1,038), were well outside the recount margin. Secretary of State Frank LaRose
 sent a bipartisan team from his office to Lucas County, and news reports say he raised the share
 of the recount counted by hand from 5% to 10% of the votes
 ([NBC News](https://www.nbcnews.com/politics/2026-election/ohio-county-ballots-state-house-seat-david-fournier-edward-schimmel-rcna612274)).
@@ -77,5 +76,9 @@ Copies of the directive, the amended canvass, the statement of votes cast by pre
 board's agenda and recount notice, and Ottawa County's canvass and recount are in this site's
 [evidence folder](https://github.com/nealmcb/audit-results/tree/main/evidence/OH).
 
-Wanted: Lucas County's original certified canvass (before December 1), and its audit notice and
-results.
+Lucas County also posts a cast vote record, with images of each handwritten write-in. The copy on
+its site stops at 99,999 of the 160,547 ballots. Its records give each ballot's precinct, ballot
+style and choices; like most published cast vote records, they leave out details such as the
+voting method, which could single out a few voters' ballots.
+
+Wanted: Lucas County's complete cast vote record, and its audit notice and results.
