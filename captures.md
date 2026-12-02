@@ -58,6 +58,7 @@ Watched since 2026-11-13T20:01:55Z.
 | 2026-11-17T17:49:05Z | `075a3db202f53d10…` | [20261117T174905Z.html](captures/co-audit-center/20261117T174905Z.html) |
 | 2026-11-18T22:24:01Z | `e7c6d05b343f2a5d…` | [20261118T222401Z.html](captures/co-audit-center/20261118T222401Z.html) |
 | 2026-11-19T18:40:11Z | `1fb721b42867d61f…` | [20261119T184011Z.html](captures/co-audit-center/20261119T184011Z.html) |
+| 2026-12-02T08:38:04Z | `16c6613f8cf53cf3…` | [20261202T083804Z.html](captures/co-audit-center/20261202T083804Z.html) |
 
 ## CO: co-boulder-results-release
 
@@ -561,6 +562,8 @@ Watched since 2026-11-12T05:24:58Z.
 | 2026-11-21T19:19:42Z | `c0759d760c04fef9…` | [20261121T191942Z.html](captures/ga-richmond-rla-notice/20261121T191942Z.html) |
 | 2026-11-23T19:45:41Z | `868286a746a4bd3b…` | [20261123T194541Z.html](captures/ga-richmond-rla-notice/20261123T194541Z.html) |
 | 2026-11-30T20:26:58Z | `49b74c8fde44a1eb…` | [20261130T202658Z.html](captures/ga-richmond-rla-notice/20261130T202658Z.html) |
+| 2026-12-02T12:09:39Z | `868286a746a4bd3b…` | [20261202T120939Z.html](captures/ga-richmond-rla-notice/20261202T120939Z.html) |
+| 2026-12-02T15:40:21Z | `1becc12db78b61dc…` | [20261202T154021Z.html](captures/ga-richmond-rla-notice/20261202T154021Z.html) |
 
 ## GA: ga-sos-audit-information
 
@@ -922,7 +925,11 @@ https://www.sos.texas.gov/elections/
 
 RLA seed event notice
 
-Watched since 2026-11-10T15:17:05Z; every fetch has been refused (HTTP 403), so a browser capture is needed.
+Watched since 2026-11-10T15:17:05Z.
+
+| Changed at (UTC) | sha256 | Copy |
+|---|---|---|
+| 2026-12-02T20:41:17Z | `7fc50a0eb55a0fb4…` | [20261202T204117Z.html](captures/tx-elections-home/20261202T204117Z.html) |
 
 ## TX: tx-rla-planning-deck
 
@@ -930,7 +937,7 @@ https://www.sos.texas.gov/elections/forms/seminar/2026/planning-risk-limiting-au
 
 first SB 827 RLA Nov 19-20
 
-Watched since 2026-11-10T15:17:03Z.
+Watched since 2026-11-10T15:17:03Z; fetched successfully until 2026-12-01T20:34:10Z, refused since (HTTP 404).
 
 | Changed at (UTC) | sha256 | Copy |
 |---|---|---|
@@ -949,6 +956,7 @@ Watched since 2026-11-18T20:38:58Z.
 | 2026-11-18T20:38:58Z | `9f32f2b4ff871f4d…` | [20261118T203858Z.html](captures/tx-sos-audit-program/20261118T203858Z.html) |
 | 2026-11-21T01:13:12Z | `a9b16976c9d9a4d5…` | [20261121T011312Z.html](captures/tx-sos-audit-program/20261121T011312Z.html) |
 | 2026-11-30T20:27:55Z | `6822637b6662a2f1…` | [20261130T202755Z.html](captures/tx-sos-audit-program/20261130T202755Z.html) |
+| 2026-12-02T12:09:51Z | `ceb8e4f33c81f997…` | [20261202T120951Z.html](captures/tx-sos-audit-program/20261202T120951Z.html) |
 
 ## TX: tx-sos-rla-release-2026-11-16
 
@@ -964,6 +972,7 @@ Watched since 2026-11-17T18:48:04Z.
 | 2026-11-18T20:21:13Z | `c90a541c4b978eef…` | [20261118T202113Z.html](captures/tx-sos-rla-release-2026-11-16/20261118T202113Z.html) |
 | 2026-11-21T12:04:35Z | `456e780c0b93277a…` | [20261121T120435Z.html](captures/tx-sos-rla-release-2026-11-16/20261121T120435Z.html) |
 | 2026-11-30T20:27:38Z | `cc666387f48b811c…` | [20261130T202738Z.html](captures/tx-sos-rla-release-2026-11-16/20261130T202738Z.html) |
+| 2026-12-02T12:09:47Z | `ceb8e4f33c81f997…` | [20261202T120947Z.html](captures/tx-sos-rla-release-2026-11-16/20261202T120947Z.html) |
 
 ## VA: va-rla
 

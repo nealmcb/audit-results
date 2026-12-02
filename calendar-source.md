@@ -155,7 +155,10 @@ seed, or evidence published before a seed.
 | from Nov 30 | OH | Audit may begin (6 days after results are declared) | computed | https://codes.ohio.gov/ohio-revised-code/section-3505.331 |
 | Dec 1 | WI | WEC state certification (audit due before it in 2024) | computed | https://docs.legis.wisconsin.gov/statutes/statutes/7/70 |
 | Dec 1 | MD | Anne Arundel County RLA, 9 am, Glen Burnie | official | https://www.aacounty.org/elections/meeting-calendar/2026-general-election-risk-limiting-audit |
+| Dec 1 | OH | Lucas County amends and recertifies its results, adding 2,567 early in-person ballots left out of the certified count; Ohio House District 44's winner changes (see the [Ohio page](states/OH.md)) | official | https://www.13abc.com/2026/12/02/lucas-county-board-elections-apologizes-after-2567-early-voting-ballots-omitted-then-amended/ |
+| Dec 2 | OH | Ottawa County recounts its part of House District 44: no change | official | https://boe.ottawa.oh.gov/wp-content/uploads/2026/12/44th-District-Recount-results-for-Nov.-3-2026-election.pdf |
 | Dec 2 | MD | RLA completion deadline | official | https://elections.maryland.gov/elections/2026/2026_Election_Calendar.pdf |
+| Dec 3 | OH | Lucas County recounts House District 44 and Sylvania Issue 14, from 8:30 am, Early Vote Center, 3737 W. Sylvania Ave., Toledo; its audit follows once the recounts are certified | official | https://www.lucascountyohiovotes.gov/public_notices/index.php |
 | Dec 3 | MD | State Board of Canvassers certifies | official | https://elections.maryland.gov/elections/2026/2026_Election_Calendar.pdf |
 | Dec 3 | CA | County canvass deadline (1% manual tallies done before it) | computed | https://www.sos.ca.gov/administration/news-releases-and-advisories/2026-news-releases-and-advisories/office-california-secretary-state-issues-unprocessed-ballot-report |
 | Dec 3 | WA | State certification | computed | https://app.leg.wa.gov/RCW/default.aspx?cite=29A.60.250 |

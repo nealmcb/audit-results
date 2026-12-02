@@ -21,8 +21,8 @@ Nevada's 2026 audits so far, from the certificates:
 
 | Election | Contests | Method and risk limit | Seed | Counties; ballots audited | Result |
 |---|---|---|---|---|---|
-| [2026 Primary](../evidence/NV/2026%20Primary%20RLA%20Certificate%20of%20Completion.pdf) (certified June 23) | Secretary of State (REP) statewide, and one contest in each participating county | Ballot comparison, 5% | 96563554651611938493 | 17; 109 | "no variations found during the audit" |
-| [2026 Churchill Special](../evidence/NV/2026%20Churchill%20Special%20RLA%20Certificate%20of%20Completion.pdf) (certified August 10) | City of Fallon, Ward 1 (NP) | Ballot comparison, 5% | 08886551305728034600 | 1; 6 | "no variations found during the audit" |
+| [2026 Primary](../../evidence/NV/2026%20Primary%20RLA%20Certificate%20of%20Completion.pdf) (certified June 23) | Secretary of State (REP) statewide, and one contest in each participating county | Ballot comparison, 5% | 96563554651611938493 | 17; 109 | "no variations found during the audit" |
+| [2026 Churchill Special](../../evidence/NV/2026%20Churchill%20Special%20RLA%20Certificate%20of%20Completion.pdf) (certified August 10) | City of Fallon, Ward 1 (NP) | Ballot comparison, 5% | 08886551305728034600 | 1; 6 | "no variations found during the audit" |
 
 Both audits used Arlo by VotingWorks. The certificate for the November 3 general election is
 expected after the county canvass on November 24.
