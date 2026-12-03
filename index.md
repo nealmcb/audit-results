@@ -26,6 +26,8 @@ check it.
 - **[Calendar](calendar.md)**: audit dates for all 50 states and DC, each marked official,
   computed from statute, news, precedent or unverified, with its source.
 - **[States](states/index.md)**: one page per state, with its dates and the pages we watch.
+- **[Audited contests](contests.md)**: every audited contest we know of, with its margin and
+  sample size, from the states' audit reports.
 - **[Captures](captures.md)**: timestamped, hashed copies of state audit pages, taken every 30
   minutes, so anyone can see what was public before each random draw.
 - **[News](news.md)**: articles and official posts about the 2026 audits, tagged by state.

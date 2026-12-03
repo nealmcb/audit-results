@@ -34,7 +34,7 @@ https://www.arapahoeco.gov/_assets_/plugins/revizeCalendar/calendar_data_handler
 
 county calendar event data: RLA Wed Nov 18, canvass Fri Nov 20 (events 351, 352)
 
-Watched since 2026-11-17T01:29:58Z.
+Watched since 2026-11-17T01:29:58Z; fetched successfully until 2026-12-02T12:09:44Z, refused since (HTTP 403).
 
 | Changed at (UTC) | sha256 | Copy |
 |---|---|---|
@@ -564,6 +564,7 @@ Watched since 2026-11-12T05:24:58Z.
 | 2026-11-30T20:26:58Z | `49b74c8fde44a1eb…` | [20261130T202658Z.html](captures/ga-richmond-rla-notice/20261130T202658Z.html) |
 | 2026-12-02T12:09:39Z | `868286a746a4bd3b…` | [20261202T120939Z.html](captures/ga-richmond-rla-notice/20261202T120939Z.html) |
 | 2026-12-02T15:40:21Z | `1becc12db78b61dc…` | [20261202T154021Z.html](captures/ga-richmond-rla-notice/20261202T154021Z.html) |
+| 2026-12-03T07:14:21Z | `f687b86ecd7d4247…` | [20261203T071421Z.html](captures/ga-richmond-rla-notice/20261203T071421Z.html) |
 
 ## GA: ga-sos-audit-information
 

@@ -1,0 +1,475 @@
+---
+layout: default
+title: Audited contests
+---
+
+
+# Audited contests
+
+Every contest we know was audited after the November 3, 2026 general election, with its reported margin and the size of the audit's sample, from the states' own audit reports. The **diluted margin** is the margin divided by the ballots in the audit's universe; the smaller it is, the larger the sample a risk-limiting audit needs. Contests and states are added as their reports appear. The data are in [audited-contests.csv](https://github.com/nealmcb/audit-results/blob/main/data/audited-contests.csv), built by `scripts/audited_contests.py`. One sampled ballot or batch often counts toward several contests, so a state's per-contest samples don't add up to the number of ballots or batches it drew.
+
+| State | Contests | Method | Risk limit | Sample per contest |
+|---|---|---|---|---|
+| <a href="#arizona" style="white-space: nowrap">Arizona</a> | 65 | hand count |  | 2–6 polling places and early-ballot batches; vote centers and early-ballot batches |
+| <a href="#colorado" style="white-space: nowrap">Colorado</a> | 71 | ballot comparison | 3% | 23–273 ballot cards |
+| <a href="#georgia" style="white-space: nowrap">Georgia</a> | 20 | batch comparison | 5% | 7–67 batches |
+| <a href="#maryland" style="white-space: nowrap">Maryland</a> | 1 | batch comparison (Arlo) | 10% |   |
+| <a href="#minnesota" style="white-space: nowrap">Minnesota</a> | 10 | hand count |  | 6–223 precincts |
+| <a href="#new-hampshire" style="white-space: nowrap">New Hampshire</a> | 9 | device audit |  | 1 device |
+| <a href="#pennsylvania" style="white-space: nowrap">Pennsylvania</a> | 1 | batch comparison | 10% | 14 batches |
+| <a href="#rhode-island" style="white-space: nowrap">Rhode Island</a> | 2 | risk-limiting audit | 9% | 14 batches |
+| <a href="#south-carolina" style="white-space: nowrap">South Carolina</a> | 170 | hand count |  | 1–2 early-voting centers; precincts; precincts and early-voting centers; wards |
+| <a href="#texas" style="white-space: nowrap">Texas</a> | 2 | hand count (sample); risk-limiting audit (Arlo) | 10% |   |
+| <a href="#virginia" style="white-space: nowrap">Virginia</a> | 1 | batch comparison | 10% |   |
+| <a href="#washington" style="white-space: nowrap">Washington</a> | 6 | ballot comparison (Arlo) | 5% |   |
+| <a href="#wisconsin" style="white-space: nowrap">Wisconsin</a> | 1 | voting equipment audit |  | 3 wards |
+
+## Arizona
+
+| Contest | Where | How chosen | Margin (votes) | Diluted margin | Sample | Outcome |
+|---|---|---|---|---|---|---|
+| Corporation Commissioner | Apache County | random draw (by lot, party county chairs or designees) |  |  | 2 vote centers and early-ballot batches (800 ballots) | no discrepancies |
+| Proposition 144 | Apache County | random draw (by lot, party county chairs or designees) |  |  | 2 vote centers and early-ballot batches (800 ballots) | no discrepancies |
+| U.S. Representative in Congress District 2 | Apache County | random draw (by lot, party county chairs or designees) |  |  | 2 vote centers and early-ballot batches (800 ballots) | no discrepancies |
+| State Representative District 6 | Apache County | random draw (by lot, party county chairs or designees) |  |  | 2 vote centers and early-ballot batches (800 ballots) | no discrepancies |
+| Attorney General | Apache County | random draw (by lot, party county chairs or designees) |  |  | 2 vote centers and early-ballot batches (800 ballots) | no discrepancies |
+| U.S. Representative in Congress District 7 | Cochise County | random draw (by lot, party county chairs or designees) |  |  | 2 vote centers and early-ballot batches (2,210 ballots) | 100% accuracy (no differences) |
+| Governor and Lieutenant Governor | Cochise County | random draw (by lot, party county chairs or designees) |  |  | 2 vote centers and early-ballot batches (2,210 ballots) | 100% accuracy (no differences) |
+| State Senator District 19 | Cochise County | random draw (by lot, party county chairs or designees) |  |  | 2 vote centers and early-ballot batches (2,210 ballots) | 100% accuracy (no differences) |
+| Proposition 144 | Cochise County | random draw (by lot, party county chairs or designees) |  |  | 2 vote centers and early-ballot batches (2,210 ballots) | 100% accuracy (no differences) |
+| Attorney General | Coconino County | random draw (by lot, party county chairs or designees) |  |  | 2 polling places and early-ballot batches (834 ballots) | zero discrepancies |
+| Superintendent of Public Instruction | Coconino County | random draw (by lot, party county chairs or designees) |  |  | 2 polling places and early-ballot batches (834 ballots) | zero discrepancies |
+| Proposition 320 | Coconino County | random draw (by lot, party county chairs or designees) |  |  | 2 polling places and early-ballot batches (834 ballots) | zero discrepancies |
+| U.S. Representative in Congress District 2 | Coconino County | random draw (by lot, party county chairs or designees) |  |  | 2 polling places and early-ballot batches (834 ballots) | zero discrepancies |
+| State Representative District 7 | Coconino County | random draw (by lot, party county chairs or designees) |  |  | 2 polling places and early-ballot batches (834 ballots) | zero discrepancies |
+| U.S. Representative in Congress District 2 | Gila County | random draw (by lot, party county chairs or designees) |  |  | 2 vote centers and early-ballot batches | matched |
+| Secretary of State | Gila County | random draw (by lot, party county chairs or designees) |  |  | 2 vote centers and early-ballot batches | matched |
+| Superintendent of Public Instruction | Gila County | random draw (by lot, party county chairs or designees) |  |  | 2 vote centers and early-ballot batches | matched |
+| State Representative District 7 | Gila County | random draw (by lot, party county chairs or designees) |  |  | 2 vote centers and early-ballot batches | matched |
+| Proposition 142 | Gila County | random draw (by lot, party county chairs or designees) |  |  | 2 vote centers and early-ballot batches | early ballots: 2-vote difference (No 105 hand vs 103 machine; margin 1.1%), within the designated margin of 3 votes or 1% |
+| U.S. Representative in Congress District 2 | Graham County | random draw (by lot, party county chairs or designees) |  |  | 2 vote centers and early-ballot batches (309 ballots) | no discrepancies |
+| State Treasurer | Graham County | random draw (by lot, party county chairs or designees) |  |  | 2 vote centers and early-ballot batches (309 ballots) | no discrepancies |
+| Proposition 320 | Graham County | random draw (by lot, party county chairs or designees) |  |  | 2 vote centers and early-ballot batches (309 ballots) | no discrepancies |
+| State Senator District 6 | Graham County | random draw (by lot, party county chairs or designees) |  |  | 2 vote centers and early-ballot batches (309 ballots) | no discrepancies |
+| U.S. Representative in Congress District 6 | Greenlee County | random draw (by lot, party county chairs or designees) |  |  | 2 vote centers and early-ballot batches | zero discrepancies |
+| State Representative District 19 | Greenlee County | random draw (by lot, party county chairs or designees) |  |  | 2 vote centers and early-ballot batches | zero discrepancies |
+| Governor and Lieutenant Governor | Greenlee County | random draw (by lot, party county chairs or designees) |  |  | 2 vote centers and early-ballot batches | zero discrepancies |
+| Proposition 319 | Greenlee County | random draw (by lot, party county chairs or designees) |  |  | 2 vote centers and early-ballot batches | zero discrepancies |
+| Secretary of State | La Paz County | random draw (by lot, party county chairs or designees) |  |  | 2 vote centers and early-ballot batches | no discrepancies |
+| Proposition 142 | La Paz County | random draw (by lot, party county chairs or designees) |  |  | 2 vote centers and early-ballot batches | no discrepancies |
+| State Representative District 30 | La Paz County | random draw (by lot, party county chairs or designees) |  |  | 2 vote centers and early-ballot batches | no discrepancies |
+| U.S. Representative in Congress District 9 | La Paz County | random draw (by lot, party county chairs or designees) |  |  | 2 vote centers and early-ballot batches | no discrepancies |
+| U.S. Representative in Congress (all districts in county) | Maricopa County | random draw (by lot, party county chairs or designees) |  |  | 6 vote centers and early-ballot batches (11,938 ballots) | vote centers: 3-vote difference (0.045%); early: none; within 1% designated margin |
+| Corporation Commissioner | Maricopa County | random draw (by lot, party county chairs or designees) |  |  | 6 vote centers and early-ballot batches (11,938 ballots) | vote centers: 7-vote difference (0.059%); early: 1 (0.011%, batch 1); within 1% designated margin |
+| State Senator (all districts in county) | Maricopa County | random draw (by lot, party county chairs or designees) |  |  | 6 vote centers and early-ballot batches (11,938 ballots) | vote centers: 3-vote difference (0.046%); early: none; within 1% designated margin |
+| Proposition 316 | Maricopa County | random draw (by lot, party county chairs or designees) |  |  | 6 vote centers and early-ballot batches (11,938 ballots) | vote centers: 4-vote absolute difference (0.063%), net 0; early: none; within 1% designated margin |
+| Superintendent of Public Instruction | Mohave County | random draw (by lot, party county chairs or designees) |  |  | 2 polling places and early-ballot batches | no difference |
+| Proposition 316 | Mohave County | random draw (by lot, party county chairs or designees) |  |  | 2 polling places and early-ballot batches | no difference |
+| State Representative District 30 | Mohave County | random draw (by lot, party county chairs or designees) |  |  | 2 polling places and early-ballot batches | 1-vote difference at precinct 219 (0.09%), within the margin of less than 1% |
+| U.S. Representative in Congress District 9 | Mohave County | random draw (by lot, party county chairs or designees) |  |  | 2 polling places and early-ballot batches | 1-vote difference at precinct 219 (0.13%), within the margin of less than 1% |
+| U.S. Representative in Congress District 2 | Navajo County | random draw (by lot, party county chairs or designees) |  |  | 2 vote centers and early-ballot batches (748 ballots) | vote centers matched after justification of one electronically adjudicated ballot; early ballots no discrepancies |
+| State Senator District 7 | Navajo County | random draw (by lot, party county chairs or designees) |  |  | 2 vote centers and early-ballot batches (748 ballots) | vote centers matched after justification of one electronically adjudicated ballot; early ballots no discrepancies |
+| State Representative District 6 | Navajo County | random draw (by lot, party county chairs or designees) |  |  | 2 vote centers and early-ballot batches (748 ballots) | vote centers matched after justification of one electronically adjudicated ballot; early ballots no discrepancies |
+| State Treasurer | Navajo County | random draw (by lot, party county chairs or designees) |  |  | 2 vote centers and early-ballot batches (748 ballots) | vote centers matched after justification of one electronically adjudicated ballot; early ballots no discrepancies |
+| Proposition 144 | Navajo County | random draw (by lot, party county chairs or designees) |  |  | 2 vote centers and early-ballot batches (748 ballots) | vote centers matched after justification of one electronically adjudicated ballot; early ballots no discrepancies |
+| Governor and Lieutenant Governor | Pima County | random draw (by lot, party county chairs or designees) |  |  | 3 vote centers and early-ballot batches | early: 1-vote difference (0.03%); vote centers: none; within variance |
+| Proposition 318 | Pima County | random draw (by lot, party county chairs or designees) |  |  | 3 vote centers and early-ballot batches | early: 1-vote difference (0.03%); vote centers: none; within variance |
+| U.S. Representative in Congress (Districts 6 and 7) | Pima County | random draw (by lot, party county chairs or designees) |  |  | 3 vote centers and early-ballot batches | early: 1-vote difference (0.03%); vote centers: none; within variance |
+| State Representative (Districts 16-23 as on ballot) | Pima County | random draw (by lot, party county chairs or designees) |  |  | 3 vote centers and early-ballot batches | no differences |
+| U.S. Representative in Congress (Districts 2, 5, 6, 7) | Pinal County | random draw (by lot, party county chairs or designees) |  |  | 3 polling places and early-ballot batches | no discrepancies |
+| Proposition 319 | Pinal County | random draw (by lot, party county chairs or designees) |  |  | 3 polling places and early-ballot batches | no discrepancies |
+| Superintendent of Public Instruction | Pinal County | random draw (by lot, party county chairs or designees) |  |  | 3 polling places and early-ballot batches | no discrepancies |
+| State Representative (Districts 7, 10, 15, 16, 17) | Pinal County | random draw (by lot, party county chairs or designees) |  |  | 3 polling places and early-ballot batches | no discrepancies |
+| State Mine Inspector | Santa Cruz County | random draw (by lot, party county chairs or designees) |  |  | 2 vote centers and early-ballot batches | 1-vote difference at VC 8 (0.541%), under the 3-vote designated margin |
+| Proposition 144 | Santa Cruz County | random draw (by lot, party county chairs or designees) |  |  | 2 vote centers and early-ballot batches | no difference |
+| State Senator District 19 | Santa Cruz County | random draw (by lot, party county chairs or designees) |  |  | 2 vote centers and early-ballot batches | no difference |
+| State Senator District 21 | Santa Cruz County | random draw (by lot, party county chairs or designees) |  |  | 2 vote centers and early-ballot batches | 1-vote difference at VC 9 (0.461%), under the 3-vote designated margin |
+| U.S. Representative in Congress District 7 | Santa Cruz County | random draw (by lot, party county chairs or designees) |  |  | 2 vote centers and early-ballot batches | 1-vote difference at VC 9 (0.446%), under the 3-vote designated margin |
+| U.S. Representative in Congress District 2 | Yavapai County | random draw (by lot, party county chairs or designees) |  |  | 2 vote centers and early-ballot batches | no discrepancies |
+| Governor and Lieutenant Governor | Yavapai County | random draw (by lot, party county chairs or designees) |  |  | 2 vote centers and early-ballot batches | no discrepancies |
+| State Representative District 30 | Yavapai County | random draw (by lot, party county chairs or designees) |  |  | 2 vote centers and early-ballot batches | no discrepancies |
+| Proposition 142 | Yavapai County | random draw (by lot, party county chairs or designees) |  |  | 2 vote centers and early-ballot batches | no discrepancies |
+| U.S. Representative in Congress District 7 | Yuma County | random draw (by lot, party county chairs or designees) |  |  | 2 vote centers and early-ballot batches | no difference |
+| State Representative District 23 | Yuma County | random draw (by lot, party county chairs or designees) |  |  | 2 vote centers and early-ballot batches | no difference |
+| Superintendent of Public Instruction | Yuma County | random draw (by lot, party county chairs or designees) |  |  | 2 vote centers and early-ballot batches | 1-vote difference at Main Library (0.07%); board did not investigate further |
+| Proposition 319 | Yuma County | random draw (by lot, party county chairs or designees) |  |  | 2 vote centers and early-ballot batches | no difference |
+
+Sources: <https://apps.azsos.gov/election/2026/handcount/2026_General_HandCount_Apache.pdf>, <https://apps.azsos.gov/election/2026/handcount/2026_General_HandCount_Cochise.pdf>, <https://apps.azsos.gov/election/2026/handcount/2026_General_HandCount_Gila.pdf>, <https://apps.azsos.gov/election/2026/handcount/2026_General_HandCount_Graham.pdf>, <https://apps.azsos.gov/election/2026/handcount/2026_General_HandCount_Greenlee.pdf>, <https://apps.azsos.gov/election/2026/handcount/2026_General_HandCount_LaPaz.pdf>, <https://apps.azsos.gov/election/2026/handcount/2026_General_HandCount_Maricopa.pdf>, <https://apps.azsos.gov/election/2026/handcount/2026_General_HandCount_Mohave.pdf>, <https://apps.azsos.gov/election/2026/handcount/2026_General_HandCount_Navajo.pdf>, <https://apps.azsos.gov/election/2026/handcount/2026_General_HandCount_Pima.pdf>, <https://apps.azsos.gov/election/2026/handcount/2026_General_HandCount_Pinal.pdf>, <https://apps.azsos.gov/election/2026/handcount/2026_General_HandCount_Santa_Cruz.pdf>, <https://apps.azsos.gov/election/2026/handcount/2026_General_HandCount_Yavapai.pdf>, <https://apps.azsos.gov/election/2026/handcount/2026_General_HandCount_Yuma.pdf>, <https://apps.azsos.gov/election/2026/handcount/coconino-ge/Hand-Count-Audit-Report-Secretary-State-November-3-General-Election.pdf>
+
+## Colorado
+
+| Contest | Where | How chosen | Margin (votes) | Diluted margin | Sample | Outcome |
+|---|---|---|---|---|---|---|
+| Attorney General | statewide | targeted | 477,667 | 10.9% | 68 ballot cards | risk limit met |
+| Governor / Lieutenant Governor | statewide | targeted | 748,386 | 17.1% | 44 ballot cards | risk limit met |
+| Secretary of State | statewide | targeted | 624,522 | 14.2% | 53 ballot cards | risk limit met |
+| State Treasurer | statewide | targeted | 536,415 | 12.2% | 61 ballot cards | risk limit met |
+| United States Senator | statewide | targeted | 687,174 | 15.7% | 48 ballot cards | risk limit met |
+| Arapahoe County Commissioner - District 2 | Arapahoe | targeted | 14,504 | 2.7% | 273 ballot cards | risk limit met |
+| Archuleta County Ballot Issue 1A | Archuleta | targeted | 2,594 | 33.3% | 23 ballot cards | risk limit met |
+| Baca - Colorado Supreme Court Justice - Hood | Baca | county portion | 145 | 9.0% | 83 ballot cards | risk limit met |
+| Bent - Proposition 137 (STATUTORY) | Bent | county portion | 282 | 16.7% | 45 ballot cards | risk limit met |
+| Boulder County Ballot Issue 1A | Boulder | targeted | 29,605 | 8.3% | 89 ballot cards | risk limit met |
+| Boulder - Front Range Passenger Rail District Ballot Issue 7A | Boulder | county portion | 33,188 | 9.4% | 79 ballot cards | risk limit met |
+| Broomfield - Proposition 132 (STATUTORY) | Broomfield | county portion | 3,302 | 8.1% | 92 ballot cards | risk limit met |
+| Chaffee County Commissioner - District 3 | Chaffee | targeted | 2,127 | 16.1% | 47 ballot cards | risk limit met |
+| Cheyenne - Colorado Court of Appeals Judge - Harris | Cheyenne | county portion | 104 | 11.7% | 64 ballot cards | risk limit met |
+| City of Alamosa Ballot Issue 2A - Extension of Streets Trust Fund Sales Tax | Alamosa | targeted | 443 | 7.1% | 104 ballot cards | risk limit met |
+| City of Grand Junction Referred Measure 2B | Mesa | targeted | 3,663 | 4.7% | 156 ballot cards | risk limit met |
+| City of Holyoke Ballot Measure 2B Tax Reallocation | Phillips | targeted | 487 | 24.7% | 31 ballot cards | risk limit met |
+| City of Montrose Term Limits Ballot Question 2B | Montrose | targeted | 2,598 | 12.0% | 62 ballot cards | risk limit met |
+| City of Sterling Referred Ballot Issue 2A | Logan | targeted | 369 | 4.6% | 159 ballot cards | risk limit met |
+| City of Woodland Park Ballot Issue 2B | Teller | targeted | 1,461 | 10.1% | 73 ballot cards | risk limit met |
+| CLEAR CREEK COUNTY BALLOT ISSUE 1A | Clear Creek | targeted | 258 | 4.9% | 150 ballot cards | risk limit met |
+| Conejos County Sheriff | Conejos | targeted | 834 | 23.4% | 33 ballot cards | risk limit met |
+| Costilla County Sheriff | Costilla | targeted | 378 | 14.6% | 51 ballot cards | risk limit met |
+| Councilmember At-Large - Seat B | Denver | targeted | 32,729 | 5.2% | 141 ballot cards | risk limit met |
+| Crowley County Court Judge - Boyce | Crowley | targeted | 158 | 11.6% | 64 ballot cards | risk limit met |
+| Custer - Proposition 137 (STATUTORY) | Custer | county portion | 378 | 11.2% | 67 ballot cards | risk limit met |
+| Delta - Colorado Court of Appeals Judge - Moultrie | Delta | county portion | 2,702 | 12.1% | 62 ballot cards | risk limit met |
+| Denver - Front Range Passenger Rail District Ballot Issue 7A | Denver | county portion | 93,307 | 14.9% | 50 ballot cards | risk limit met |
+| Dolores County Sheriff | Dolores | targeted | 239 | 18.9% | 40 ballot cards | risk limit met |
+| Douglas County Ballot Question 200 | Douglas | targeted | 7,872 | 3.6% | 204 ballot cards | risk limit met |
+| Eagle County Sheriff | Eagle | targeted | 4,116 | 8.6% | 86 ballot cards | risk limit met |
+| Elbert - District Court Judge - 23rd Judicial District - Slade | Elbert | county portion | 1,895 | 10.8% | 69 ballot cards | risk limit met |
+| Fremont County Court Judge - Robak | Fremont | targeted | 1,462 | 7.0% | 106 ballot cards | risk limit met |
+| Garfield - Colorado Court of Appeals Judge - Sullivan | Garfield | county portion | 5,730 | 11.0% | 68 ballot cards | risk limit met |
+| Gilpin County Clerk and Recorder | Gilpin | targeted | 548 | 13.9% | 54 ballot cards | risk limit met |
+| Grand County Clerk and Recorder | Grand | targeted | 601 | 5.3% | 140 ballot cards | risk limit met |
+| Gunnison - Proposition 135 (STATUTORY) | Gunnison | county portion | 1,010 | 10.4% | 71 ballot cards | risk limit met |
+| Hinsdale - District Court Judge - 7th Judicial District - Jackson | Hinsdale | county portion | 85 | 16.6% | 45 ballot cards | risk limit met |
+| Huerfano - Proposition 136 (STATUTORY) | Huerfano | county portion | 554 | 14.4% | 52 ballot cards | risk limit met |
+| Jackson County Assessor | Jackson | targeted | 155 | 23.1% | 39 ballot cards | risk limit met in round 2 |
+| Kiowa County Ballot Issue 1B | Kiowa | targeted | 162 | 22.3% | 34 ballot cards | risk limit met |
+| Kit Carson County Assessor | Kit Carson | targeted | 479 | 16.0% | 47 ballot cards | risk limit met |
+| Lake County Commissioner District 1 | Lake | targeted | 562 | 16.3% | 46 ballot cards | risk limit met |
+| La Plata County Treasurer | La Plata | targeted | 3,190 | 10.4% | 71 ballot cards | risk limit met |
+| Larimer - Front Range Passenger Rail District Ballot Issue 7A | Larimer | county portion | 19,833 | 5.0% | 147 ballot cards | risk limit met |
+| Las Animas County Treasurer | Las Animas | targeted | 625 | 9.3% | 80 ballot cards | risk limit met |
+| LINCOLN COUNTY BALLOT ISSUE 1A: LODGING TAX | Lincoln | targeted | 259 | 12.8% | 58 ballot cards | risk limit met |
+| Mineral County Coroner | Mineral | targeted | 203 | 31.0% | 25 ballot cards | risk limit met |
+| Moffat County Court Judge - Hesson | Moffat | targeted | 594 | 11.0% | 68 ballot cards | risk limit met |
+| Montezuma County Commissioner District 1 | Montezuma | targeted | 1,617 | 12.6% | 70 ballot cards | risk limit met in round 2 |
+| Morgan - Proposition 137 (STATUTORY) | Morgan | county portion | 1,577 | 7.6% | 98 ballot cards | risk limit met |
+| Otero County Sheriff | Otero | targeted | 1,059 | 14.6% | 51 ballot cards | risk limit met |
+| Ouray County Ballot Issue 1A | Ouray | targeted | 467 | 12.9% | 58 ballot cards | risk limit met |
+| Park County Commissioner District 3 | Park | targeted | 1,214 | 12.2% | 61 ballot cards | risk limit met |
+| Pitkin County Commissioner - District 1 | Pitkin | targeted | 1,544 | 8.2% | 90 ballot cards | risk limit met |
+| Prowers - Colorado Court of Appeals Judge - Lum | Prowers | county portion | 367 | 9.0% | 83 ballot cards | risk limit met |
+| Representative to the 120th United States Congress - District 5 | El Paso | targeted | 15,815 | 4.9% | 150 ballot cards | risk limit met |
+| Rio Blanco County Ballot Question 1C | Rio Blanco | targeted | 450 | 14.9% | 50 ballot cards | risk limit met |
+| Rio Grande County Sheriff | Rio Grande | targeted | 1,254 | 25.4% | 30 ballot cards | risk limit met |
+| Routt - Proposition 135 (STATUTORY) | Routt | county portion | 787 | 5.5% | 135 ballot cards | risk limit met |
+| Saguache County Commissioner District 3 | Saguache | targeted | 461 | 16.1% | 47 ballot cards | risk limit met |
+| San Miguel County Sheriff | San Miguel | targeted | 354 | 8.4% | 88 ballot cards | risk limit met |
+| Sedgwick County Ballot Issue 1A | Sedgwick | targeted | 194 | 17.4% | 43 ballot cards | risk limit met |
+| State Representative - District 52 | Larimer | targeted | 18,279 | 4.6% | 159 ballot cards | risk limit met |
+| State Senator - District 20 | Jefferson | targeted | 18,044 | 2.9% | 257 ballot cards | risk limit met |
+| State Senator - District 24 | Adams | targeted | 15,803 | 3.8% | 194 ballot cards | risk limit met |
+| State Senator - District 3 | Pueblo | targeted | 5,985 | 4.3% | 171 ballot cards | risk limit met |
+| Summit School District RE-1 Ballot Issue 4A | Summit | targeted | 768 | 5.1% | 143 ballot cards | risk limit met |
+| Washington - District Court Judge - 13th Judicial District - Christiansen | Washington | county portion | 278 | 11.4% | 66 ballot cards | risk limit met |
+| Weld County Council - At-Large | Weld | targeted | 7,840 | 5.1% | 144 ballot cards | risk limit met |
+| Yuma - District Court Judge - 13th Judicial District - Christiansen | Yuma | county portion | 497 | 13.0% | 58 ballot cards | risk limit met |
+
+Sources: <https://www.sos.state.co.us/pubs/elections/RLA/2026/general/files/round2/>
+
+## Georgia
+
+| Contest | Where | How chosen | Margin (votes) | Diluted margin | Sample | Outcome |
+|---|---|---|---|---|---|---|
+| US Senate | statewide | targeted | 755,387 | 17.9% | 20 batches (81,625 ballots) | risk limit met (p = 0.037) |
+| Governor | statewide | targeted | 362,993 | 8.6% | 37 batches (129,464 ballots) | risk limit met (p = 0.043) |
+| Lieutenant Governor | statewide | targeted | 497,504 | 11.8% | 28 batches (108,038 ballots) | risk limit met (p = 0.044) |
+| Secretary of State | statewide | targeted | 474,873 | 11.3% | 30 batches (114,944 ballots) | risk limit met (p = 0.041) |
+| Attorney General | statewide | targeted | 464,250 | 11.0% | 30 batches (114,944 ballots) | risk limit met (p = 0.044) |
+| Commissioner of Agriculture | statewide | targeted | 320,840 | 7.6% | 41 batches (149,948 ballots) | risk limit met (p = 0.046) |
+| US House of Representatives - District 1 | district | targeted | 7,655 | 2.8% | 67 batches (150,994 ballots) | risk limit met (p = 0.048) |
+| US House of Representatives - District 2 | district | targeted | 52,784 | 21.4% | 15 batches (34,396 ballots) | risk limit met (p = 0.037) |
+| US House of Representatives - District 3 | district | targeted | 55,384 | 17.0% | 19 batches (59,799 ballots) | risk limit met (p = 0.037) |
+| US House of Representatives - District 4 | district | targeted | 171,696 | 64.3% | 7 batches (23,290 ballots) | risk limit met (p = 0.019) |
+| US House of Representatives - District 5 | district | targeted | 245,060 | 79.0% | 7 batches (41,886 ballots) | risk limit met (p = 0.017) |
+| US House of Representatives - District 6 | district | targeted | 201,645 | 61.1% | 8 batches (20,086 ballots) | risk limit met (p = 0.022) |
+| US House of Representatives - District 7 | district | targeted | 42,167 | 12.2% | 25 batches (96,358 ballots) | risk limit met (p = 0.045) |
+| US House of Representatives - District 8 | district | targeted | 55,163 | 20.6% | 16 batches (32,112 ballots) | risk limit met (p = 0.034) |
+| US House of Representatives - District 9 | district | targeted | 57,333 | 18.4% | 19 batches (70,737 ballots) | risk limit met (p = 0.041) |
+| US House of Representatives - District 10 | district | targeted | 23,720 | 7.2% | 38 batches (104,184 ballots) | risk limit met (p = 0.044) |
+| US House of Representatives - District 11 | district | targeted | 35,263 | 10.6% | 29 batches (89,779 ballots) | risk limit met (p = 0.044) |
+| US House of Representatives - District 12 | district | targeted | 11,268 | 4.1% | 61 batches (83,809 ballots) | risk limit met (p = 0.047) |
+| US House of Representatives - District 13 | district | targeted | 185,414 | 59.1% | 8 batches (27,881 ballots) | risk limit met (p = 0.024) |
+| US House of Representatives - District 14 | district | targeted | 50,384 | 17.4% | 18 batches (62,909 ballots) | risk limit met (p = 0.040) |
+
+Sources: <https://mcusercontent.com/bb95d9c7cf4b94c9f44421f7c/files/>
+
+## Maryland
+
+| Contest | Where | How chosen | Margin (votes) | Diluted margin | Sample | Outcome |
+|---|---|---|---|---|---|---|
+| Comptroller | statewide (24 jurisdictions) | random draw (by the State Administrator, Nov 12) | 808,737 | 35.4% |  | pending (county RLAs due by Dec 2; no results on hand) |
+
+Sources: <https://elections.maryland.gov/voting_system/ballot_audit_plan_manual.html>
+
+## Minnesota
+
+| Contest | Where | How chosen | Margin (votes) | Diluted margin | Sample | Outcome |
+|---|---|---|---|---|---|---|
+| U.S. Senator | statewide (87 counties) | random draw (by lot at each county canvass) |  |  | 223 precincts | not reported |
+| Governor | statewide (87 counties) | random draw (by lot at each county canvass) |  |  | 223 precincts | not reported |
+| U.S. Representative District 1 | Congressional District 1 | random draw (by lot at each county canvass) |  |  | 46 precincts | not reported |
+| U.S. Representative District 2 | Congressional District 2 | random draw (by lot at each county canvass) |  |  | 14 precincts | not reported |
+| U.S. Representative District 3 | Congressional District 3 | random draw (by lot at each county canvass) |  |  | 7 precincts | not reported |
+| U.S. Representative District 4 | Congressional District 4 | random draw (by lot at each county canvass) |  |  | 8 precincts | not reported |
+| U.S. Representative District 5 | Congressional District 5 | random draw (by lot at each county canvass) |  |  | 6 precincts | not reported |
+| U.S. Representative District 6 | Congressional District 6 | random draw (by lot at each county canvass) |  |  | 19 precincts | not reported |
+| U.S. Representative District 7 | Congressional District 7 | random draw (by lot at each county canvass) |  |  | 79 precincts | not reported |
+| U.S. Representative District 8 | Congressional District 8 | random draw (by lot at each county canvass) |  |  | 44 precincts | not reported |
+
+Sources: <https://www.sos.mn.gov/elections-voting/how-elections-work/post-election-reviews/>
+
+## New Hampshire
+
+| Contest | Where | How chosen | Margin (votes) | Diluted margin | Sample | Outcome |
+|---|---|---|---|---|---|---|
+| all contests on the ballot | Hudson (Hillsborough County) | random draw (one polling place per registered-voter quartile per vendor, Oct 16, not public) |  |  | 1 devices | within expected margins; differences of 1-2 votes in 5 contests (e.g. State Rep. Hillsborough 13) |
+| all contests on the ballot | Manchester Ward 7 (Hillsborough County) | random draw (one polling place per registered-voter quartile per vendor, Oct 16, not public) |  |  | 1 devices | within expected margins; differences of up to 8 votes per candidate in 15 contests; one ballot discrepancy in the hand examination (Statutory Question 2) |
+| all contests on the ballot | Concord Ward 4 (Merrimack County) | random draw (one polling place per registered-voter quartile per vendor, Oct 16, not public) |  |  | 1 devices | within expected margins |
+| all contests on the ballot | Laconia Ward 5 (Belknap County) | random draw (one polling place per registered-voter quartile per vendor, Oct 16, not public) |  |  | 1 devices | within expected margins |
+| all contests on the ballot | Moultonborough (Carroll County) | random draw (one polling place per registered-voter quartile per vendor, Oct 16, not public) |  |  | 1 devices | within expected margins |
+| all contests on the ballot | Portsmouth Ward 2 (Rockingham County) | random draw (one polling place per registered-voter quartile per vendor, Oct 16, not public) |  |  | 1 devices | within expected margins |
+| all contests on the ballot | Rochester Ward 3 (Strafford County) | random draw (one polling place per registered-voter quartile per vendor, Oct 16, not public) |  |  | 1 devices | within expected margins |
+| all contests on the ballot | Woodstock (Grafton County) | random draw (one polling place per registered-voter quartile per vendor, Oct 16, not public) |  |  | 1 devices | within expected margins |
+| all contests on the ballot | Nashua Ward 9 (Hillsborough County) | targeted (chosen by the Secretary of State, RSA 660:32) |  |  | 1 devices | within expected margins |
+
+Sources: <https://www.sos.nh.gov/sites/g/files/ehbemt561/files/media/media_document/2026-general-election-audit-report.pdf>
+
+## Pennsylvania
+
+| Contest | Where | How chosen | Margin (votes) | Diluted margin | Sample | Outcome |
+|---|---|---|---|---|---|---|
+| Governor | statewide | targeted | 1,115,188 | 22.2% | 14 batches (5,752 ballots) | risk limit met (p = 0.069) |
+
+Sources: <https://www.pa.gov/content/dam/copapwp-pagov/en/vote/elections/risk-limiting-audit-reports/2026-general-election/audit-report-november-3-2026-general-election-2026-11-19t1653z.csv>
+
+## Rhode Island
+
+| Contest | Where | How chosen | Margin (votes) | Diluted margin | Sample | Outcome |
+|---|---|---|---|---|---|---|
+| State Question 1 | statewide |  |  |  | 14 batches (13,490 ballots) | pending (audit set for Nov 23-24; no results on hand) |
+| Westerly Town Council | Westerly |  |  |  |  | pending (audit set for Nov 23-24; no sample or results on hand) |
+
+Sources: <https://elections.ri.gov/elections/risk-limiting-audit-center>, <https://elections.ri.gov/sites/g/files/xkgbur756/files/2026-11/ballots%20needed%20as%20pdf.pdf>
+
+## South Carolina
+
+| Contest | Where | How chosen | Margin (votes) | Diluted margin | Sample | Outcome |
+|---|---|---|---|---|---|---|
+| Secretary of State | Abbeville County | random draw (per the State Election Commission) |  |  | 2 precincts and early-voting centers | not reported |
+| Commissioner of Agriculture | Abbeville County | random draw (per the State Election Commission) |  |  | 1 precincts | not reported |
+| Secretary of State | Aiken County | random draw (per the State Election Commission) |  |  | 1 early-voting centers | not reported |
+| School Board, District 6 | Aiken County | random draw (per the State Election Commission) |  |  | 1 early-voting centers | not reported |
+| U.S. Senate | Aiken County | random draw (per the State Election Commission) |  |  | 1 precincts | not reported |
+| County Council, District 6 | Aiken County | random draw (per the State Election Commission) |  |  | 1 precincts | not reported |
+| Wastewater Treatment Facilities Referendum | Aiken County | random draw (per the State Election Commission) |  |  | 1 precincts | not reported |
+| Attorney General | Allendale County | random draw (per the State Election Commission) |  |  | 1 early-voting centers | not reported |
+| Soil and Water District Commission | Allendale County | random draw (per the State Election Commission) |  |  | 1 precincts | not reported |
+| Commissioner of Agriculture | Allendale County | random draw (per the State Election Commission) |  |  | 1 precincts | not reported |
+| State House of Representatives, District 8 | Anderson County | random draw (per the State Election Commission) |  |  | 1 early-voting centers | not reported |
+| Broadview Zoning Referendum | Anderson County | random draw (per the State Election Commission) |  |  | 1 early-voting centers | not reported |
+| Governor and Lieutenant Governor | Anderson County | random draw (per the State Election Commission) |  |  | 1 precincts | not reported |
+| Comptroller General | Anderson County | random draw (per the State Election Commission) |  |  | 1 precincts | not reported |
+| Watershed Conservation District, Three and Twenty | Anderson County | random draw (per the State Election Commission) |  |  | 1 precincts | not reported |
+| Secretary of State | Bamberg County | random draw (per the State Election Commission) |  |  | 1 early-voting centers | not reported |
+| U.S. Senate | Bamberg County | random draw (per the State Election Commission) |  |  | 1 precincts | not reported |
+| U.S. House of Representatives, District 6 | Bamberg County | random draw (per the State Election Commission) |  |  | 1 precincts | not reported |
+| Commissioner of Agriculture | Barnwell County | random draw (per the State Election Commission) |  |  | 1 early-voting centers | not reported |
+| State Superintendent of Education | Barnwell County | random draw (per the State Election Commission) |  |  | 1 precincts | not reported |
+| County Council, District 4 | Barnwell County | random draw (per the State Election Commission) |  |  | 1 precincts | not reported |
+| County Council, District 4 | Beaufort County | random draw (per the State Election Commission) |  |  | 1 early-voting centers | not reported |
+| Soil and Water District Commission | Beaufort County | random draw (per the State Election Commission) |  |  | 1 early-voting centers | not reported |
+| U.S. Senate | Beaufort County | random draw (per the State Election Commission) |  |  | 1 precincts | not reported |
+| Auditor | Beaufort County | random draw (per the State Election Commission) |  |  | 1 precincts | not reported |
+| Attorney General | Beaufort County | random draw (per the State Election Commission) |  |  | 1 precincts | not reported |
+| State House of Representatives, District 117 | Berkeley County | random draw (per the State Election Commission) |  |  | 1 early-voting centers | not reported |
+| Mayor, Hanahan | Berkeley County | random draw (per the State Election Commission) |  |  | 1 early-voting centers | not reported |
+| Attorney General | Berkeley County | random draw (per the State Election Commission) |  |  | 1 precincts | not reported |
+| State Superintendent of Education | Berkeley County | random draw (per the State Election Commission) |  |  | 2 precincts | not reported |
+| U.S. Senate | Calhoun County | random draw (per the State Election Commission) |  |  | 1 early-voting centers | not reported |
+| Attorney General | Calhoun County | random draw (per the State Election Commission) |  |  | 1 precincts | not reported |
+| School Board, District 2 | Calhoun County | random draw (per the State Election Commission) |  |  | 1 precincts | not reported |
+| School Board of Trustees, District 7 | Charleston County | random draw (per the State Election Commission) |  |  | 1 early-voting centers | not reported |
+| County Council, District 2 | Charleston County | random draw (per the State Election Commission) |  |  | 1 early-voting centers | not reported |
+| U.S. House of Representatives, District 1 | Charleston County | random draw (per the State Election Commission) |  |  | 1 precincts | not reported |
+| Comptroller General | Charleston County | random draw (per the State Election Commission) |  |  | 1 precincts | not reported |
+| U.S. Senate | Charleston County | random draw (per the State Election Commission) |  |  | 1 precincts | not reported |
+| Comptroller General | Cherokee County | random draw (per the State Election Commission) |  |  | 1 early-voting centers | not reported |
+| U.S. House of Representatives, District 5 | Cherokee County | random draw (per the State Election Commission) |  |  | 1 precincts | not reported |
+| Coroner | Cherokee County | random draw (per the State Election Commission) |  |  | 1 precincts | not reported |
+| Commissioner of Agriculture | Cherokee County | random draw (per the State Election Commission) |  |  | 1 precincts | not reported |
+| State Treasurer | Chester County | random draw (per the State Election Commission) |  |  | 1 early-voting centers | not reported |
+| Watershed Conservation District, Tinker's Creek | Chester County | random draw (per the State Election Commission) |  |  | 1 precincts | not reported |
+| Commissioner of Agriculture | Chester County | random draw (per the State Election Commission) |  |  | 1 precincts | not reported |
+| Probate Judge | Chesterfield County | random draw (per the State Election Commission) |  |  | 1 early-voting centers | not reported |
+| Attorney General | Chesterfield County | random draw (per the State Election Commission) |  |  | 1 precincts | not reported |
+| Soil and Water District Commission | Chesterfield County | random draw (per the State Election Commission) |  |  | 1 precincts | not reported |
+| Comptroller General | Chesterfield County | random draw (per the State Election Commission) |  |  | 1 precincts | not reported |
+| School Board, District 6 | Clarendon County | random draw (per the State Election Commission) |  |  | 1 early-voting centers | not reported |
+| Auditor | Clarendon County | random draw (per the State Election Commission) |  |  | 1 precincts | not reported |
+| Governor and Lieutenant Governor | Clarendon County | random draw (per the State Election Commission) |  |  | 1 precincts | not reported |
+| Commissioner of Agriculture | Clarendon County | random draw (per the State Election Commission) |  |  | 1 precincts | not reported |
+| Probate Judge | Colleton County | random draw (per the State Election Commission) |  |  | 2 precincts and early-voting centers | not reported |
+| County Treasurer | Colleton County | random draw (per the State Election Commission) |  |  | 1 precincts | not reported |
+| Soil and Water District Commission | Colleton County | random draw (per the State Election Commission) |  |  | 1 precincts | not reported |
+| Governor and Lieutenant Governor | Darlington County | random draw (per the State Election Commission) |  |  | 1 early-voting centers | not reported |
+| Comptroller General | Darlington County | random draw (per the State Election Commission) |  |  | 1 precincts | not reported |
+| Fire District Commissioner, Palmetto FD | Darlington County | random draw (per the State Election Commission) |  |  | 1 precincts | not reported |
+| School Board, District 3 | Darlington County | random draw (per the State Election Commission) |  |  | 1 precincts | not reported |
+| Capital Projects Sales Tax Referendum | Dillon County | random draw (per the State Election Commission) |  |  | 1 early-voting centers | not reported |
+| U.S. Senate | Dillon County | random draw (per the State Election Commission) |  |  | 1 precincts | not reported |
+| Auditor | Dillon County | random draw (per the State Election Commission) |  |  | 1 precincts | not reported |
+| State Treasurer | Dorchester County | random draw (per the State Election Commission) |  |  | 1 early-voting centers | not reported |
+| State House of Representatives, District 98 | Dorchester County | random draw (per the State Election Commission) |  |  | 1 early-voting centers | not reported |
+| Governor and Lieutenant Governor | Dorchester County | random draw (per the State Election Commission) |  |  | 1 precincts | not reported |
+| County Council, District 1 | Dorchester County | random draw (per the State Election Commission) |  |  | 1 precincts | not reported |
+| State House of Representatives, District 94 | Dorchester County | random draw (per the State Election Commission) |  |  | 1 precincts | not reported |
+| Secretary of State | Edgefield County | random draw (per the State Election Commission) |  |  | 1 early-voting centers | not reported |
+| School Board, District 2 | Edgefield County | random draw (per the State Election Commission) |  |  | 1 precincts | not reported |
+| U.S. Senate | Edgefield County | random draw (per the State Election Commission) |  |  | 1 precincts | not reported |
+| U.S. House of Representatives, District 5 | Fairfield County | random draw (per the State Election Commission) |  |  | 1 early-voting centers | not reported |
+| Probate Judge | Fairfield County | random draw (per the State Election Commission) |  |  | 1 precincts | not reported |
+| Soil and Water District Commission | Fairfield County | random draw (per the State Election Commission) |  |  | 1 precincts | not reported |
+| State House of Representatives, District 62 | Florence County | random draw (per the State Election Commission) |  |  | 1 early-voting centers | not reported |
+| U.S. House of Representatives, District 7 | Florence County | random draw (per the State Election Commission) |  |  | 1 precincts | not reported |
+| Auditor | Florence County | random draw (per the State Election Commission) |  |  | 1 precincts | not reported |
+| Soil and Water District Commission | Florence County | random draw (per the State Election Commission) |  |  | 1 wards | not reported |
+| State Superintendent of Education | Georgetown County | random draw (per the State Election Commission) |  |  | 1 early-voting centers | not reported |
+| School Board At Large | Georgetown County | random draw (per the State Election Commission) |  |  | 1 precincts | not reported |
+| Attorney General | Georgetown County | random draw (per the State Election Commission) |  |  | 1 precincts | not reported |
+| Local Option Sales Tax Referendum | Georgetown County | random draw (per the State Election Commission) |  |  | 1 precincts | not reported |
+| State House of Representatives, District 22 | Greenville County | random draw (per the State Election Commission) |  |  | 1 early-voting centers | not reported |
+| U.S. Senate | Greenville County | random draw (per the State Election Commission) |  |  | 1 early-voting centers | not reported |
+| Soil and Water District Commission | Greenville County | random draw (per the State Election Commission) |  |  | 1 precincts | not reported |
+| Governor and Lieutenant Governor | Greenville County | random draw (per the State Election Commission) |  |  | 1 precincts | not reported |
+| State Treasurer | Greenville County | random draw (per the State Election Commission) |  |  | 1 precincts | not reported |
+| Commissioner of Agriculture | Greenwood County | random draw (per the State Election Commission) |  |  | 1 early-voting centers | not reported |
+| U.S. Senate | Greenwood County | random draw (per the State Election Commission) |  |  | 1 precincts | not reported |
+| County Council, District 2 | Greenwood County | random draw (per the State Election Commission) |  |  | 1 precincts | not reported |
+| State Treasurer | Greenwood County | random draw (per the State Election Commission) |  |  | 1 precincts | not reported |
+| State Superintendent of Education | Hampton County | random draw (per the State Election Commission) |  |  | 1 early-voting centers | not reported |
+| Soil and Water District Commission | Hampton County | random draw (per the State Election Commission) |  |  | 2 precincts | not reported |
+| U.S. Senate | Horry County | random draw (per the State Election Commission) |  |  | 1 early-voting centers | not reported |
+| County Council, District 1 | Horry County | random draw (per the State Election Commission) |  |  | 1 early-voting centers | not reported |
+| Board of Education District, District 1 | Horry County | random draw (per the State Election Commission) |  |  | 1 precincts | not reported |
+| State Treasurer | Horry County | random draw (per the State Election Commission) |  |  | 1 precincts | not reported |
+| Attorney General | Horry County | random draw (per the State Election Commission) |  |  | 1 precincts | not reported |
+| State House of Representatives, District 120 | Jasper County | random draw (per the State Election Commission) |  |  | 1 early-voting centers | not reported |
+| U.S. Senate | Jasper County | random draw (per the State Election Commission) |  |  | 1 precincts | not reported |
+| Commissioner of Agriculture | Jasper County | random draw (per the State Election Commission) |  |  | 1 precincts | not reported |
+| Secretary of State | Jasper County | random draw (per the State Election Commission) |  |  | 1 precincts | not reported |
+| Secretary of State | Kershaw County | random draw (per the State Election Commission) |  |  | 1 early-voting centers | not reported |
+| Coroner | Kershaw County | random draw (per the State Election Commission) |  |  | 2 precincts | not reported |
+| U.S. House of Representatives, District 5 | Kershaw County | random draw (per the State Election Commission) |  |  | 1 precincts | not reported |
+| County Council, District 4 | Lancaster County | random draw (per the State Election Commission) |  |  | 1 early-voting centers | not reported |
+| Secretary of State | Lancaster County | random draw (per the State Election Commission) |  |  | 1 precincts | not reported |
+| Solicitor Circuit 6 | Lancaster County | random draw (per the State Election Commission) |  |  | 1 precincts | not reported |
+| School Board, District 1 | Lancaster County | random draw (per the State Election Commission) |  |  | 1 precincts | not reported |
+| State House of Representatives, District 14 | Laurens County | random draw (per the State Election Commission) |  |  | 1 early-voting centers | not reported |
+| State Treasurer | Laurens County | random draw (per the State Election Commission) |  |  | 2 precincts | not reported |
+| Probate Judge | Laurens County | random draw (per the State Election Commission) |  |  | 1 precincts | not reported |
+| Attorney General | Lee County | random draw (per the State Election Commission) |  |  | 1 early-voting centers | not reported |
+| State Treasurer | Lee County | random draw (per the State Election Commission) |  |  | 1 precincts | not reported |
+| Soil and Water District Commission | Lee County | random draw (per the State Election Commission) |  |  | 1 precincts | not reported |
+| Comptroller General | Lexington County | random draw (per the State Election Commission) |  |  | 2 precincts and early-voting centers | not reported |
+| County Council, District 7 | Lexington County | random draw (per the State Election Commission) |  |  | 1 early-voting centers | not reported |
+| U.S. House of Representatives, District 2 | Lexington County | random draw (per the State Election Commission) |  |  | 1 precincts | not reported |
+| Secretary of State | Lexington County | random draw (per the State Election Commission) |  |  | 1 precincts | not reported |
+| Solicitor Circuit 12 | Marion County | random draw (per the State Election Commission) |  |  | 1 early-voting centers | not reported |
+| U.S. Senate | Marion County | random draw (per the State Election Commission) |  |  | 1 precincts | not reported |
+| Governor and Lieutenant Governor | Marion County | random draw (per the State Election Commission) |  |  | 1 precincts | not reported |
+| Mayor, Blenheim | Marlboro County | random draw (per the State Election Commission) |  |  | 1 early-voting centers | not reported |
+| Comptroller General | Marlboro County | random draw (per the State Election Commission) |  |  | 1 precincts | not reported |
+| Governor and Lieutenant Governor | Marlboro County | random draw (per the State Election Commission) |  |  | 1 precincts | not reported |
+| County Council, District 5 | McCormick County | random draw (per the State Election Commission) |  |  | 1 early-voting centers | not reported |
+| McCormick School District Referendum | McCormick County | random draw (per the State Election Commission) |  |  | 1 precincts | not reported |
+| Comptroller General | McCormick County | random draw (per the State Election Commission) |  |  | 1 precincts | not reported |
+| Town Council, Pomaria | Newberry County | random draw (per the State Election Commission) |  |  | 1 early-voting centers | not reported |
+| School Board, District 5 | Newberry County | random draw (per the State Election Commission) |  |  | 1 wards | not reported |
+| Soil and Water District Commission | Newberry County | random draw (per the State Election Commission) |  |  | 1 precincts | not reported |
+| Attorney General | Newberry County | random draw (per the State Election Commission) |  |  | 1 precincts | not reported |
+| City of Westminster Municipal Tax Referendum | Oconee County | random draw (per the State Election Commission) |  |  | 1 early-voting centers | not reported |
+| Soil and Water District Commission | Oconee County | random draw (per the State Election Commission) |  |  | 1 precincts | not reported |
+| State Treasurer | Oconee County | random draw (per the State Election Commission) |  |  | 1 precincts | not reported |
+| Fire District Commissioner, Keowee Fire Protection | Oconee County | random draw (per the State Election Commission) |  |  | 1 precincts | not reported |
+| School Board, District 5 | Orangeburg County | random draw (per the State Election Commission) |  |  | 1 early-voting centers | not reported |
+| Auditor | Orangeburg County | random draw (per the State Election Commission) |  |  | 1 precincts | not reported |
+| Secretary of State | Orangeburg County | random draw (per the State Election Commission) |  |  | 1 precincts | not reported |
+| State House of Representatives, District 93 | Orangeburg County | random draw (per the State Election Commission) |  |  | 1 precincts | not reported |
+| Town Council, Central | Pickens County | random draw (per the State Election Commission) |  |  | 2 precincts and early-voting centers | not reported |
+| Secretary of State | Pickens County | random draw (per the State Election Commission) |  |  | 1 precincts | not reported |
+| State Superintendent of Education | Pickens County | random draw (per the State Election Commission) |  |  | 1 precincts | not reported |
+| State Superintendent of Education | Richland County | random draw (per the State Election Commission) |  |  | 1 early-voting centers | not reported |
+| State House of Representatives, District 78 | Richland County | random draw (per the State Election Commission) |  |  | 1 early-voting centers | not reported |
+| County Council, District 11 | Richland County | random draw (per the State Election Commission) |  |  | 1 precincts | not reported |
+| State House of Representatives, District 74 | Richland County | random draw (per the State Election Commission) |  |  | 1 wards | not reported |
+| Secretary of State | Richland County | random draw (per the State Election Commission) |  |  | 1 wards | not reported |
+| Governor and Lieutenant Governor | Saluda County | random draw (per the State Election Commission) |  |  | 1 early-voting centers | not reported |
+| Commissioner of Agriculture | Saluda County | random draw (per the State Election Commission) |  |  | 1 precincts | not reported |
+| Secretary of State | Saluda County | random draw (per the State Election Commission) |  |  | 1 precincts | not reported |
+| Comptroller General | Spartanburg County | random draw (per the State Election Commission) |  |  | 1 early-voting centers | not reported |
+| State Treasurer | Spartanburg County | random draw (per the State Election Commission) |  |  | 1 early-voting centers | not reported |
+| U.S. House of Representatives, District 5 | Spartanburg County | random draw (per the State Election Commission) |  |  | 1 precincts | not reported |
+| Spartanburg County School District 2, Referendum 2 | Spartanburg County | random draw (per the State Election Commission) |  |  | 1 precincts | not reported |
+| County Council Chair | Spartanburg County | random draw (per the State Election Commission) |  |  | 1 precincts | not reported |
+| County Council, District 2 | Sumter County | random draw (per the State Election Commission) |  |  | 1 early-voting centers | not reported |
+| Secretary of State | Sumter County | random draw (per the State Election Commission) |  |  | 1 precincts | not reported |
+| Commissioner of Agriculture | Sumter County | random draw (per the State Election Commission) |  |  | 1 precincts | not reported |
+| State House of Representatives, District 51 | Sumter County | random draw (per the State Election Commission) |  |  | 1 precincts | not reported |
+| County Supervisor | Union County | random draw (per the State Election Commission) |  |  | 1 early-voting centers | not reported |
+| Commissioner of Agriculture | Union County | random draw (per the State Election Commission) |  |  | 1 wards | not reported |
+| Governor and Lieutenant Governor | Union County | random draw (per the State Election Commission) |  |  | 1 precincts | not reported |
+| Soil and Water District Commission | Williamsburg County | random draw (per the State Election Commission) |  |  | 1 early-voting centers | not reported |
+| Secretary of State | Williamsburg County | random draw (per the State Election Commission) |  |  | 1 precincts | not reported |
+| School Board At Large | Williamsburg County | random draw (per the State Election Commission) |  |  | 1 precincts | not reported |
+| State House of Representatives, District 46 | York County | random draw (per the State Election Commission) |  |  | 2 precincts and early-voting centers | not reported |
+| Commissioner of Agriculture | York County | random draw (per the State Election Commission) |  |  | 1 early-voting centers | not reported |
+| Probate Judge | York County | random draw (per the State Election Commission) |  |  | 1 precincts | not reported |
+| State Superintendent of Education | York County | random draw (per the State Election Commission) |  |  | 1 precincts | not reported |
+
+Sources: <https://scvotes.gov/wp-content/uploads/2026/11/EVCsPctsContests-1.pdf>
+
+## Texas
+
+| Contest | Where | How chosen | Margin (votes) | Diluted margin | Sample | Outcome |
+|---|---|---|---|---|---|---|
+| U.S. Senate | statewide | targeted (chosen by the Secretary of State) |  |  |  | supported the reported winner (news report); official results not posted |
+| U.S. Senate; Chief Justice, Supreme Court; one local race per county | each county using electronic equipment | targeted (statewide races by the Secretary of State; local race by each county) |  |  |  | not reported |
+
+Sources: <https://www.sos.state.tx.us/about/newsreleases/2026/111626.shtml>
+
+## Virginia
+
+| Contest | Where | How chosen | Margin (votes) | Diluted margin | Sample | Outcome |
+|---|---|---|---|---|---|---|
+| U.S. Congressional District 3 | Chesapeake, Hampton, Newport News, Norfolk, Portsmouth |  |  |  |  | pending (audit Nov 19; no results on hand) |
+
+Sources: <https://www.elections.virginia.gov/resultsreports/election-security/rla>
+
+## Washington
+
+| Contest | Where | How chosen | Margin (votes) | Diluted margin | Sample | Outcome |
+|---|---|---|---|---|---|---|
+| Supreme Court Justice Position 7 | statewide (all 39 counties) | random draw (by lot from 3 initiatives and 5 Supreme Court positions, Nov 6) |  |  |  | pending (audits Nov 19; no results on hand) |
+| Congressional District 1 U.S. Representative | King, Snohomish | random draw (by lot from congressional districts except the 5th, Nov 6) |  |  |  | pending (audits Nov 19; no results on hand) |
+| Kitsap County Prosecuting Attorney | Kitsap | random draw (by lot from the county's contests, Nov 6) |  |  |  | pending (audits Nov 19; no results on hand) |
+| Legislative District 6 State Representative Pos. 2 | Spokane | random draw (by lot from the county's contests, Nov 6) |  |  |  | pending (audits Nov 19; no results on hand) |
+| Thurston County Sheriff | Thurston | random draw (by lot from the county's contests, Nov 6) |  |  |  | pending (audits Nov 19; no results on hand) |
+| City of Bellingham Proposition 2026-06 | Whatcom | random draw (by lot from the county's contests, Nov 6) |  |  |  | pending (audits Nov 19; no results on hand) |
+
+Sources: <https://www.sos.wa.gov/elections/data-research/election-technology/post-election-audits>
+
+## Wisconsin
+
+| Contest | Where | How chosen | Margin (votes) | Diluted margin | Sample | Outcome |
+|---|---|---|---|---|---|---|
+| contests drawn by the Wisconsin Elections Commission (not named in the notice) | City of Madison | random draw (by the Wisconsin Elections Commission) |  |  | 3 wards | not reported |
+
+Sources: <https://www.cityofmadison.com/city-hall/committees/meeting-schedule/documents/agendas/Public%20Notice_1.pdf>

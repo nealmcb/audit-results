@@ -8,6 +8,9 @@ election. Three pages are generated so they never drift from their data:
 - states/<XX>.md, one page per state: any hand-written notes from state-notes/<XX>.md, its
   calendar rows, and its watched pages and their captures
 - news.md, from news/news.jsonl (see scripts/news.py)
+- contests.md and data/audited-contests.csv, every audited contest with its margin and sample
+  size, from the states' audit reports and data/audited-contests-manual.csv (see
+  scripts/audited_contests.py)
 - captures.md, from watchlist.json and captures/log.jsonl: for every watched page, the first and
   latest fetch, each change with its UTC time and sha256, and whether it is blocked to scripts
 
@@ -333,7 +336,62 @@ def site_version(by=None):
     return version
 
 
+def num(v):
+    try:
+        return f"{int(v):,}"
+    except (TypeError, ValueError):
+        return v or ""
+
+
+def contests_md(rows):
+    """The audited-contests page: a summary by state, then each state's contests."""
+    out = [front("Audited contests"), "# Audited contests\n",
+           "Every contest we know was audited after the November 3, 2026 general election, with its "
+           "reported margin and the size of the audit's sample, from the states' own audit reports. "
+           "The **diluted margin** is the margin divided by the ballots in the audit's universe; the "
+           "smaller it is, the larger the sample a risk-limiting audit needs. Contests and states "
+           "are added as their reports appear. The data are in "
+           "[audited-contests.csv](https://github.com/nealmcb/audit-results/blob/main/data/audited-contests.csv), "
+           "built by `scripts/audited_contests.py`. One sampled ballot or batch often counts toward "
+           "several contests, so a state's per-contest samples don't add up to the number of "
+           "ballots or batches it drew.\n",
+           "| State | Contests | Method | Risk limit | Sample per contest |", "|---|---|---|---|---|"]
+    by = collections.OrderedDict()
+    for r in sorted(rows, key=lambda r: (STATES.get(r["state"], r["state"]), r["jurisdiction"] != "statewide")):
+        by.setdefault(r["state"], []).append(r)
+    for st, rr in by.items():
+        methods = "; ".join(sorted({r["method"] for r in rr if r["method"]}))
+        limits = "; ".join(sorted({r["risk_limit"] for r in rr if r["risk_limit"]}))
+        units = "; ".join(sorted({r["sample_units"] for r in rr if r["sample_units"]}))
+        sizes = [int(r["sample_size"]) for r in rr if str(r["sample_size"]).isdigit()]
+        span = (f"{min(sizes):,}" if min(sizes) == max(sizes) else f"{min(sizes):,}–{max(sizes):,}") if sizes else ""
+        if span == "1" and units.endswith("s") and " and " not in units and ";" not in units:
+            units = units[:-1]
+        name = STATES.get(st, st)
+        link = f'<a href="#{name.lower().replace(" ", "-")}" style="white-space: nowrap">{name}</a>'
+        out.append(f"| {link} | {len(rr)} | {methods} | {limits} | {span} {units} |")
+    for st, rr in by.items():
+        out += ["", f"## {STATES.get(st, st)}", "",
+                "| Contest | Where | How chosen | Margin (votes) | Diluted margin | Sample | Outcome |",
+                "|---|---|---|---|---|---|---|"]
+        for r in rr:
+            sample = f"{num(r['sample_size'])} {r['sample_units']}".strip()
+            if r.get("ballots_sampled"):
+                sample += f" ({num(r['ballots_sampled'])} ballots)"
+            dm = f"{float(r['diluted_margin']):.1%}" if r.get("diluted_margin") else ""
+            cells = [r["contest"], r["jurisdiction"], r["selection"], num(r["margin_votes"]), dm, sample, r["outcome"]]
+            out.append("| " + " | ".join(str(c).replace("|", "/") for c in cells) + " |")
+        srcs = sorted({r["source"] for r in rr if r["source"]})
+        if srcs:
+            out += ["", "Sources: " + ", ".join(f"<{u}>" for u in srcs)]
+    return "\n".join(out) + "\n"
+
+
 def main():
+    import audited_contests
+    contests = audited_contests.collect()
+    audited_contests.write(contests)
+    (ROOT / "contests.md").write_text(contests_md(contests))
     src = (ROOT / "calendar-source.md").read_text()
     (ROOT / "calendar.md").write_text(front("Calendar") + calendar_md(src))
     rows = list(calendar_rows(src))
