@@ -8,7 +8,26 @@ title: Ohio
 
 [← All states](index.md) · [Calendar](../calendar.md) · [Captures](../captures.md)
 
-## Lucas County's omitted early votes
+## Recounts and audit
+
+- **Ottawa County** recounted its part of Ohio House District 44 by machine on December 2: Fournier
+  1,479, Schimmel 2,112, Stough 109, the same as its official canvass of November 16.
+- **Lucas County** recounts District 44 and Sylvania Issue 14 starting Thursday, December 3, 8:30 am
+  ET (13:30 UTC), at the Early Vote Center, 3737 W. Sylvania Ave., Toledo (board notice of November
+  25).
+- **The post-election audit** under
+  [R.C. 3505.331](https://codes.ohio.gov/ohio-revised-code/section-3505.331) hand-counts at least
+  three contests and is compared with the certified results. It begins at least six days after the
+  results are declared, or, in a county with a recount, right after the recount is certified, and
+  must finish within 21 days (14 after a recount). The Secretary of State's
+  [Directive 2026-48](../../evidence/OH/oh-sos-directive-2026-48.pdf) (October 2) requires every
+  county to audit three contests, following Section 11.10 of the Election Official Manual, with
+  further instructions after the unofficial canvass. Lucas County's board took up the audit's
+  date, contests and precincts at its December 1 meeting.
+
+## News
+
+### Lucas County's omitted early votes
 
 On December 1, 2026 the Lucas County Board of Elections amended and recertified its results for
 the November 3 general election, adding 2,567 ballots cast in the first two days of in-person
@@ -34,23 +53,6 @@ In the amended results the next closest contests, Monclova's home rule question 
 sent a bipartisan team from his office to Lucas County, and news reports say he raised the share
 of the recount counted by hand from 5% to 10% of the votes
 ([NBC News](https://www.nbcnews.com/politics/2026-election/ohio-county-ballots-state-house-seat-david-fournier-edward-schimmel-rcna612274)).
-
-## Recounts and audit
-
-- **Ottawa County** recounted its part of District 44 by machine on December 2: Fournier 1,479,
-  Schimmel 2,112, Stough 109, the same as its official canvass of November 16.
-- **Lucas County** recounts District 44 and Issue 14 starting Thursday, December 3, 8:30 am ET
-  (13:30 UTC), at the Early Vote Center, 3737 W. Sylvania Ave., Toledo (board notice of
-  November 25).
-- **The post-election audit** under
-  [R.C. 3505.331](https://codes.ohio.gov/ohio-revised-code/section-3505.331) hand-counts at least
-  three contests and is compared with the certified results. It begins at least six days after the
-  results are declared, or, in a county with a recount, right after the recount is certified, and
-  must finish within 21 days (14 after a recount). The Secretary of State's
-  [Directive 2026-48](../../evidence/OH/oh-sos-directive-2026-48.pdf) (October 2) requires every
-  county to audit three contests, following Section 11.10 of the Election Official Manual, with
-  further instructions after the unofficial canvass. Lucas County's board took up the audit's
-  date, contests and precincts at its December 1 meeting.
 
 ## What Ohio's rules check
 
