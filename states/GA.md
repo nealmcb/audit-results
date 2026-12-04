@@ -59,6 +59,39 @@ all 20 contests met the 5% risk limit and the reported outcomes were confirmed: 
 The seed, rolled with 20 ten-sided dice on November 12, was 49999639609719737918, and Arlo's full
 audit report lists every sampled batch with its reported and audited counts.
 
+## The ballot image audit
+
+On December 3 the Secretary of State released a second, separate audit: Enhanced Voting's
+re-tabulation of the ballot images of every contest ([release](https://sos.ga.gov/news/raffensperger-releases-additional-statewide-audit-confirming-every-election-outcome);
+[report and data](https://mcusercontent.com/bb95d9c7cf4b94c9f44421f7c/files/164eb63a-47d2-9936-7555-75975ab46ae6/Fw__Image_Audit_Report.zip), copies in this
+site's [evidence folder](https://github.com/nealmcb/audit-results/tree/main/evidence/GA)). For the
+4,218,142 ballot images from all 159 counties, its software read the printed text on the
+ballot-marking-device summary ballots (the text voters can check, not the QR code the scanners
+count) and sensed the marks on hand-marked ballots, then compared each ballot with its cast vote
+record and each batch with the reported results. It confirmed all 1,155 outcomes. What it found:
+
+| Finding | Ballots |
+|---|---|
+| Hand-marked ballots with clear marks the original count missed (Xs, checks, circled words) | 112 |
+| Hand-marked ballots with ambiguous marks, read differently | 38 |
+| Adjudication errors (16 hand-marked, 1 summary ballot) | 17 |
+| Summary ballots where a listed candidate was typed in as a write-in, adjudicated differently | 13 |
+| Hand-marked absentee ballots with misaligned ovals | 3 |
+| Duplicate scans still in the counts (Cobb 14, Fulton 3, Paulding 3, Sumter 1) | 21 |
+| **Ballots with discrepancies** | **204** |
+| Summary ballots too faint, or printed incompletely, to read | 4 |
+
+Douglas County found and removed 20 more duplicate scans before its final upload. The highest
+discrepancy rate in any federal or state contest was 0.020% of its ballots, and 187 of the 273
+federal and state contests had none.
+
+An image audit checks every contest, which a sampled hand count can't. As the report itself says,
+it checks the images and records the counties supply, not the paper: current systems can't prove
+those files are complete and unaltered, so audits that go back to the paper ballots, like the
+RLAs above, are still what makes the result software-independent. The two together cover more
+than either alone. Ballot accounting that ties each batch's sheet count to the paper would also
+catch duplicate scans like these before certification.
+
 ## Two adjustments that would make it stronger
 
 **Post the hashes before the dice are rolled.** These came about 1 hour 50 minutes after the roll
@@ -90,6 +123,7 @@ Wanted: how the Commissioner of Agriculture was drawn as the randomly chosen con
 - **Thu Nov 12**: Forsyth County RLA starts, 1:00 pm ET (18:00 UTC), 1201 Sawnee Dr, Cumming; deadline Wed Nov 18, 5 pm ET (22:00 UTC); open to the public. · _official ([Forsyth notice](https://forsythco.b-cdn.net/app/uploads/2026/11/Public-Notice-of-RLA-11-03-26-General-General-Election-Special-Elections-UA-1.pdf))_. Results posted Nov 17: Nov 12–13, 10 state-selected batches, 2,606 ballots (one batch of 1,124 for U.S. House District 7, nine of 1,482 for U.S. Senate), plus a provisional batch of 39 the county board added; the hand counts equal the machine totals in every batch, and the audit board tally sheets are posted ([results notice](https://forsythco.b-cdn.net/app/uploads/2026/11/Public-Notice-of-Audit-Results-11-17-2026-with-links-UA-rev.pdf), [batch totals](https://www.forsythco.com/app/uploads/2026/11/11-13-2026-RLA-Totals-of-11-03-26-General-Election-and-Special-Elections.pdf), [tally sheets](https://www.forsythco.com/app/uploads/2026/11/11-03-26-RLA.-SOS-selected-Batches-Tally-Sheets.pdf))
 - **Fri Nov 13**: County hand counts begin (Fulton: 10 am ET (15:00 UTC), Union City); deadline Tue Nov 17, 5 pm. ET (22:00 UTC) Cobb audits on Nov 13, 16 and 17, and also runs an "Enhanced Audit" that reviews ballot images with independent software. · _official (Fulton, Crawford; [Cobb](https://www.cobbcounty.gov/news/cobb-county-certifies-results-november-3-general-electionspecial-election))_. Fulton's notice says "Thursday, November 13"; Nov 13 is a Friday; Cobb finished Nov 17: 21 state-selected batches (11 advance voting, 9 Election Day, 1 absentee) covering nine contests, 145,244 ballots hand counted by 23 two-person teams, and 339,277 ballot images reviewed; both audits met the state's standard ([Cobb release, Nov 17](https://www.cobbcounty.gov/news/cobb-county-post-election-audits-verify-november-3-election-results))
 - **Thu Nov 19**: RLAs complete for 20 contests (6 statewide and all 14 congressional districts) at a 5% risk limit: 600 batches, 1,050,204 ballots, 1,539,171 vote opportunities, 99.98% of which matched the reported results; all 20 outcomes confirmed. The published manifests and machine batch totals match, byte for byte, the SHA-256 hashes posted on X on Nov 12. · _official ([SOS release, Nov 19](https://sos.ga.gov/news/historic-number-risk-limiting-audits-confirm-election-outcomes); [VotingWorks report](https://mcusercontent.com/bb95d9c7cf4b94c9f44421f7c/files/ea7101ba-52d1-b834-4800-0b0495bf1b58/Georgia_2026_General_Election_Risk_Limiting_Audit_Report_Final_.pdf), [audit report CSV](https://mcusercontent.com/bb95d9c7cf4b94c9f44421f7c/files/f7685d46-d1c8-34d5-8634-37f995c928e7/audit_report_November_3_2026_General_Election_2026_11_18T1817Z.csv), [manifests](https://mcusercontent.com/bb95d9c7cf4b94c9f44421f7c/files/fe635f5f-3b6b-fa80-6795-9869d33efe71/November_3_2026_General_Election_2026_11_18T1811Z_manifests.zip), [batch totals](https://mcusercontent.com/bb95d9c7cf4b94c9f44421f7c/files/8415f0e9-6171-f87c-c421-755d58d36b10/November_3_2026_General_Election_2026_11_18T1812Z_candidate_totals.zip))_. Copies of all of these are in the site's evidence folder. Crawford County's notice of Nov 19 also reported the completion
+- **Thu Dec 3**: Secretary of State releases Enhanced Voting's ballot image audit of every contest: 4,218,142 ballot images from all 159 counties re-tabulated (printed text on ballot-marking-device ballots read by OCR, marks on hand-marked ballots sensed) and compared with the cast vote records and results; all 1,155 outcomes confirmed; 204 ballots with discrepancies, none changing an outcome. · _official ([release](https://sos.ga.gov/news/raffensperger-releases-additional-statewide-audit-confirming-every-election-outcome); [report and data](https://mcusercontent.com/bb95d9c7cf4b94c9f44421f7c/files/164eb63a-47d2-9936-7555-75975ab46ae6/Fw__Image_Audit_Report.zip); copies in the evidence folder)_. Includes 112 hand-marked ballots with marks the original count missed and 21 duplicate scans still in the counts; the report notes that an image audit relies on county-supplied data and doesn't replace checking the paper ballots
 - **Fri Nov 13**: Richmond County (Augusta) RLA starts, 9:00 am ET (14:00 UTC), Board of Elections Warehouse, 2029 Lumpkin Rd; observers allowed but may not view ballots. · _official ([Augusta, Nov 5](https://www.augustaga.gov/m/newsflash/Home/Detail/4291))_.
 
 ### Full calendar, Nov 10 – Jan 2027

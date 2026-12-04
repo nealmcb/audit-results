@@ -49,6 +49,39 @@ all 20 contests met the 5% risk limit and the reported outcomes were confirmed: 
 The seed, rolled with 20 ten-sided dice on November 12, was 49999639609719737918, and Arlo's full
 audit report lists every sampled batch with its reported and audited counts.
 
+## The ballot image audit
+
+On December 3 the Secretary of State released a second, separate audit: Enhanced Voting's
+re-tabulation of the ballot images of every contest ([release](https://sos.ga.gov/news/raffensperger-releases-additional-statewide-audit-confirming-every-election-outcome);
+[report and data](https://mcusercontent.com/bb95d9c7cf4b94c9f44421f7c/files/164eb63a-47d2-9936-7555-75975ab46ae6/Fw__Image_Audit_Report.zip), copies in this
+site's [evidence folder](https://github.com/nealmcb/audit-results/tree/main/evidence/GA)). For the
+4,218,142 ballot images from all 159 counties, its software read the printed text on the
+ballot-marking-device summary ballots (the text voters can check, not the QR code the scanners
+count) and sensed the marks on hand-marked ballots, then compared each ballot with its cast vote
+record and each batch with the reported results. It confirmed all 1,155 outcomes. What it found:
+
+| Finding | Ballots |
+|---|---|
+| Hand-marked ballots with clear marks the original count missed (Xs, checks, circled words) | 112 |
+| Hand-marked ballots with ambiguous marks, read differently | 38 |
+| Adjudication errors (16 hand-marked, 1 summary ballot) | 17 |
+| Summary ballots where a listed candidate was typed in as a write-in, adjudicated differently | 13 |
+| Hand-marked absentee ballots with misaligned ovals | 3 |
+| Duplicate scans still in the counts (Cobb 14, Fulton 3, Paulding 3, Sumter 1) | 21 |
+| **Ballots with discrepancies** | **204** |
+| Summary ballots too faint, or printed incompletely, to read | 4 |
+
+Douglas County found and removed 20 more duplicate scans before its final upload. The highest
+discrepancy rate in any federal or state contest was 0.020% of its ballots, and 187 of the 273
+federal and state contests had none.
+
+An image audit checks every contest, which a sampled hand count can't. As the report itself says,
+it checks the images and records the counties supply, not the paper: current systems can't prove
+those files are complete and unaltered, so audits that go back to the paper ballots, like the
+RLAs above, are still what makes the result software-independent. The two together cover more
+than either alone. Ballot accounting that ties each batch's sheet count to the paper would also
+catch duplicate scans like these before certification.
+
 ## Two adjustments that would make it stronger
 
 **Post the hashes before the dice are rolled.** These came about 1 hour 50 minutes after the roll
