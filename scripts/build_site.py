@@ -539,13 +539,25 @@ def contests_md(rows):
         intro = ROOT / "state-notes" / f"{st}-contests-intro.md"  # optional note above the table
         out += ["", f"## {STATES.get(st, st)}", ""]
         if intro.exists():
-            out += ['<div class="callout" markdown="1">', "", intro.read_text().strip(), "", "</div>", ""]
+            out += ['<div class="callout" markdown="1">', "", intro.read_text().strip().format(**intro_counts()),
+                    "", "</div>", ""]
         out += table_block(lines, notes)
         srcs = sorted({r["source"] for r in rr if r["source"]})
         if srcs:
             out += ["", "Sources: " + ", ".join(f"<{u}>" for u in srcs)]
         out += county_portions_md([r for r in portions if r["state"] == st])
     return "\n".join(out) + "\n"
+
+
+def intro_counts():
+    """Figures quoted in state-notes/*-contests-intro.md, as {name} fields."""
+    counts = {}
+    opp = ROOT / "data" / "co-2026-opportunistic-contests.csv"
+    if opp.exists():
+        risks = [float(r["opportunistic_risk"]) for r in csv.DictReader(open(opp, newline="", encoding="utf-8"))
+                 if r.get("opportunistic_risk")]
+        counts.update(opp_with_risk=len(risks), opp_at_limit=sum(x <= 0.03 for x in risks))
+    return counts
 
 
 def county_portions_md(rows):
