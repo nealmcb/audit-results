@@ -1,0 +1,35 @@
+Cowork browser capture, 2026-12-04 17:30 UTC, of https://elections.ri.gov/elections/risk-limiting-audit-center (pasted by Neal; page text and file links as reported by Cowork)
+
+Risk Limiting Audit Center | Board of Elections
+Welcome to the Audit Center. Past and upcoming audit information will be posted here.
+2026 General Election
+2026 - Audit of the November 3, 2026 General Election
+Ballot Manifest
+Audit Batches
+[2024, 2022 and 2020 sections as before]
+
+2026 files (base https://elections.ri.gov/sites/g/files/xkgbur756/files/):
+2026 General Election Ballot Manifest - Final | 2026-11/RI%202026%20General%20Election%20ballot%20manifest%20final.csv
+2026 Westerly Town Council Ballot Manifest - Final | 2026-11/RI%20Westerly%20ballot%20manifest%20final.csv
+Tally Sheets - General 2026 - Westerly Town Council | 2026-12/Tally%20Sheets%20-%20Westerly%20Town%20Council%20-%20RLA-%20General%202026.pdf
+Tally Sheets - General 2026 - State Question 1 | 2026-12/Tally%20Sheets%20-%20State%20Question%20%231%20-RLA-%20General%202026.pdf
+Ballots Randomly Selected for RLA State Question #1 | 2026-11/ballots%20needed%20as%20pdf.pdf
+RI RLA 2024 General Election Report | 2026-03/20260320140535746.pdf
+RI Nov 2022 RLA report | 2026-04/Rhode%20Island%20Nov2022%20RLA%20report%200525%20%28002%29.pdf
+
+Ballots Randomly Selected for RLA State Question #1 (image PDF, transcribed by Cowork):
+Batch Name | Container | Tabulator | Contests
+Bristol 0208 - 1 | 0208 | 0315410940 | State Question 1
+Cranston 0724 - 1 | 0724 | 0315412313 | State Question 1
+Cranston EV 0700 - 1 | 0700 | 3025400546 | State Question 1
+East Providence 1008 - 1 | 1008 | 0315411335 | State Question 1
+MB East Providence 1 | 9005 | 8516020237 | State Question 1
+MB Providence 2 | 9005 | 8516020236 | State Question 1
+Newport 2108 - 1 | 2108 | 0315412795 | State Question 1
+North Smithfield 2502 - 2 | 2502 | 0315412705 | State Question 1
+Providence 2822 - 1 | 2822 | 0315412589 | State Question 1
+Providence EV 2800 - 3 | 2800 | 0315411781 | State Question 1
+Smithfield 3105 - 1 | 3105 | 0315412060 | State Question 1
+Smithfield 3106 - 1 | 3106 | 0315412576 | State Question 1
+Warren 3404 - 1 | 3404 | 0315412588 | State Question 1
+Warwick 3521 - 1 | 3521 | 0315411996 | State Question 1

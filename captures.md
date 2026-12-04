@@ -695,7 +695,11 @@ https://sosmt.gov/elections/
 
 State Board dice draw Nov 10-12
 
-Watched since 2026-11-10T15:17:19Z; every fetch has been refused (HTTP 403), so a browser capture is needed.
+Watched since 2026-11-10T15:17:19Z.
+
+| Changed at (UTC) | sha256 | Copy |
+|---|---|---|
+| 2026-12-04T17:31:00Z | `9dfb93a16709fa86…` | [20261204T173100Z-browser.txt](captures/mt-elections/20261204T173100Z-browser.txt) |
 
 ## NC: nc-election-results-releases
 
@@ -806,7 +810,11 @@ https://elections.ri.gov/elections/risk-limiting-audit-center
 
 targets by Nov 13; seed ceremony
 
-Watched since 2026-11-10T15:17:12Z; every fetch has been refused (HTTP 403), so a browser capture is needed.
+Watched since 2026-11-10T15:17:12Z.
+
+| Changed at (UTC) | sha256 | Copy |
+|---|---|---|
+| 2026-12-04T17:30:00Z | `4871112d46e6c2b8…` | [20261204T173000Z-browser.txt](captures/ri-rla-center/20261204T173000Z-browser.txt) |
 
 ## SC: sc-election-audits
 
@@ -1035,7 +1043,11 @@ https://elections.wi.gov/node/11791
 
 WEC random selection
 
-Watched since 2026-11-10T15:17:21Z; every fetch has been refused (HTTP 403), so a browser capture is needed.
+Watched since 2026-11-10T15:17:21Z.
+
+| Changed at (UTC) | sha256 | Copy |
+|---|---|---|
+| 2026-12-04T17:30:00Z | `092269528a08326b…` | [20261204T173000Z-browser.txt](captures/wi-audit-selection/20261204T173000Z-browser.txt) |
 
 ## WI: wi-madison-audit-notice
 

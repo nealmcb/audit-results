@@ -254,8 +254,8 @@ Sources: <https://www.pa.gov/content/dam/copapwp-pagov/en/vote/elections/risk-li
 
 | Contest | Where | How chosen | Margin (votes) | Diluted margin | Sample | Outcome |
 |---|---|---|---|---|---|---|
-| State Question 1 | statewide |  |  |  | 14 batches (13,490 ballots) | pending (audit set for Nov 23-24; no results on hand) |
-| Westerly Town Council | Westerly |  |  |  |  | pending (audit set for Nov 23-24; no sample or results on hand) |
+| State Question 1 | statewide |  |  |  | 14 batches (13,490 ballots) | hand tallies posted (scanned tally sheets, Nov 30–Dec 1); no audit report yet |
+| Westerly Town Council | Westerly |  |  |  |  | hand tallies posted (scanned tally sheets, Nov 30–Dec 1); no audit report yet |
 
 Sources: <https://elections.ri.gov/elections/risk-limiting-audit-center>, <https://elections.ri.gov/sites/g/files/xkgbur756/files/2026-11/ballots%20needed%20as%20pdf.pdf>
 

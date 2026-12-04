@@ -31,6 +31,7 @@ import pathlib
 import re
 import subprocess
 import tempfile
+import sys
 import time
 import urllib.parse
 
@@ -298,7 +299,46 @@ def one_round(watch, out, base=None):
     return fetched
 
 
+def record_capture(out, slug, state, url, path, via, when=None, final_url=None):
+    """Add a copy made outside the loop (a browser or Cowork capture, or a file fetched by hand) to
+    captures/ and log.jsonl, the same way the loop records its own fetches.
+
+    Added 2026-12-04 so pasted Cowork captures and hand-downloaded files are logged consistently.
+    Files over LARGE_BYTES go to the gitignored captures-large/ folder; the log, which is committed,
+    keeps their SHA-256 either way. Returns the log record.
+    """
+    body = pathlib.Path(path).read_bytes()
+    t = when or utcnow()
+    if isinstance(t, str):
+        t = datetime.datetime.fromisoformat(t.replace("Z", "+00:00"))
+    ext = pathlib.Path(path).suffix or ".txt"
+    big = len(body) > LARGE_BYTES
+    d = (out.parent / LARGE_DIR if big else out) / slug
+    d.mkdir(parents=True, exist_ok=True)
+    f = d / (t.strftime("%Y%m%dT%H%M%SZ") + "-browser" + ext)
+    f.write_bytes(body)
+    rec = {"time": t.isoformat(timespec="seconds").replace("+00:00", "Z"), "slug": slug, "state": state,
+           "url": url, "status": 200, "error": None, "sha256": hashlib.sha256(body).hexdigest(),
+           "bytes": len(body), "content_type": None, "final_url": final_url or url, "blocked": False,
+           "changed": True, "file": str(f.relative_to(out.parent)), "via": via}
+    with (out / "log.jsonl").open("a") as lf:
+        lf.write(json.dumps(rec) + "\n")
+    return rec
+
+
 def main():
+    if len(sys.argv) > 1 and sys.argv[1] == "record":
+        ap = argparse.ArgumentParser(description="record a capture made outside the loop")
+        ap.add_argument("record")
+        for opt in ("--slug", "--state", "--url", "--file", "--via"):
+            ap.add_argument(opt, required=True)
+        ap.add_argument("--time", help="UTC capture time, e.g. 2026-12-04T17:30:00Z (default now)")
+        ap.add_argument("--final-url")
+        ap.add_argument("--out", default="captures")
+        a = ap.parse_args()
+        rec = record_capture(pathlib.Path(a.out), a.slug, a.state, a.url, a.file, a.via, a.time, a.final_url)
+        print(rec["file"], rec["sha256"])
+        return
     ap = argparse.ArgumentParser(description=__doc__.split("\n")[0])
     ap.add_argument("--watchlist", default="watchlist.json")
     ap.add_argument("--out", default="captures")
