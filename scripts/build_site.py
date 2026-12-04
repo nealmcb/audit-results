@@ -19,6 +19,7 @@ Run from the repo root after editing calendar-source.md or after a capture round
 """
 import collections
 import datetime
+import html
 import json
 import pathlib
 import re
@@ -351,56 +352,159 @@ def risk_pct(value):
     return "<0.01%" if x < 0.0001 else f"{x:.2%}" if x < 0.01 else f"{x:.1%}"
 
 
+# Display forms for the contests tables (the CSV keeps the full wording). A shortened cell gets
+# a numbered note, listed under its table, that gives the full text.
+SHORT_METHOD = {"risk-limiting audit": "RLA", "voting equipment audit": "equipment audit"}
+SHORT_UNITS = {"vote centers and early-ballot batches": "sites",
+               "polling places and early-ballot batches": "sites",
+               "precincts and early-voting centers": "sites",
+               "early-voting centers": "EV centers"}
+SHORT_OUTCOME = {"100% accuracy (no differences)": "no differences",
+                 "zero discrepancies": "no discrepancies"}
+
+
+class Notes:
+    """Numbered notes for one table: the same full text always gets the same number."""
+
+    def __init__(self, prefix):
+        self.prefix, self.texts = prefix, {}
+
+    def mark(self, short, full):
+        if not full or short == full:
+            return short
+        n = self.texts.setdefault(full, len(self.texts) + 1)
+        return f'{short}<sup><a href="#{self.prefix}-{n}">{n}</a></sup>'
+
+    def markdown(self):
+        return [f'<p id="{self.prefix}-{n}"><sup>{n}</sup> {html.escape(t, quote=False)}</p>'
+                for t, n in self.texts.items()]
+
+
+def strip_paren(t):
+    """'random draw (by lot, Nov 6)' -> 'random draw'."""
+    return re.sub(r"\s*\(.*\)$", "", t).strip() or t
+
+
+def short_method(t):
+    return SHORT_METHOD.get(t, strip_paren(t))
+
+
+def short_units(t):
+    return SHORT_UNITS.get(t, t)
+
+
+def short_outcome(t):
+    t2 = re.sub(r" \(p = [^)]*\)", "", t)
+    if t2 in SHORT_OUTCOME:
+        return SHORT_OUTCOME[t2]
+    if len(t2) <= 28:
+        return t2
+    for head in ("risk limit met", "within expected margins", "pending", "matched"):
+        if t2.startswith(head):
+            return head
+    if t2.startswith("hand tallies posted"):
+        return "tallies posted"
+    if "matched" in t2.split(";")[0]:
+        return "matched"
+    if re.search(r"within|under the", t2):
+        return "within margin"
+    m = re.match(r"(\d+-vote difference)", t2)
+    return m.group(1) if m else re.split(r"[;(:]", t2)[0].strip()
+
+
+def short_contest(contest, where):
+    """Drop a county prefix that repeats the Where column; 'United States' -> 'U.S.'."""
+    if where and contest.startswith(where + " - "):
+        contest = contest[len(where) + 3:]
+    return contest.replace("United States", "U.S.")
+
+
+def table_block(lines, notes=None, cls="contests"):
+    """A table in a horizontally scrolling wrapper, with its notes below it."""
+    out = [f'<div class="table-scroll {cls}" markdown="1">', "", *lines, "", "</div>"]
+    if notes and notes.texts:
+        out += ["", '<div class="table-notes">', *notes.markdown(), "</div>"]
+    return out
+
+
+CONTESTS_STYLE = """<style>
+  .wrapper { max-width: min(96vw, 1700px); }
+  .contests table { width: auto; font-size: 0.9em; }
+  .contests td, .contests th { white-space: nowrap; padding: 3px 8px; }
+  .summary table { width: auto; font-size: 0.9em; }
+  .summary td, .summary th { padding: 3px 8px; }
+  .summary td:first-child { white-space: nowrap; }
+  .contests sup { font-size: 0.7em; }
+  .table-notes { font-size: 0.85em; }
+  .table-notes p { margin: 0.1em 0; }
+</style>
+"""
+
+
 def contests_md(rows):
     """The audited-contests page: a summary by state, then each state's contests."""
-    out = [front("Audited contests"), "# Audited contests\n",
+    out = [front("Audited contests") + CONTESTS_STYLE, "# Audited contests\n",
            "Every contest we know was audited after the November 3, 2026 general election, with its "
            "reported margin and the size of the audit's sample, from the states' own audit reports. "
            "The **diluted margin** is the margin divided by the ballots in the audit's universe; the "
-           "smaller it is, the larger the sample a risk-limiting audit needs. Contests and states "
+           "smaller it is, the larger the sample a risk-limiting audit (RLA) needs. Contests and states "
            "are added as their reports appear. The data are in "
            "[audited-contests.csv](https://github.com/nealmcb/audit-results/blob/main/data/audited-contests.csv), "
            "built by `scripts/audited_contests.py`. One sampled ballot or batch often counts toward "
            "several contests, so a state's per-contest samples don't add up to the number of "
-           "ballots or batches it drew. For a risk-limiting audit, the **measured risk** is an "
+           "ballots or batches it drew. For an RLA, the **measured risk** is an "
            "upper bound on the chance that the audit would have confirmed the reported outcome if it "
            "were wrong, as of the audit's end; the audit stops once it is at or below the risk limit. It comes from Arlo's "
            "reports, and for Colorado is computed from ColoradoRLA's sample and discrepancy counts "
-           "with the same Kaplan-Markov formula ColoradoRLA uses.\n",
-           "| State | Contests | Method | Risk limit | Highest measured risk | Sample per contest |",
-           "|---|---|---|---|---|---|"]
+           "with the same Kaplan-Markov formula ColoradoRLA uses. In the state tables, short entries "
+           "carry a numbered note, under the table, with the full wording; \"EV\" is early voting.\n"]
     by = collections.OrderedDict()
     for r in sorted(rows, key=lambda r: (STATES.get(r["state"], r["state"]), r["jurisdiction"] != "statewide")):
         by.setdefault(r["state"], []).append(r)
+    lines = ["| State | Contests | Method | Risk limit | Highest measured risk | Sample per contest |",
+             "|---|---|---|---|---|---|"]
     for st, rr in by.items():
         methods = "; ".join(sorted({r["method"] for r in rr if r["method"]}))
         limits = "; ".join(sorted({r["risk_limit"] for r in rr if r["risk_limit"]}))
-        units = "; ".join(sorted({r["sample_units"] for r in rr if r["sample_units"]}))
+        unit_set = sorted({r["sample_units"] for r in rr if r["sample_units"]})
         sizes = [int(r["sample_size"]) for r in rr if str(r["sample_size"]).isdigit()]
         span = (f"{min(sizes):,}" if min(sizes) == max(sizes) else f"{min(sizes):,}–{max(sizes):,}") if sizes else ""
-        if span == "1" and units.endswith("s") and " and " not in units and ";" not in units:
+        units = "; ".join(unit_set)
+        if span == "1" and len(unit_set) == 1 and units.endswith("s") and " and " not in units:
             units = units[:-1]
         name = STATES.get(st, st)
-        link = f'<a href="#{name.lower().replace(" ", "-")}" style="white-space: nowrap">{name}</a>'
+        link = f'<a href="#{name.lower().replace(" ", "-")}">{name}</a>'
         risks = [float(r["measured_risk"]) for r in rr if r.get("measured_risk")]
         top = risk_pct(max(risks)) if risks else ""
-        out.append(f"| {link} | {len(rr)} | {methods} | {limits} | {top} | {span} {units} |")
+        lines.append(f"| {link} | {len(rr)} | {methods} | {limits} | {top} | {span} {units} |")
+    out += table_block(lines, cls="summary")
     for st, rr in by.items():
         risky = any(r.get("measured_risk") for r in rr)
-        out += ["", f"## {STATES.get(st, st)}", "",
-                "| Contest | Where | How chosen | Margin (votes) | Diluted margin | Sample |"
-                + (" Risk limit | Measured risk |" if risky else "") + " Outcome |",
-                "|---|---|---|---|---|---|" + ("---|---|" if risky else "") + "---|"]
+        notes = Notes(st.lower())
+        lines = ["| Contest | Where | How chosen | Margin (votes) | Diluted margin | Sample |"
+                 + (" Risk limit | Measured risk |" if risky else "") + " Outcome |",
+                 "|---|---|---|---|---|---|" + ("---|---|" if risky else "") + "---|"]
         for r in rr:
-            sample = f"{num(r['sample_size'])} {r['sample_units']}".strip()
+            contest = short_contest(r["contest"], r["jurisdiction"])
+            if len(contest) > 55:  # keep short qualifiers like "(Districts 6 and 7)" in the cell
+                contest = notes.mark(strip_paren(contest), contest)
+            where = r["jurisdiction"]
+            unit = short_units(r["sample_units"])
+            if str(r["sample_size"]) == "1" and unit.endswith("s") and " and " not in r["sample_units"]:
+                unit = unit[:-1]
+            sample = f"{num(r['sample_size'])} {notes.mark(unit, r['sample_units'])}".strip()
             if r.get("ballots_sampled"):
                 sample += f" ({num(r['ballots_sampled'])} ballots)"
             dm = f"{float(r['diluted_margin']):.1%}" if r.get("diluted_margin") else ""
-            cells = [r["contest"], r["jurisdiction"], r["selection"], num(r["margin_votes"]), dm, sample]
+            chosen = notes.mark(strip_paren(r["selection"]), r["selection"])
+            cells = [contest, where, chosen, num(r["margin_votes"]), dm, sample]
             if risky:
                 cells += [r.get("risk_limit", ""), risk_pct(r.get("measured_risk"))]
-            cells.append(re.sub(r" \(p = [^)]*\)", "", r["outcome"]) if risky else r["outcome"])
-            out.append("| " + " | ".join(str(c).replace("|", "/") for c in cells) + " |")
+            full = re.sub(r" \(p = [^)]*\)", "", r["outcome"]) if risky else r["outcome"]
+            short = short_outcome(r["outcome"])
+            cells.append(short if SHORT_OUTCOME.get(full) == short else notes.mark(short, full))
+            lines.append("| " + " | ".join(str(c).replace("|", "/") for c in cells) + " |")
+        out += ["", f"## {STATES.get(st, st)}", ""] + table_block(lines, notes)
         srcs = sorted({r["source"] for r in rr if r["source"]})
         if srcs:
             out += ["", "Sources: " + ", ".join(f"<{u}>" for u in srcs)]
