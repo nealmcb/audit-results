@@ -13,6 +13,9 @@ title: Colorado: opportunistic contests
   .summary td:first-child { white-space: nowrap; }
   .contests sup { font-size: 0.7em; }
   .table-notes { font-size: 0.85em; }
+  .callout { border-left: 6px solid #0072B2; background: #eef5fb; padding: 0.6em 1em; margin: 0.8em 0 1.2em;
+             font-size: 1.1em; }
+  .callout p { margin: 0.3em 0; }
   .table-notes p { margin: 0.1em 0; }
 </style>
 
@@ -20,7 +23,7 @@ title: Colorado: opportunistic contests
 
 Colorado's risk-limiting audit of the November 3, 2026 general election targeted 71 contests or county portions of contests (see [Audited contests](../contests/#colorado)). Its audit boards compared every contest on each card drawn, so many other contests were **audited opportunistically: on cards drawn for other contests; no sample was sized for them, so no risk limit applies**. This page lists all 929 contests ColoradoRLA did not target as wholes: 863 with at least one examined card, 13 whose county portions were targeted (their counts cover every examined card carrying the contest, in every county), and 53 that no drawn card carried.
 
-Margins, ballot cards and the diluted margin (the margin over the ballot cards in the counties where the contest appears) are ColoradoRLA's figures for the whole contest. Discrepancies are counted per card and contest from ColoradoRLA's round-2 comparison export, typed as ColoradoRLA types them (o2/o1: two- and one-vote overstatements, u1/u2: understatements; a "no consensus" entry counts as an overstatement); a card drawn twice counts once. "Statewide" means all 63 counties in ColoradoRLA's data, which has none for San Juan County. The City of Boulder mayoral contest is ranked-choice; its margin is ColoradoRLA's figure. The data are in [co-2026-opportunistic-contests.csv](https://github.com/nealmcb/audit-results/blob/main/data/co-2026-opportunistic-contests.csv), from ColoradoRLA's round-2 `contest.csv` and `contestComparison.csv` (captured Nov 18).
+Margins, ballot cards and the diluted margin (the margin over the ballot cards in the counties where the contest appears) are ColoradoRLA's figures for the whole contest. Discrepancies are counted per card and contest from ColoradoRLA's round-2 comparison export, typed as ColoradoRLA types them (o2/o1: two- and one-vote overstatements, u1/u2: understatements; a "no consensus" entry counts as an overstatement); a card drawn twice counts once. "Statewide" means all 63 counties in ColoradoRLA's data, which has none for San Juan County. The City of Boulder mayoral contest is ranked-choice; its margin is ColoradoRLA's figure. Margins for multi-county contests are provisional while we check them against the counties' results; for Front Range Passenger Rail District Ballot Issue 7A, which passed, the margin is withheld for now. The data are in [co-2026-opportunistic-contests.csv](https://github.com/nealmcb/audit-results/blob/main/data/co-2026-opportunistic-contests.csv), from ColoradoRLA's round-2 `contest.csv` and `contestComparison.csv` (captured Nov 18).
 
 <div class="table-scroll contests" markdown="1">
 
@@ -106,7 +109,7 @@ Margins, ballot cards and the diluted margin (the margin over the ballot cards i
 | Eagle County School District RE50J Ballot Issue 5B | multi-county | Eagle; Garfield; Routt | Yes/For | 3,402 | 3.0% | 30 | 0 | 0 | 0 | 0 | compared |
 | Elbert Fire Protection District Ballot Issue 7B | multi-county | ElPaso; Elbert | NO | 485 | 0.1% | 7 | 0 | 0 | 0 | 0 | compared |
 | Evergreen Fire Protection District Ballot Issue 7B | multi-county | ClearCreek; Jefferson | Yes/For | 6,163 | 1.0% | 71 | 0 | 0 | 0 | 0 | compared |
-| Front Range Passenger Rail District Ballot Issue 7A | multi-county | 12 counties | No/Against | 41,717 | 1.7% | 978 | 0 | 0 | 0 | 0 | portions targeted<sup><a href="#opp-13">13</a></sup> |
+| Front Range Passenger Rail District Ballot Issue 7A | multi-county | 12 counties | Yes/For (published result) |  |  | 978 | 0 | 0 | 0 | 0 | portions targeted<sup><a href="#opp-13">13</a></sup> |
 | Greater Brighton Fire Protection District Ballot Issue 7D | multi-county | Adams; Weld | No/Against | 1,544 | 0.3% | 16 | 0 | 0 | 0 | 0 | compared |
 | Groundwater Management Subdistrict of the Central Colorad…<sup><a href="#opp-14">14</a></sup> | multi-county | Adams; Morgan; Weld | No/Against | 1,993 | 0.3% | 13 | 0 | 0 | 0 | 0 | compared |
 | Holyoke School District No RE 1J Ballot Question #5A | multi-county | Phillips; Sedgwick; Yuma | Yes/For | 632 | 9.1% | 24 | 0 | 0 | 0 | 0 | compared |

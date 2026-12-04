@@ -12,6 +12,9 @@ title: Audited contests
   .summary td:first-child { white-space: nowrap; }
   .contests sup { font-size: 0.7em; }
   .table-notes { font-size: 0.85em; }
+  .callout { border-left: 6px solid #0072B2; background: #eef5fb; padding: 0.6em 1em; margin: 0.8em 0 1.2em;
+             font-size: 1.1em; }
+  .callout p { margin: 0.3em 0; }
   .table-notes p { margin: 0.1em 0; }
 </style>
 
@@ -145,6 +148,17 @@ Sources: <https://apps.azsos.gov/election/2026/handcount/2026_General_HandCount_
 
 ## Colorado
 
+<div class="callout" markdown="1">
+
+**This table is only a small part of the evidence from Colorado's audit.** It lists the contests
+ColoradoRLA targeted as wholes: the five statewide contests and 47 contests within single
+counties. But Colorado's audit boards compared every contest on every ballot card drawn, so
+hundreds more contests were checked too, opportunistically, on cards drawn for these targets. See
+**[Colorado's opportunistic contests](../colorado-opportunistic/)** for all 929 other contests,
+with the cards examined and the discrepancies found in each.
+
+</div>
+
 <div class="table-scroll contests" markdown="1">
 
 | Contest | Where | How chosen | Margin (votes) | Diluted margin | Sample | Risk limit | Measured risk | Outcome |
@@ -213,9 +227,11 @@ contest as if it were a separate contest ("Bent - Proposition 137"), and sized t
 sample from the margin within that county alone. The county's cards were compared with its cast
 vote records, so the sample is real evidence about how that county counted the contest. But it
 says little about whether the contest's reported winner really won: the outcome depends on every
-county's votes, and in 12 of the 19 the county's own leading choice was the contest's loser, so
+county's votes, and in 9 of the 19 the county's own leading choice was the contest's loser, so
 ColoradoRLA's "risk limit met" for those rows refers to a different result from the one that was
-certified. No sample was sized for these 13 contests as wholes; like other contests on the drawn
+certified. (Front Range Passenger Rail District Ballot Issue 7A passed, as
+[KUNC reported](https://www.kunc.org/news/2026-11-10/colorado-connector-officials-look-to-finalize-railroad-agreements-after-voters-approve-tax-hike)
+on November 10.) No sample was sized for these 13 contests as wholes; like other contests on the drawn
 cards, they were audited only opportunistically, with no risk limit. A sound design sizes the
 sample for the whole contest from its own margin, statewide or across its counties, as Colorado
 did for five statewide races, and meets any need for local coverage with a minimum sample in
@@ -231,18 +247,18 @@ the cards drawn, including these 13, is listed with its examined cards and discr
 |---|---|---|---|---|---|
 | Baca | Colorado Supreme Court Justice - Hood | 83 ballot cards | No | Yes | county's cards compared; contest not risk-limited |
 | Bent | Proposition 137 (STATUTORY) | 45 ballot cards | No/Against | Yes/For | county's cards compared; contest not risk-limited |
-| Boulder | Front Range Passenger Rail District Ballot Issue 7A | 79 ballot cards | Yes/For | No/Against | county's cards compared; contest not risk-limited |
+| Boulder | Front Range Passenger Rail District Ballot Issue 7A | 79 ballot cards | Yes/For | Yes/For | county's cards compared; contest not risk-limited |
 | Broomfield | Proposition 132 (STATUTORY) | 92 ballot cards | No/Against | Yes/For | county's cards compared; contest not risk-limited |
 | Cheyenne | Colorado Court of Appeals Judge - Harris | 64 ballot cards | No | Yes | county's cards compared; contest not risk-limited |
 | Custer | Proposition 137 (STATUTORY) | 67 ballot cards | No/Against | Yes/For | county's cards compared; contest not risk-limited |
 | Delta | Colorado Court of Appeals Judge - Moultrie | 62 ballot cards | Yes | Yes | county's cards compared; contest not risk-limited |
-| Denver | Front Range Passenger Rail District Ballot Issue 7A | 50 ballot cards | Yes/For | No/Against | county's cards compared; contest not risk-limited |
+| Denver | Front Range Passenger Rail District Ballot Issue 7A | 50 ballot cards | Yes/For | Yes/For | county's cards compared; contest not risk-limited |
 | Elbert | District Court Judge - 23rd Judicial District - Slade | 69 ballot cards | Yes | Yes | county's cards compared; contest not risk-limited |
 | Garfield | Colorado Court of Appeals Judge - Sullivan | 68 ballot cards | Yes | Yes | county's cards compared; contest not risk-limited |
 | Gunnison | Proposition 135 (STATUTORY) | 71 ballot cards | No/Against | Yes/For | county's cards compared; contest not risk-limited |
 | Hinsdale | District Court Judge - 7th Judicial District - Jackson | 45 ballot cards | Yes | Yes | county's cards compared; contest not risk-limited |
 | Huerfano | Proposition 136 (STATUTORY) | 52 ballot cards | Yes/For | No/Against | county's cards compared; contest not risk-limited |
-| Larimer | Front Range Passenger Rail District Ballot Issue 7A | 147 ballot cards | Yes/For | No/Against | county's cards compared; contest not risk-limited |
+| Larimer | Front Range Passenger Rail District Ballot Issue 7A | 147 ballot cards | Yes/For | Yes/For | county's cards compared; contest not risk-limited |
 | Morgan | Proposition 137 (STATUTORY) | 98 ballot cards | No/Against | Yes/For | county's cards compared; contest not risk-limited |
 | Prowers | Colorado Court of Appeals Judge - Lum | 83 ballot cards | Yes | Yes | county's cards compared; contest not risk-limited |
 | Routt | Proposition 135 (STATUTORY) | 135 ballot cards | No/Against | Yes/For | county's cards compared; contest not risk-limited |

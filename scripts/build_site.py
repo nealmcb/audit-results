@@ -437,6 +437,9 @@ CONTESTS_STYLE = """<style>
   .summary td:first-child { white-space: nowrap; }
   .contests sup { font-size: 0.7em; }
   .table-notes { font-size: 0.85em; }
+  .callout { border-left: 6px solid #0072B2; background: #eef5fb; padding: 0.6em 1em; margin: 0.8em 0 1.2em;
+             font-size: 1.1em; }
+  .callout p { margin: 0.3em 0; }
   .table-notes p { margin: 0.1em 0; }
 </style>
 """
@@ -533,7 +536,11 @@ def contests_md(rows):
             short = short_outcome(r["outcome"])
             cells.append(short if SHORT_OUTCOME.get(full) == short else notes.mark(short, full))
             lines.append("| " + " | ".join(str(c).replace("|", "/") for c in cells) + " |")
-        out += ["", f"## {STATES.get(st, st)}", ""] + table_block(lines, notes)
+        intro = ROOT / "state-notes" / f"{st}-contests-intro.md"  # optional note above the table
+        out += ["", f"## {STATES.get(st, st)}", ""]
+        if intro.exists():
+            out += ['<div class="callout" markdown="1">', "", intro.read_text().strip(), "", "</div>", ""]
+        out += table_block(lines, notes)
         srcs = sorted({r["source"] for r in rr if r["source"]})
         if srcs:
             out += ["", "Sources: " + ", ".join(f"<{u}>" for u in srcs)]
@@ -586,7 +593,9 @@ def colorado_opportunistic_md(path):
            "u1/u2: understatements; a \"no consensus\" entry counts as an overstatement); a card "
            "drawn twice counts once. \"Statewide\" means all 63 counties in ColoradoRLA's data, "
            "which has none for San Juan County. The City of Boulder mayoral contest is ranked-choice; "
-           "its margin is ColoradoRLA's figure. The data are in "
+           "its margin is ColoradoRLA's figure. Margins for multi-county contests are provisional "
+           "while we check them against the counties' results; for Front Range Passenger Rail "
+           "District Ballot Issue 7A, which passed, the margin is withheld for now. The data are in "
            "[co-2026-opportunistic-contests.csv](https://github.com/nealmcb/audit-results/blob/main/data/co-2026-opportunistic-contests.csv), "
            "from ColoradoRLA's round-2 `contest.csv` and `contestComparison.csv` (captured Nov 18).\n"]
     order = {"statewide": 0, "multi-county": 1, "single county": 2}
