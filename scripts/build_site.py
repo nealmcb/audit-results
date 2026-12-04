@@ -586,23 +586,44 @@ def colorado_opportunistic_md(path):
            f"{cov['county portions targeted']} whose county portions were targeted (their counts cover "
            "every examined card carrying the contest, in every county), and "
            f"{cov['no card examined']} that no drawn card carried.\n",
-           "Margins, ballot cards and the diluted margin (the margin over the ballot cards in the "
-           "counties where the contest appears) are ColoradoRLA's figures for the whole contest. "
-           "Discrepancies are counted per card and contest from ColoradoRLA's round-2 comparison "
-           "export, typed as ColoradoRLA types them (o2/o1: two- and one-vote overstatements, "
-           "u1/u2: understatements; a \"no consensus\" entry counts as an overstatement); a card "
-           "drawn twice counts once. \"Statewide\" means all 63 counties in ColoradoRLA's data, "
-           "which has none for San Juan County. The City of Boulder mayoral contest is ranked-choice; "
-           "its margin is ColoradoRLA's figure. Margins for multi-county contests are provisional "
-           "while we check them against the counties' results; for Front Range Passenger Rail "
-           "District Ballot Issue 7A, which passed, the margin is withheld for now. The data are in "
+           "Winners, margins, ballot cards and the diluted margin (the margin over the ballot cards "
+           "in the counties where the contest appears) are summed from ColoradoRLA's county "
+           "tabulations. Discrepancies are counted per card and contest from ColoradoRLA's round-2 "
+           "comparison export, typed as ColoradoRLA types them (o2/o1: two- and one-vote "
+           "overstatements, u1/u2: understatements; a \"no consensus\" entry counts as an "
+           "overstatement); a card drawn twice counts once. The City of Boulder mayoral contest is "
+           "ranked-choice; its margin is the smallest assertion margin.\n",
+           "**Opportunistic risk (not a risk limit)**: how strongly the cards drawn for other "
+           "contests support this contest's reported winner, measured the way ColoradoRLA measures "
+           "its targets (Kaplan-Markov, γ = 1.03905, capped at 100%). No sample was sized for these "
+           "contests, so the audit made no promise about them: a low figure is real evidence, and a "
+           "high one means the evidence is thin, not that the outcome is wrong. Counties were "
+           "sampled at very different rates, so each county's cards are cut back to the lowest "
+           "county rate among the contest's counties (\"cards used\"), and a drawn card that "
+           "doesn't carry the contest counts as showing no misstatement of it, as in ColoradoRLA's "
+           "own method. Where the order of the draws couldn't be rebuilt, the cards kept are the "
+           "first in file order. For a contest no drawn card carried, the figure comes from the "
+           "cards drawn in its counties. Uncontested contests have none.\n",
+           "**San Juan County** is not part of Colorado's risk-limiting audit, so \"statewide\" "
+           "here means the other 63 counties. San Juan counts its ballots by hand and does not use a "
+           "vote tabulation system, so it has no cast vote records for an audit to check. The "
+           "Secretary of State's [risk-limit notice for the 2026 general election]"
+           "(https://www.coloradosos.gov/pubs/elections/RLA/2026/general/riskLimit.html) says: "
+           "\"The following county will not conduct a post-election audit because they hand count "
+           "ballots and do not use a vote tabulation system: San Juan.\" Election Rule 21.1.3 lets "
+           "counties exempted by law tabulate by hand "
+           "([8 CCR 1505-1](https://www.coloradosos.gov/pubs/rule_making/CurrentRules/8CCR1505-1/ElectionRules.pdf)). "
+           "A full hand count is itself a check of every ballot, but no one compares it with a "
+           "second, independent count unless there is a recount.\n",
+           "The data are in "
            "[co-2026-opportunistic-contests.csv](https://github.com/nealmcb/audit-results/blob/main/data/co-2026-opportunistic-contests.csv), "
-           "from ColoradoRLA's round-2 `contest.csv` and `contestComparison.csv` (captured Nov 18).\n"]
+           "from ColoradoRLA's round-2 exports (captured Nov 18), including the inputs to each "
+           "risk figure.\n"]
     order = {"statewide": 0, "multi-county": 1, "single county": 2}
     rows.sort(key=lambda r: (order.get(r["contest_scope"], 3), r["contest"]))
     lines = ["| Contest | Scope | Counties | Winner(s) | Margin (votes) | Diluted margin | "
-             "Cards examined | o2 | o1 | u1 | u2 | Coverage |",
-             "|---|---|---|---|---|---|---|---|---|---|---|---|"]
+             "Cards examined | o2 | o1 | u1 | u2 | Coverage | Cards used | Opportunistic risk (not a risk limit) |",
+             "|---|---|---|---|---|---|---|---|---|---|---|---|---|---|"]
     notes = Notes("opp")
     for r in rows:
         counties = r["counties"] if int(r["county_count"] or 0) <= 4 else f"{r['county_count']} counties"
@@ -613,9 +634,16 @@ def colorado_opportunistic_md(path):
         dm = f"{float(r['diluted_margin']):.1%}" if r["diluted_margin"] else ""
         winners = r["winners"] if len(r["winners"]) <= 40 else notes.mark(r["winners"][:37] + "…", r["winners"])
         contest = r["contest"] if len(r["contest"]) <= 60 else notes.mark(r["contest"][:57].rstrip() + "…", r["contest"])
+        risk = risk_pct(r["opportunistic_risk"]) if r["opportunistic_risk"] else ""
+        if r["opportunistic_risk"] and float(r["opportunistic_risk"]) >= 1:
+            risk = "100%"
+        margin = num(r["margin_votes"])
+        if r.get("risk_note") and r["opportunistic_risk"]:
+            risk = notes.mark(risk, r["risk_note"])
         lines.append("| " + " | ".join(str(c).replace("|", "/") for c in [
-            contest, r["contest_scope"], counties, winners, num(r["margin_votes"]), dm,
-            num(r["cards_examined"]), r["o2"], r["o1"], r["u1"], r["u2"], cov_cell]) + " |")
+            contest, r["contest_scope"], counties, winners, margin, dm,
+            num(r["cards_examined"]), r["o2"], r["o1"], r["u1"], r["u2"], cov_cell,
+            num(r["risk_cards_used"]), risk]) + " |")
     return "\n".join(out + table_block(lines, notes)) + "\n"
 
 
