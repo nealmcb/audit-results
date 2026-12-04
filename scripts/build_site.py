@@ -458,7 +458,31 @@ def contests_md(rows):
            "were wrong, as of the audit's end; the audit stops once it is at or below the risk limit. It comes from Arlo's "
            "reports, and for Colorado is computed from ColoradoRLA's sample and discrepancy counts "
            "with the same Kaplan-Markov formula ColoradoRLA uses. In the state tables, short entries "
-           "carry a numbered note, under the table, with the full wording; \"EV\" is early voting.\n"]
+           "carry a numbered note, under the table, with the full wording; \"EV\" is early voting. "
+           "An outcome of \"not found\" means we haven't found the audit's results published.\n",
+           "**What these tables don't show.** A confirmed outcome here means the audit's own check "
+           "passed; it is not yet a public demonstration that the outcome is right. In particular:\n",
+           "- **The data audited, fixed before the draw.** Except where a state's page says otherwise "
+           "(Georgia, for example, posted hashes of its manifests and batch totals before its draw and "
+           "the files after), we did not find the data being audited (ballot manifests, batch tallies "
+           "or cast vote records) published, or committed to with hashes, before the random draw. "
+           "Without that, the public can't confirm that the sample was checked against the results "
+           "as they stood before anyone knew which ballots would be drawn.",
+           "- **Voter-verified paper.** An audit can only confirm what the paper records. In Georgia "
+           "nearly all voters use ballot-marking devices, whose printed summaries many voters don't "
+           "check, so a hand count of them confirms the count of what was printed, not that the "
+           "printouts match what voters chose. The same holds wherever ballot-marking devices are used "
+           "for all voters, as in some counties of other states here.",
+           "- **The rest of the evidence.** We haven't checked whether each audit followed the other "
+           "principles and practices it depends on: ballot accounting and reconciliation, chain of "
+           "custody of the paper, a public and verifiable random seed, correct sampling and risk "
+           "calculations, independent and public observation, and full publication of the results. "
+           "Hand counts of a fixed percentage, rather than risk-limiting audits, also give no "
+           "measure of how strongly they support the outcome.",
+           "",
+           "These are the elements of "
+           "[evidence-based elections](https://www.stat.berkeley.edu/~stark/Preprints/evidenceVote12.pdf); "
+           "the state pages note what we have found for each.\n"]
     # A county-only target for part of a multi-county contest doesn't audit that contest, so those
     # rows are kept out of the counts and tables and listed separately (see county_portions_md).
     portions = [r for r in rows if r["selection"].startswith("county portion")]

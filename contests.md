@@ -17,7 +17,15 @@ title: Audited contests
 
 # Audited contests
 
-Every contest we know was audited after the November 3, 2026 general election, with its reported margin and the size of the audit's sample, from the states' own audit reports. The **diluted margin** is the margin divided by the ballots in the audit's universe; the smaller it is, the larger the sample a risk-limiting audit (RLA) needs. Contests and states are added as their reports appear. The data are in [audited-contests.csv](https://github.com/nealmcb/audit-results/blob/main/data/audited-contests.csv), built by `scripts/audited_contests.py`. One sampled ballot or batch often counts toward several contests, so a state's per-contest samples don't add up to the number of ballots or batches it drew. For an RLA, the **measured risk** is an upper bound on the chance that the audit would have confirmed the reported outcome if it were wrong, as of the audit's end; the audit stops once it is at or below the risk limit. It comes from Arlo's reports, and for Colorado is computed from ColoradoRLA's sample and discrepancy counts with the same Kaplan-Markov formula ColoradoRLA uses. In the state tables, short entries carry a numbered note, under the table, with the full wording; "EV" is early voting.
+Every contest we know was audited after the November 3, 2026 general election, with its reported margin and the size of the audit's sample, from the states' own audit reports. The **diluted margin** is the margin divided by the ballots in the audit's universe; the smaller it is, the larger the sample a risk-limiting audit (RLA) needs. Contests and states are added as their reports appear. The data are in [audited-contests.csv](https://github.com/nealmcb/audit-results/blob/main/data/audited-contests.csv), built by `scripts/audited_contests.py`. One sampled ballot or batch often counts toward several contests, so a state's per-contest samples don't add up to the number of ballots or batches it drew. For an RLA, the **measured risk** is an upper bound on the chance that the audit would have confirmed the reported outcome if it were wrong, as of the audit's end; the audit stops once it is at or below the risk limit. It comes from Arlo's reports, and for Colorado is computed from ColoradoRLA's sample and discrepancy counts with the same Kaplan-Markov formula ColoradoRLA uses. In the state tables, short entries carry a numbered note, under the table, with the full wording; "EV" is early voting. An outcome of "not found" means we haven't found the audit's results published.
+
+**What these tables don't show.** A confirmed outcome here means the audit's own check passed; it is not yet a public demonstration that the outcome is right. In particular:
+
+- **The data audited, fixed before the draw.** Except where a state's page says otherwise (Georgia, for example, posted hashes of its manifests and batch totals before its draw and the files after), we did not find the data being audited (ballot manifests, batch tallies or cast vote records) published, or committed to with hashes, before the random draw. Without that, the public can't confirm that the sample was checked against the results as they stood before anyone knew which ballots would be drawn.
+- **Voter-verified paper.** An audit can only confirm what the paper records. In Georgia nearly all voters use ballot-marking devices, whose printed summaries many voters don't check, so a hand count of them confirms the count of what was printed, not that the printouts match what voters chose. The same holds wherever ballot-marking devices are used for all voters, as in some counties of other states here.
+- **The rest of the evidence.** We haven't checked whether each audit followed the other principles and practices it depends on: ballot accounting and reconciliation, chain of custody of the paper, a public and verifiable random seed, correct sampling and risk calculations, independent and public observation, and full publication of the results. Hand counts of a fixed percentage, rather than risk-limiting audits, also give no measure of how strongly they support the outcome.
+
+These are the elements of [evidence-based elections](https://www.stat.berkeley.edu/~stark/Preprints/evidenceVote12.pdf); the state pages note what we have found for each.
 
 <div class="table-scroll summary" markdown="1">
 
@@ -296,16 +304,16 @@ Sources: <https://elections.maryland.gov/voting_system/documents/gp26%20reports/
 
 | Contest | Where | How chosen | Margin (votes) | Diluted margin | Sample | Outcome |
 |---|---|---|---|---|---|---|
-| U.S. Senator | statewide (87 counties) | random draw<sup><a href="#mn-1">1</a></sup> |  |  | 223 precincts | not reported |
-| Governor | statewide (87 counties) | random draw<sup><a href="#mn-1">1</a></sup> |  |  | 223 precincts | not reported |
-| U.S. Representative District 1 | Congressional District 1 | random draw<sup><a href="#mn-1">1</a></sup> |  |  | 46 precincts | not reported |
-| U.S. Representative District 2 | Congressional District 2 | random draw<sup><a href="#mn-1">1</a></sup> |  |  | 14 precincts | not reported |
-| U.S. Representative District 3 | Congressional District 3 | random draw<sup><a href="#mn-1">1</a></sup> |  |  | 7 precincts | not reported |
-| U.S. Representative District 4 | Congressional District 4 | random draw<sup><a href="#mn-1">1</a></sup> |  |  | 8 precincts | not reported |
-| U.S. Representative District 5 | Congressional District 5 | random draw<sup><a href="#mn-1">1</a></sup> |  |  | 6 precincts | not reported |
-| U.S. Representative District 6 | Congressional District 6 | random draw<sup><a href="#mn-1">1</a></sup> |  |  | 19 precincts | not reported |
-| U.S. Representative District 7 | Congressional District 7 | random draw<sup><a href="#mn-1">1</a></sup> |  |  | 79 precincts | not reported |
-| U.S. Representative District 8 | Congressional District 8 | random draw<sup><a href="#mn-1">1</a></sup> |  |  | 44 precincts | not reported |
+| U.S. Senator | statewide (87 counties) | random draw<sup><a href="#mn-1">1</a></sup> |  |  | 223 precincts | not found |
+| Governor | statewide (87 counties) | random draw<sup><a href="#mn-1">1</a></sup> |  |  | 223 precincts | not found |
+| U.S. Representative District 1 | Congressional District 1 | random draw<sup><a href="#mn-1">1</a></sup> |  |  | 46 precincts | not found |
+| U.S. Representative District 2 | Congressional District 2 | random draw<sup><a href="#mn-1">1</a></sup> |  |  | 14 precincts | not found |
+| U.S. Representative District 3 | Congressional District 3 | random draw<sup><a href="#mn-1">1</a></sup> |  |  | 7 precincts | not found |
+| U.S. Representative District 4 | Congressional District 4 | random draw<sup><a href="#mn-1">1</a></sup> |  |  | 8 precincts | not found |
+| U.S. Representative District 5 | Congressional District 5 | random draw<sup><a href="#mn-1">1</a></sup> |  |  | 6 precincts | not found |
+| U.S. Representative District 6 | Congressional District 6 | random draw<sup><a href="#mn-1">1</a></sup> |  |  | 19 precincts | not found |
+| U.S. Representative District 7 | Congressional District 7 | random draw<sup><a href="#mn-1">1</a></sup> |  |  | 79 precincts | not found |
+| U.S. Representative District 8 | Congressional District 8 | random draw<sup><a href="#mn-1">1</a></sup> |  |  | 44 precincts | not found |
 
 </div>
 
@@ -378,176 +386,176 @@ Sources: <https://elections.ri.gov/elections/risk-limiting-audit-center>, <https
 
 | Contest | Where | How chosen | Margin (votes) | Diluted margin | Sample | Outcome |
 |---|---|---|---|---|---|---|
-| Secretary of State | Abbeville County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 2 sites<sup><a href="#sc-1">1</a></sup> | not reported |
-| Commissioner of Agriculture | Abbeville County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 precinct<sup><a href="#sc-3">3</a></sup> | not reported |
-| Secretary of State | Aiken County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 EV center<sup><a href="#sc-4">4</a></sup> | not reported |
-| School Board, District 6 | Aiken County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 EV center<sup><a href="#sc-4">4</a></sup> | not reported |
-| U.S. Senate | Aiken County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 precinct<sup><a href="#sc-3">3</a></sup> | not reported |
-| County Council, District 6 | Aiken County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 precinct<sup><a href="#sc-3">3</a></sup> | not reported |
-| Wastewater Treatment Facilities Referendum | Aiken County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 precinct<sup><a href="#sc-3">3</a></sup> | not reported |
-| Attorney General | Allendale County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 EV center<sup><a href="#sc-4">4</a></sup> | not reported |
-| Soil and Water District Commission | Allendale County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 precinct<sup><a href="#sc-3">3</a></sup> | not reported |
-| Commissioner of Agriculture | Allendale County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 precinct<sup><a href="#sc-3">3</a></sup> | not reported |
-| State House of Representatives, District 8 | Anderson County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 EV center<sup><a href="#sc-4">4</a></sup> | not reported |
-| Broadview Zoning Referendum | Anderson County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 EV center<sup><a href="#sc-4">4</a></sup> | not reported |
-| Governor and Lieutenant Governor | Anderson County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 precinct<sup><a href="#sc-3">3</a></sup> | not reported |
-| Comptroller General | Anderson County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 precinct<sup><a href="#sc-3">3</a></sup> | not reported |
-| Watershed Conservation District, Three and Twenty | Anderson County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 precinct<sup><a href="#sc-3">3</a></sup> | not reported |
-| Secretary of State | Bamberg County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 EV center<sup><a href="#sc-4">4</a></sup> | not reported |
-| U.S. Senate | Bamberg County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 precinct<sup><a href="#sc-3">3</a></sup> | not reported |
-| U.S. House of Representatives, District 6 | Bamberg County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 precinct<sup><a href="#sc-3">3</a></sup> | not reported |
-| Commissioner of Agriculture | Barnwell County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 EV center<sup><a href="#sc-4">4</a></sup> | not reported |
-| State Superintendent of Education | Barnwell County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 precinct<sup><a href="#sc-3">3</a></sup> | not reported |
-| County Council, District 4 | Barnwell County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 precinct<sup><a href="#sc-3">3</a></sup> | not reported |
-| County Council, District 4 | Beaufort County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 EV center<sup><a href="#sc-4">4</a></sup> | not reported |
-| Soil and Water District Commission | Beaufort County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 EV center<sup><a href="#sc-4">4</a></sup> | not reported |
-| U.S. Senate | Beaufort County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 precinct<sup><a href="#sc-3">3</a></sup> | not reported |
-| Auditor | Beaufort County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 precinct<sup><a href="#sc-3">3</a></sup> | not reported |
-| Attorney General | Beaufort County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 precinct<sup><a href="#sc-3">3</a></sup> | not reported |
-| State House of Representatives, District 117 | Berkeley County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 EV center<sup><a href="#sc-4">4</a></sup> | not reported |
-| Mayor, Hanahan | Berkeley County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 EV center<sup><a href="#sc-4">4</a></sup> | not reported |
-| Attorney General | Berkeley County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 precinct<sup><a href="#sc-3">3</a></sup> | not reported |
-| State Superintendent of Education | Berkeley County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 2 precincts | not reported |
-| U.S. Senate | Calhoun County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 EV center<sup><a href="#sc-4">4</a></sup> | not reported |
-| Attorney General | Calhoun County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 precinct<sup><a href="#sc-3">3</a></sup> | not reported |
-| School Board, District 2 | Calhoun County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 precinct<sup><a href="#sc-3">3</a></sup> | not reported |
-| School Board of Trustees, District 7 | Charleston County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 EV center<sup><a href="#sc-4">4</a></sup> | not reported |
-| County Council, District 2 | Charleston County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 EV center<sup><a href="#sc-4">4</a></sup> | not reported |
-| U.S. House of Representatives, District 1 | Charleston County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 precinct<sup><a href="#sc-3">3</a></sup> | not reported |
-| Comptroller General | Charleston County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 precinct<sup><a href="#sc-3">3</a></sup> | not reported |
-| U.S. Senate | Charleston County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 precinct<sup><a href="#sc-3">3</a></sup> | not reported |
-| Comptroller General | Cherokee County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 EV center<sup><a href="#sc-4">4</a></sup> | not reported |
-| U.S. House of Representatives, District 5 | Cherokee County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 precinct<sup><a href="#sc-3">3</a></sup> | not reported |
-| Coroner | Cherokee County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 precinct<sup><a href="#sc-3">3</a></sup> | not reported |
-| Commissioner of Agriculture | Cherokee County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 precinct<sup><a href="#sc-3">3</a></sup> | not reported |
-| State Treasurer | Chester County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 EV center<sup><a href="#sc-4">4</a></sup> | not reported |
-| Watershed Conservation District, Tinker's Creek | Chester County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 precinct<sup><a href="#sc-3">3</a></sup> | not reported |
-| Commissioner of Agriculture | Chester County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 precinct<sup><a href="#sc-3">3</a></sup> | not reported |
-| Probate Judge | Chesterfield County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 EV center<sup><a href="#sc-4">4</a></sup> | not reported |
-| Attorney General | Chesterfield County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 precinct<sup><a href="#sc-3">3</a></sup> | not reported |
-| Soil and Water District Commission | Chesterfield County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 precinct<sup><a href="#sc-3">3</a></sup> | not reported |
-| Comptroller General | Chesterfield County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 precinct<sup><a href="#sc-3">3</a></sup> | not reported |
-| School Board, District 6 | Clarendon County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 EV center<sup><a href="#sc-4">4</a></sup> | not reported |
-| Auditor | Clarendon County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 precinct<sup><a href="#sc-3">3</a></sup> | not reported |
-| Governor and Lieutenant Governor | Clarendon County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 precinct<sup><a href="#sc-3">3</a></sup> | not reported |
-| Commissioner of Agriculture | Clarendon County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 precinct<sup><a href="#sc-3">3</a></sup> | not reported |
-| Probate Judge | Colleton County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 2 sites<sup><a href="#sc-1">1</a></sup> | not reported |
-| County Treasurer | Colleton County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 precinct<sup><a href="#sc-3">3</a></sup> | not reported |
-| Soil and Water District Commission | Colleton County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 precinct<sup><a href="#sc-3">3</a></sup> | not reported |
-| Governor and Lieutenant Governor | Darlington County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 EV center<sup><a href="#sc-4">4</a></sup> | not reported |
-| Comptroller General | Darlington County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 precinct<sup><a href="#sc-3">3</a></sup> | not reported |
-| Fire District Commissioner, Palmetto FD | Darlington County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 precinct<sup><a href="#sc-3">3</a></sup> | not reported |
-| School Board, District 3 | Darlington County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 precinct<sup><a href="#sc-3">3</a></sup> | not reported |
-| Capital Projects Sales Tax Referendum | Dillon County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 EV center<sup><a href="#sc-4">4</a></sup> | not reported |
-| U.S. Senate | Dillon County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 precinct<sup><a href="#sc-3">3</a></sup> | not reported |
-| Auditor | Dillon County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 precinct<sup><a href="#sc-3">3</a></sup> | not reported |
-| State Treasurer | Dorchester County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 EV center<sup><a href="#sc-4">4</a></sup> | not reported |
-| State House of Representatives, District 98 | Dorchester County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 EV center<sup><a href="#sc-4">4</a></sup> | not reported |
-| Governor and Lieutenant Governor | Dorchester County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 precinct<sup><a href="#sc-3">3</a></sup> | not reported |
-| County Council, District 1 | Dorchester County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 precinct<sup><a href="#sc-3">3</a></sup> | not reported |
-| State House of Representatives, District 94 | Dorchester County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 precinct<sup><a href="#sc-3">3</a></sup> | not reported |
-| Secretary of State | Edgefield County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 EV center<sup><a href="#sc-4">4</a></sup> | not reported |
-| School Board, District 2 | Edgefield County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 precinct<sup><a href="#sc-3">3</a></sup> | not reported |
-| U.S. Senate | Edgefield County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 precinct<sup><a href="#sc-3">3</a></sup> | not reported |
-| U.S. House of Representatives, District 5 | Fairfield County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 EV center<sup><a href="#sc-4">4</a></sup> | not reported |
-| Probate Judge | Fairfield County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 precinct<sup><a href="#sc-3">3</a></sup> | not reported |
-| Soil and Water District Commission | Fairfield County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 precinct<sup><a href="#sc-3">3</a></sup> | not reported |
-| State House of Representatives, District 62 | Florence County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 EV center<sup><a href="#sc-4">4</a></sup> | not reported |
-| U.S. House of Representatives, District 7 | Florence County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 precinct<sup><a href="#sc-3">3</a></sup> | not reported |
-| Auditor | Florence County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 precinct<sup><a href="#sc-3">3</a></sup> | not reported |
-| Soil and Water District Commission | Florence County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 ward<sup><a href="#sc-5">5</a></sup> | not reported |
-| State Superintendent of Education | Georgetown County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 EV center<sup><a href="#sc-4">4</a></sup> | not reported |
-| School Board At Large | Georgetown County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 precinct<sup><a href="#sc-3">3</a></sup> | not reported |
-| Attorney General | Georgetown County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 precinct<sup><a href="#sc-3">3</a></sup> | not reported |
-| Local Option Sales Tax Referendum | Georgetown County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 precinct<sup><a href="#sc-3">3</a></sup> | not reported |
-| State House of Representatives, District 22 | Greenville County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 EV center<sup><a href="#sc-4">4</a></sup> | not reported |
-| U.S. Senate | Greenville County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 EV center<sup><a href="#sc-4">4</a></sup> | not reported |
-| Soil and Water District Commission | Greenville County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 precinct<sup><a href="#sc-3">3</a></sup> | not reported |
-| Governor and Lieutenant Governor | Greenville County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 precinct<sup><a href="#sc-3">3</a></sup> | not reported |
-| State Treasurer | Greenville County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 precinct<sup><a href="#sc-3">3</a></sup> | not reported |
-| Commissioner of Agriculture | Greenwood County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 EV center<sup><a href="#sc-4">4</a></sup> | not reported |
-| U.S. Senate | Greenwood County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 precinct<sup><a href="#sc-3">3</a></sup> | not reported |
-| County Council, District 2 | Greenwood County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 precinct<sup><a href="#sc-3">3</a></sup> | not reported |
-| State Treasurer | Greenwood County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 precinct<sup><a href="#sc-3">3</a></sup> | not reported |
-| State Superintendent of Education | Hampton County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 EV center<sup><a href="#sc-4">4</a></sup> | not reported |
-| Soil and Water District Commission | Hampton County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 2 precincts | not reported |
-| U.S. Senate | Horry County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 EV center<sup><a href="#sc-4">4</a></sup> | not reported |
-| County Council, District 1 | Horry County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 EV center<sup><a href="#sc-4">4</a></sup> | not reported |
-| Board of Education District, District 1 | Horry County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 precinct<sup><a href="#sc-3">3</a></sup> | not reported |
-| State Treasurer | Horry County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 precinct<sup><a href="#sc-3">3</a></sup> | not reported |
-| Attorney General | Horry County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 precinct<sup><a href="#sc-3">3</a></sup> | not reported |
-| State House of Representatives, District 120 | Jasper County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 EV center<sup><a href="#sc-4">4</a></sup> | not reported |
-| U.S. Senate | Jasper County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 precinct<sup><a href="#sc-3">3</a></sup> | not reported |
-| Commissioner of Agriculture | Jasper County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 precinct<sup><a href="#sc-3">3</a></sup> | not reported |
-| Secretary of State | Jasper County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 precinct<sup><a href="#sc-3">3</a></sup> | not reported |
-| Secretary of State | Kershaw County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 EV center<sup><a href="#sc-4">4</a></sup> | not reported |
-| Coroner | Kershaw County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 2 precincts | not reported |
-| U.S. House of Representatives, District 5 | Kershaw County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 precinct<sup><a href="#sc-3">3</a></sup> | not reported |
-| County Council, District 4 | Lancaster County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 EV center<sup><a href="#sc-4">4</a></sup> | not reported |
-| Secretary of State | Lancaster County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 precinct<sup><a href="#sc-3">3</a></sup> | not reported |
-| Solicitor Circuit 6 | Lancaster County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 precinct<sup><a href="#sc-3">3</a></sup> | not reported |
-| School Board, District 1 | Lancaster County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 precinct<sup><a href="#sc-3">3</a></sup> | not reported |
-| State House of Representatives, District 14 | Laurens County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 EV center<sup><a href="#sc-4">4</a></sup> | not reported |
-| State Treasurer | Laurens County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 2 precincts | not reported |
-| Probate Judge | Laurens County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 precinct<sup><a href="#sc-3">3</a></sup> | not reported |
-| Attorney General | Lee County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 EV center<sup><a href="#sc-4">4</a></sup> | not reported |
-| State Treasurer | Lee County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 precinct<sup><a href="#sc-3">3</a></sup> | not reported |
-| Soil and Water District Commission | Lee County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 precinct<sup><a href="#sc-3">3</a></sup> | not reported |
-| Comptroller General | Lexington County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 2 sites<sup><a href="#sc-1">1</a></sup> | not reported |
-| County Council, District 7 | Lexington County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 EV center<sup><a href="#sc-4">4</a></sup> | not reported |
-| U.S. House of Representatives, District 2 | Lexington County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 precinct<sup><a href="#sc-3">3</a></sup> | not reported |
-| Secretary of State | Lexington County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 precinct<sup><a href="#sc-3">3</a></sup> | not reported |
-| Solicitor Circuit 12 | Marion County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 EV center<sup><a href="#sc-4">4</a></sup> | not reported |
-| U.S. Senate | Marion County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 precinct<sup><a href="#sc-3">3</a></sup> | not reported |
-| Governor and Lieutenant Governor | Marion County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 precinct<sup><a href="#sc-3">3</a></sup> | not reported |
-| Mayor, Blenheim | Marlboro County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 EV center<sup><a href="#sc-4">4</a></sup> | not reported |
-| Comptroller General | Marlboro County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 precinct<sup><a href="#sc-3">3</a></sup> | not reported |
-| Governor and Lieutenant Governor | Marlboro County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 precinct<sup><a href="#sc-3">3</a></sup> | not reported |
-| County Council, District 5 | McCormick County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 EV center<sup><a href="#sc-4">4</a></sup> | not reported |
-| McCormick School District Referendum | McCormick County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 precinct<sup><a href="#sc-3">3</a></sup> | not reported |
-| Comptroller General | McCormick County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 precinct<sup><a href="#sc-3">3</a></sup> | not reported |
-| Town Council, Pomaria | Newberry County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 EV center<sup><a href="#sc-4">4</a></sup> | not reported |
-| School Board, District 5 | Newberry County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 ward<sup><a href="#sc-5">5</a></sup> | not reported |
-| Soil and Water District Commission | Newberry County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 precinct<sup><a href="#sc-3">3</a></sup> | not reported |
-| Attorney General | Newberry County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 precinct<sup><a href="#sc-3">3</a></sup> | not reported |
-| City of Westminster Municipal Tax Referendum | Oconee County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 EV center<sup><a href="#sc-4">4</a></sup> | not reported |
-| Soil and Water District Commission | Oconee County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 precinct<sup><a href="#sc-3">3</a></sup> | not reported |
-| State Treasurer | Oconee County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 precinct<sup><a href="#sc-3">3</a></sup> | not reported |
-| Fire District Commissioner, Keowee Fire Protection | Oconee County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 precinct<sup><a href="#sc-3">3</a></sup> | not reported |
-| School Board, District 5 | Orangeburg County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 EV center<sup><a href="#sc-4">4</a></sup> | not reported |
-| Auditor | Orangeburg County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 precinct<sup><a href="#sc-3">3</a></sup> | not reported |
-| Secretary of State | Orangeburg County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 precinct<sup><a href="#sc-3">3</a></sup> | not reported |
-| State House of Representatives, District 93 | Orangeburg County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 precinct<sup><a href="#sc-3">3</a></sup> | not reported |
-| Town Council, Central | Pickens County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 2 sites<sup><a href="#sc-1">1</a></sup> | not reported |
-| Secretary of State | Pickens County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 precinct<sup><a href="#sc-3">3</a></sup> | not reported |
-| State Superintendent of Education | Pickens County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 precinct<sup><a href="#sc-3">3</a></sup> | not reported |
-| State Superintendent of Education | Richland County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 EV center<sup><a href="#sc-4">4</a></sup> | not reported |
-| State House of Representatives, District 78 | Richland County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 EV center<sup><a href="#sc-4">4</a></sup> | not reported |
-| County Council, District 11 | Richland County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 precinct<sup><a href="#sc-3">3</a></sup> | not reported |
-| State House of Representatives, District 74 | Richland County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 ward<sup><a href="#sc-5">5</a></sup> | not reported |
-| Secretary of State | Richland County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 ward<sup><a href="#sc-5">5</a></sup> | not reported |
-| Governor and Lieutenant Governor | Saluda County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 EV center<sup><a href="#sc-4">4</a></sup> | not reported |
-| Commissioner of Agriculture | Saluda County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 precinct<sup><a href="#sc-3">3</a></sup> | not reported |
-| Secretary of State | Saluda County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 precinct<sup><a href="#sc-3">3</a></sup> | not reported |
-| Comptroller General | Spartanburg County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 EV center<sup><a href="#sc-4">4</a></sup> | not reported |
-| State Treasurer | Spartanburg County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 EV center<sup><a href="#sc-4">4</a></sup> | not reported |
-| U.S. House of Representatives, District 5 | Spartanburg County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 precinct<sup><a href="#sc-3">3</a></sup> | not reported |
-| Spartanburg County School District 2, Referendum 2 | Spartanburg County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 precinct<sup><a href="#sc-3">3</a></sup> | not reported |
-| County Council Chair | Spartanburg County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 precinct<sup><a href="#sc-3">3</a></sup> | not reported |
-| County Council, District 2 | Sumter County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 EV center<sup><a href="#sc-4">4</a></sup> | not reported |
-| Secretary of State | Sumter County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 precinct<sup><a href="#sc-3">3</a></sup> | not reported |
-| Commissioner of Agriculture | Sumter County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 precinct<sup><a href="#sc-3">3</a></sup> | not reported |
-| State House of Representatives, District 51 | Sumter County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 precinct<sup><a href="#sc-3">3</a></sup> | not reported |
-| County Supervisor | Union County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 EV center<sup><a href="#sc-4">4</a></sup> | not reported |
-| Commissioner of Agriculture | Union County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 ward<sup><a href="#sc-5">5</a></sup> | not reported |
-| Governor and Lieutenant Governor | Union County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 precinct<sup><a href="#sc-3">3</a></sup> | not reported |
-| Soil and Water District Commission | Williamsburg County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 EV center<sup><a href="#sc-4">4</a></sup> | not reported |
-| Secretary of State | Williamsburg County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 precinct<sup><a href="#sc-3">3</a></sup> | not reported |
-| School Board At Large | Williamsburg County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 precinct<sup><a href="#sc-3">3</a></sup> | not reported |
-| State House of Representatives, District 46 | York County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 2 sites<sup><a href="#sc-1">1</a></sup> | not reported |
-| Commissioner of Agriculture | York County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 EV center<sup><a href="#sc-4">4</a></sup> | not reported |
-| Probate Judge | York County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 precinct<sup><a href="#sc-3">3</a></sup> | not reported |
-| State Superintendent of Education | York County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 precinct<sup><a href="#sc-3">3</a></sup> | not reported |
+| Secretary of State | Abbeville County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 2 sites<sup><a href="#sc-1">1</a></sup> | not found |
+| Commissioner of Agriculture | Abbeville County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 precinct<sup><a href="#sc-3">3</a></sup> | not found |
+| Secretary of State | Aiken County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 EV center<sup><a href="#sc-4">4</a></sup> | not found |
+| School Board, District 6 | Aiken County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 EV center<sup><a href="#sc-4">4</a></sup> | not found |
+| U.S. Senate | Aiken County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 precinct<sup><a href="#sc-3">3</a></sup> | not found |
+| County Council, District 6 | Aiken County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 precinct<sup><a href="#sc-3">3</a></sup> | not found |
+| Wastewater Treatment Facilities Referendum | Aiken County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 precinct<sup><a href="#sc-3">3</a></sup> | not found |
+| Attorney General | Allendale County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 EV center<sup><a href="#sc-4">4</a></sup> | not found |
+| Soil and Water District Commission | Allendale County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 precinct<sup><a href="#sc-3">3</a></sup> | not found |
+| Commissioner of Agriculture | Allendale County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 precinct<sup><a href="#sc-3">3</a></sup> | not found |
+| State House of Representatives, District 8 | Anderson County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 EV center<sup><a href="#sc-4">4</a></sup> | not found |
+| Broadview Zoning Referendum | Anderson County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 EV center<sup><a href="#sc-4">4</a></sup> | not found |
+| Governor and Lieutenant Governor | Anderson County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 precinct<sup><a href="#sc-3">3</a></sup> | not found |
+| Comptroller General | Anderson County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 precinct<sup><a href="#sc-3">3</a></sup> | not found |
+| Watershed Conservation District, Three and Twenty | Anderson County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 precinct<sup><a href="#sc-3">3</a></sup> | not found |
+| Secretary of State | Bamberg County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 EV center<sup><a href="#sc-4">4</a></sup> | not found |
+| U.S. Senate | Bamberg County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 precinct<sup><a href="#sc-3">3</a></sup> | not found |
+| U.S. House of Representatives, District 6 | Bamberg County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 precinct<sup><a href="#sc-3">3</a></sup> | not found |
+| Commissioner of Agriculture | Barnwell County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 EV center<sup><a href="#sc-4">4</a></sup> | not found |
+| State Superintendent of Education | Barnwell County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 precinct<sup><a href="#sc-3">3</a></sup> | not found |
+| County Council, District 4 | Barnwell County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 precinct<sup><a href="#sc-3">3</a></sup> | not found |
+| County Council, District 4 | Beaufort County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 EV center<sup><a href="#sc-4">4</a></sup> | not found |
+| Soil and Water District Commission | Beaufort County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 EV center<sup><a href="#sc-4">4</a></sup> | not found |
+| U.S. Senate | Beaufort County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 precinct<sup><a href="#sc-3">3</a></sup> | not found |
+| Auditor | Beaufort County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 precinct<sup><a href="#sc-3">3</a></sup> | not found |
+| Attorney General | Beaufort County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 precinct<sup><a href="#sc-3">3</a></sup> | not found |
+| State House of Representatives, District 117 | Berkeley County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 EV center<sup><a href="#sc-4">4</a></sup> | not found |
+| Mayor, Hanahan | Berkeley County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 EV center<sup><a href="#sc-4">4</a></sup> | not found |
+| Attorney General | Berkeley County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 precinct<sup><a href="#sc-3">3</a></sup> | not found |
+| State Superintendent of Education | Berkeley County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 2 precincts | not found |
+| U.S. Senate | Calhoun County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 EV center<sup><a href="#sc-4">4</a></sup> | not found |
+| Attorney General | Calhoun County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 precinct<sup><a href="#sc-3">3</a></sup> | not found |
+| School Board, District 2 | Calhoun County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 precinct<sup><a href="#sc-3">3</a></sup> | not found |
+| School Board of Trustees, District 7 | Charleston County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 EV center<sup><a href="#sc-4">4</a></sup> | not found |
+| County Council, District 2 | Charleston County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 EV center<sup><a href="#sc-4">4</a></sup> | not found |
+| U.S. House of Representatives, District 1 | Charleston County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 precinct<sup><a href="#sc-3">3</a></sup> | not found |
+| Comptroller General | Charleston County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 precinct<sup><a href="#sc-3">3</a></sup> | not found |
+| U.S. Senate | Charleston County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 precinct<sup><a href="#sc-3">3</a></sup> | not found |
+| Comptroller General | Cherokee County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 EV center<sup><a href="#sc-4">4</a></sup> | not found |
+| U.S. House of Representatives, District 5 | Cherokee County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 precinct<sup><a href="#sc-3">3</a></sup> | not found |
+| Coroner | Cherokee County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 precinct<sup><a href="#sc-3">3</a></sup> | not found |
+| Commissioner of Agriculture | Cherokee County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 precinct<sup><a href="#sc-3">3</a></sup> | not found |
+| State Treasurer | Chester County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 EV center<sup><a href="#sc-4">4</a></sup> | not found |
+| Watershed Conservation District, Tinker's Creek | Chester County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 precinct<sup><a href="#sc-3">3</a></sup> | not found |
+| Commissioner of Agriculture | Chester County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 precinct<sup><a href="#sc-3">3</a></sup> | not found |
+| Probate Judge | Chesterfield County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 EV center<sup><a href="#sc-4">4</a></sup> | not found |
+| Attorney General | Chesterfield County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 precinct<sup><a href="#sc-3">3</a></sup> | not found |
+| Soil and Water District Commission | Chesterfield County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 precinct<sup><a href="#sc-3">3</a></sup> | not found |
+| Comptroller General | Chesterfield County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 precinct<sup><a href="#sc-3">3</a></sup> | not found |
+| School Board, District 6 | Clarendon County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 EV center<sup><a href="#sc-4">4</a></sup> | not found |
+| Auditor | Clarendon County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 precinct<sup><a href="#sc-3">3</a></sup> | not found |
+| Governor and Lieutenant Governor | Clarendon County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 precinct<sup><a href="#sc-3">3</a></sup> | not found |
+| Commissioner of Agriculture | Clarendon County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 precinct<sup><a href="#sc-3">3</a></sup> | not found |
+| Probate Judge | Colleton County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 2 sites<sup><a href="#sc-1">1</a></sup> | not found |
+| County Treasurer | Colleton County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 precinct<sup><a href="#sc-3">3</a></sup> | not found |
+| Soil and Water District Commission | Colleton County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 precinct<sup><a href="#sc-3">3</a></sup> | not found |
+| Governor and Lieutenant Governor | Darlington County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 EV center<sup><a href="#sc-4">4</a></sup> | not found |
+| Comptroller General | Darlington County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 precinct<sup><a href="#sc-3">3</a></sup> | not found |
+| Fire District Commissioner, Palmetto FD | Darlington County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 precinct<sup><a href="#sc-3">3</a></sup> | not found |
+| School Board, District 3 | Darlington County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 precinct<sup><a href="#sc-3">3</a></sup> | not found |
+| Capital Projects Sales Tax Referendum | Dillon County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 EV center<sup><a href="#sc-4">4</a></sup> | not found |
+| U.S. Senate | Dillon County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 precinct<sup><a href="#sc-3">3</a></sup> | not found |
+| Auditor | Dillon County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 precinct<sup><a href="#sc-3">3</a></sup> | not found |
+| State Treasurer | Dorchester County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 EV center<sup><a href="#sc-4">4</a></sup> | not found |
+| State House of Representatives, District 98 | Dorchester County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 EV center<sup><a href="#sc-4">4</a></sup> | not found |
+| Governor and Lieutenant Governor | Dorchester County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 precinct<sup><a href="#sc-3">3</a></sup> | not found |
+| County Council, District 1 | Dorchester County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 precinct<sup><a href="#sc-3">3</a></sup> | not found |
+| State House of Representatives, District 94 | Dorchester County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 precinct<sup><a href="#sc-3">3</a></sup> | not found |
+| Secretary of State | Edgefield County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 EV center<sup><a href="#sc-4">4</a></sup> | not found |
+| School Board, District 2 | Edgefield County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 precinct<sup><a href="#sc-3">3</a></sup> | not found |
+| U.S. Senate | Edgefield County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 precinct<sup><a href="#sc-3">3</a></sup> | not found |
+| U.S. House of Representatives, District 5 | Fairfield County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 EV center<sup><a href="#sc-4">4</a></sup> | not found |
+| Probate Judge | Fairfield County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 precinct<sup><a href="#sc-3">3</a></sup> | not found |
+| Soil and Water District Commission | Fairfield County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 precinct<sup><a href="#sc-3">3</a></sup> | not found |
+| State House of Representatives, District 62 | Florence County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 EV center<sup><a href="#sc-4">4</a></sup> | not found |
+| U.S. House of Representatives, District 7 | Florence County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 precinct<sup><a href="#sc-3">3</a></sup> | not found |
+| Auditor | Florence County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 precinct<sup><a href="#sc-3">3</a></sup> | not found |
+| Soil and Water District Commission | Florence County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 ward<sup><a href="#sc-5">5</a></sup> | not found |
+| State Superintendent of Education | Georgetown County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 EV center<sup><a href="#sc-4">4</a></sup> | not found |
+| School Board At Large | Georgetown County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 precinct<sup><a href="#sc-3">3</a></sup> | not found |
+| Attorney General | Georgetown County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 precinct<sup><a href="#sc-3">3</a></sup> | not found |
+| Local Option Sales Tax Referendum | Georgetown County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 precinct<sup><a href="#sc-3">3</a></sup> | not found |
+| State House of Representatives, District 22 | Greenville County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 EV center<sup><a href="#sc-4">4</a></sup> | not found |
+| U.S. Senate | Greenville County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 EV center<sup><a href="#sc-4">4</a></sup> | not found |
+| Soil and Water District Commission | Greenville County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 precinct<sup><a href="#sc-3">3</a></sup> | not found |
+| Governor and Lieutenant Governor | Greenville County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 precinct<sup><a href="#sc-3">3</a></sup> | not found |
+| State Treasurer | Greenville County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 precinct<sup><a href="#sc-3">3</a></sup> | not found |
+| Commissioner of Agriculture | Greenwood County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 EV center<sup><a href="#sc-4">4</a></sup> | not found |
+| U.S. Senate | Greenwood County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 precinct<sup><a href="#sc-3">3</a></sup> | not found |
+| County Council, District 2 | Greenwood County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 precinct<sup><a href="#sc-3">3</a></sup> | not found |
+| State Treasurer | Greenwood County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 precinct<sup><a href="#sc-3">3</a></sup> | not found |
+| State Superintendent of Education | Hampton County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 EV center<sup><a href="#sc-4">4</a></sup> | not found |
+| Soil and Water District Commission | Hampton County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 2 precincts | not found |
+| U.S. Senate | Horry County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 EV center<sup><a href="#sc-4">4</a></sup> | not found |
+| County Council, District 1 | Horry County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 EV center<sup><a href="#sc-4">4</a></sup> | not found |
+| Board of Education District, District 1 | Horry County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 precinct<sup><a href="#sc-3">3</a></sup> | not found |
+| State Treasurer | Horry County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 precinct<sup><a href="#sc-3">3</a></sup> | not found |
+| Attorney General | Horry County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 precinct<sup><a href="#sc-3">3</a></sup> | not found |
+| State House of Representatives, District 120 | Jasper County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 EV center<sup><a href="#sc-4">4</a></sup> | not found |
+| U.S. Senate | Jasper County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 precinct<sup><a href="#sc-3">3</a></sup> | not found |
+| Commissioner of Agriculture | Jasper County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 precinct<sup><a href="#sc-3">3</a></sup> | not found |
+| Secretary of State | Jasper County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 precinct<sup><a href="#sc-3">3</a></sup> | not found |
+| Secretary of State | Kershaw County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 EV center<sup><a href="#sc-4">4</a></sup> | not found |
+| Coroner | Kershaw County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 2 precincts | not found |
+| U.S. House of Representatives, District 5 | Kershaw County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 precinct<sup><a href="#sc-3">3</a></sup> | not found |
+| County Council, District 4 | Lancaster County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 EV center<sup><a href="#sc-4">4</a></sup> | not found |
+| Secretary of State | Lancaster County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 precinct<sup><a href="#sc-3">3</a></sup> | not found |
+| Solicitor Circuit 6 | Lancaster County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 precinct<sup><a href="#sc-3">3</a></sup> | not found |
+| School Board, District 1 | Lancaster County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 precinct<sup><a href="#sc-3">3</a></sup> | not found |
+| State House of Representatives, District 14 | Laurens County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 EV center<sup><a href="#sc-4">4</a></sup> | not found |
+| State Treasurer | Laurens County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 2 precincts | not found |
+| Probate Judge | Laurens County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 precinct<sup><a href="#sc-3">3</a></sup> | not found |
+| Attorney General | Lee County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 EV center<sup><a href="#sc-4">4</a></sup> | not found |
+| State Treasurer | Lee County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 precinct<sup><a href="#sc-3">3</a></sup> | not found |
+| Soil and Water District Commission | Lee County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 precinct<sup><a href="#sc-3">3</a></sup> | not found |
+| Comptroller General | Lexington County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 2 sites<sup><a href="#sc-1">1</a></sup> | not found |
+| County Council, District 7 | Lexington County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 EV center<sup><a href="#sc-4">4</a></sup> | not found |
+| U.S. House of Representatives, District 2 | Lexington County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 precinct<sup><a href="#sc-3">3</a></sup> | not found |
+| Secretary of State | Lexington County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 precinct<sup><a href="#sc-3">3</a></sup> | not found |
+| Solicitor Circuit 12 | Marion County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 EV center<sup><a href="#sc-4">4</a></sup> | not found |
+| U.S. Senate | Marion County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 precinct<sup><a href="#sc-3">3</a></sup> | not found |
+| Governor and Lieutenant Governor | Marion County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 precinct<sup><a href="#sc-3">3</a></sup> | not found |
+| Mayor, Blenheim | Marlboro County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 EV center<sup><a href="#sc-4">4</a></sup> | not found |
+| Comptroller General | Marlboro County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 precinct<sup><a href="#sc-3">3</a></sup> | not found |
+| Governor and Lieutenant Governor | Marlboro County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 precinct<sup><a href="#sc-3">3</a></sup> | not found |
+| County Council, District 5 | McCormick County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 EV center<sup><a href="#sc-4">4</a></sup> | not found |
+| McCormick School District Referendum | McCormick County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 precinct<sup><a href="#sc-3">3</a></sup> | not found |
+| Comptroller General | McCormick County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 precinct<sup><a href="#sc-3">3</a></sup> | not found |
+| Town Council, Pomaria | Newberry County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 EV center<sup><a href="#sc-4">4</a></sup> | not found |
+| School Board, District 5 | Newberry County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 ward<sup><a href="#sc-5">5</a></sup> | not found |
+| Soil and Water District Commission | Newberry County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 precinct<sup><a href="#sc-3">3</a></sup> | not found |
+| Attorney General | Newberry County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 precinct<sup><a href="#sc-3">3</a></sup> | not found |
+| City of Westminster Municipal Tax Referendum | Oconee County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 EV center<sup><a href="#sc-4">4</a></sup> | not found |
+| Soil and Water District Commission | Oconee County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 precinct<sup><a href="#sc-3">3</a></sup> | not found |
+| State Treasurer | Oconee County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 precinct<sup><a href="#sc-3">3</a></sup> | not found |
+| Fire District Commissioner, Keowee Fire Protection | Oconee County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 precinct<sup><a href="#sc-3">3</a></sup> | not found |
+| School Board, District 5 | Orangeburg County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 EV center<sup><a href="#sc-4">4</a></sup> | not found |
+| Auditor | Orangeburg County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 precinct<sup><a href="#sc-3">3</a></sup> | not found |
+| Secretary of State | Orangeburg County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 precinct<sup><a href="#sc-3">3</a></sup> | not found |
+| State House of Representatives, District 93 | Orangeburg County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 precinct<sup><a href="#sc-3">3</a></sup> | not found |
+| Town Council, Central | Pickens County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 2 sites<sup><a href="#sc-1">1</a></sup> | not found |
+| Secretary of State | Pickens County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 precinct<sup><a href="#sc-3">3</a></sup> | not found |
+| State Superintendent of Education | Pickens County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 precinct<sup><a href="#sc-3">3</a></sup> | not found |
+| State Superintendent of Education | Richland County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 EV center<sup><a href="#sc-4">4</a></sup> | not found |
+| State House of Representatives, District 78 | Richland County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 EV center<sup><a href="#sc-4">4</a></sup> | not found |
+| County Council, District 11 | Richland County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 precinct<sup><a href="#sc-3">3</a></sup> | not found |
+| State House of Representatives, District 74 | Richland County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 ward<sup><a href="#sc-5">5</a></sup> | not found |
+| Secretary of State | Richland County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 ward<sup><a href="#sc-5">5</a></sup> | not found |
+| Governor and Lieutenant Governor | Saluda County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 EV center<sup><a href="#sc-4">4</a></sup> | not found |
+| Commissioner of Agriculture | Saluda County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 precinct<sup><a href="#sc-3">3</a></sup> | not found |
+| Secretary of State | Saluda County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 precinct<sup><a href="#sc-3">3</a></sup> | not found |
+| Comptroller General | Spartanburg County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 EV center<sup><a href="#sc-4">4</a></sup> | not found |
+| State Treasurer | Spartanburg County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 EV center<sup><a href="#sc-4">4</a></sup> | not found |
+| U.S. House of Representatives, District 5 | Spartanburg County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 precinct<sup><a href="#sc-3">3</a></sup> | not found |
+| Spartanburg County School District 2, Referendum 2 | Spartanburg County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 precinct<sup><a href="#sc-3">3</a></sup> | not found |
+| County Council Chair | Spartanburg County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 precinct<sup><a href="#sc-3">3</a></sup> | not found |
+| County Council, District 2 | Sumter County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 EV center<sup><a href="#sc-4">4</a></sup> | not found |
+| Secretary of State | Sumter County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 precinct<sup><a href="#sc-3">3</a></sup> | not found |
+| Commissioner of Agriculture | Sumter County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 precinct<sup><a href="#sc-3">3</a></sup> | not found |
+| State House of Representatives, District 51 | Sumter County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 precinct<sup><a href="#sc-3">3</a></sup> | not found |
+| County Supervisor | Union County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 EV center<sup><a href="#sc-4">4</a></sup> | not found |
+| Commissioner of Agriculture | Union County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 ward<sup><a href="#sc-5">5</a></sup> | not found |
+| Governor and Lieutenant Governor | Union County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 precinct<sup><a href="#sc-3">3</a></sup> | not found |
+| Soil and Water District Commission | Williamsburg County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 EV center<sup><a href="#sc-4">4</a></sup> | not found |
+| Secretary of State | Williamsburg County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 precinct<sup><a href="#sc-3">3</a></sup> | not found |
+| School Board At Large | Williamsburg County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 precinct<sup><a href="#sc-3">3</a></sup> | not found |
+| State House of Representatives, District 46 | York County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 2 sites<sup><a href="#sc-1">1</a></sup> | not found |
+| Commissioner of Agriculture | York County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 EV center<sup><a href="#sc-4">4</a></sup> | not found |
+| Probate Judge | York County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 precinct<sup><a href="#sc-3">3</a></sup> | not found |
+| State Superintendent of Education | York County | random draw<sup><a href="#sc-2">2</a></sup> |  |  | 1 precinct<sup><a href="#sc-3">3</a></sup> | not found |
 
 </div>
 
@@ -568,7 +576,7 @@ Sources: <https://scvotes.gov/wp-content/uploads/2026/11/EVCsPctsContests-1.pdf>
 | Contest | Where | How chosen | Margin (votes) | Diluted margin | Sample | Risk limit | Measured risk | Outcome |
 |---|---|---|---|---|---|---|---|---|
 | U.S. Senator | statewide | targeted | 1,205,314 | 11.2% | 1,200 ballots | 10% | 0.48% | risk limit met<sup><a href="#tx-1">1</a></sup> |
-| U.S. Senate; Chief Justice, Supreme Court; one local race per county | each county using electronic equipment | targeted<sup><a href="#tx-2">2</a></sup> |  |  |  |  |  | not reported |
+| U.S. Senate; Chief Justice, Supreme Court; one local race per county | each county using electronic equipment | targeted<sup><a href="#tx-2">2</a></sup> |  |  |  |  |  | not found |
 
 </div>
 
@@ -625,7 +633,7 @@ Sources: <https://www.sos.wa.gov/elections/data-research/election-technology/pos
 
 | Contest | Where | How chosen | Margin (votes) | Diluted margin | Sample | Outcome |
 |---|---|---|---|---|---|---|
-| contests drawn by the Wisconsin Elections Commission<sup><a href="#wi-1">1</a></sup> | City of Madison | random draw<sup><a href="#wi-2">2</a></sup> |  |  | 3 wards | not reported |
+| contests drawn by the Wisconsin Elections Commission<sup><a href="#wi-1">1</a></sup> | City of Madison | random draw<sup><a href="#wi-2">2</a></sup> |  |  | 3 wards | not found |
 
 </div>
 
