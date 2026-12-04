@@ -1,0 +1,153 @@
+page,batch_name,pile,audit_team,approve,reject,no_valid,total,crossed_out,confidence,note
+001,Warwick 3521-1,1,5,60,39,1,100,,high,
+002,Warwick 3521-1,2,4,62,33,5,100,,high,
+003,Warwick 3521-1,3,3,39,58,3,100,,high,
+004,Warwick 3521-1,4,7,57,42,1,100,reject: first digit 4 overwritten/retraced,high,"Batch Name box is scribbled over and illegible; ""Warwick 3521-1"" written beside the box to the right"
+005,Warwick 3521-1,5,6,41,55,4,100,,high,
+006,Warwick 3521-1,6,8,49,50,1,100,,high,
+007,Warwick 3521-1,7,9,48,51,1,100,,high,
+008,Warwick 3521-1,8,10,59,40,1,100,,high,"audit team written ""#10"""
+009,Warwick 3521-1,9,4,61,36,3,100,,high,
+010,Warwick 3521-1,10,5,66,59,1,126,,high,
+011,Smithfield 3106-1,1,5,67,54,6,127,,high,"margin notes: ""Pg#2"" and ""114"" beside tallies, and ""127 + 114 = 241"" below the form; i.e. box values cover page 1 of the pile only (pile total 241, cf. p.012 recalculation)"
+012,Smithfield 3106-1,1,6,67,54,120,241,"total 221->241 (first value struck through, arrow to 241)",high,"marked ""Recalculation"" at top right; batch name written ""Smitnfield"""
+013,Smithfield 3106-1,2,3,102,117,22,241,,high,
+014,Smithfield 3106-1,2,5,102,117,22,241,"no_valid: box holds a struck (or slashed) 0; ""22"" written just below the box, labelled ""Pg#2"" in the margin",low,"marked ""Recalculation"" at top right; no_valid read as 22 from the note below the box (box itself shows 0), which makes the sum 241 and matches p.013"
+015,Smithfield 3106-1,3,10,62,53,127,242,,high,"marked ""Recalculation"" at top right; audit team ""#10""; total 242 differs from p.016 (241) for the same pile"
+016,Smithfield 3106-1,3,8,62,53,126,241,whole sheet struck through: large X and loop drawn across the form,high,"VOID: no VOID word written, but the sheet is struck through with a large X and a loop (apparently superseded by the p.015 recalculation); numbers transcribed as written; second member's name written outside the box"
+017,Smithfield 3106-1,4,10,0,0,204,204,,high,"audit team ""#10"""
+018,Smithfield 3106-1,4,9,0,0,204,204,,high,"marked ""Recalculation"" at top right; approve/reject written as slashed zeros; pile number ""4"" written in the ""Pile #"" label cell, value cell blank; batch name ""3106-1"" with middle digit overwritten"
+019,Smithfield 3106-1,5,2,40,38,65,143,,high,
+020,Smithfield 3106-1,6,3,40,48,57,145,,high,
+021,Smithfield 3106-1,7,4,18,18,100,136,,high,
+022,Warren 3404-1,1,6,49,47,4,100,,high,
+023,Warren 3404-1,2,6,55,44,1,100,,high,
+024,Warren 3404-1,3,4,63,34,3,100,,high,
+025,Warren 3404-1,4,9,56,42,2,100,,high,
+026,Warren 3404-1,5,10,63,34,3,100,,high,"audit team ""#10"""
+027,Warren 3404-1,6,2,50,47,3,100,,high,
+028,Warren 3404-1,7,6,24,24,1,49,,high,
+029,Providence EV 2800-3,1,6,81,16,4,101,,high,"batch name written ""Providence 2800-3"" (no ""EV"")"
+030,Providence EV 2800-3,2,3,77,16,7,100,,high,"batch name written ""Providence EV28003"""
+031,Providence EV 2800-3,3,8,81,14,8,103,,high,
+032,Providence EV 2800-3,4,2,87,12,4,103,,high,
+033,Providence EV 2800-3,5,1,84,15,3,102,,high,"audit team 1; Sign IN cell holds a time ""1:54"" instead of a name"
+034,Providence EV 2800-3,6,9,81,17,3,101,,high,"audit team written ""#9"""
+035,Providence EV 2800-3,7,5,76,18,5,99,,high,"batch name ""PROV EV 2800-3"""
+036,Providence EV 2800-3,8,6,74,25,2,101,,high,
+037,Providence EV 2800-3,9,7,80,16,4,100,,low,"approve read as 80: its second digit has the same open shape as the two 0s in this writer's ""100"" but could be read as 88 (88 would give a sum of 108); pile number written in the ""Pile #"" label cell"
+038,Providence EV 2800-3,10,4,74,19,6,99,,high,"batch name ""PROV. EV2800-3"""
+039,Providence EV 2800-3,11,3,66,21,13,100,,high,
+040,Providence EV 2800-3,12,8,83,10,6,99,,high,
+041,Providence EV 2800-3,13,6,74,20,5,99,,high,
+042,Providence EV 2800-3,14,5,75,15,9,99,,high,
+043,Providence EV 2800-3,15,9,78,16,8,102,,high,
+044,Providence EV 2800-3,16,2,79,18,4,101,,high,pile number written both in the label cell and the value cell
+045,Providence EV 2800-3,17,10,81,12,6,99,,high,"audit team ""#10"""
+046,Providence EV 2800-3,18,4,79,13,8,100,audit team: 4 written over another digit,high,
+047,Providence EV 2800-3,19,3,72,21,6,99,,high,
+048,Providence EV 2800-3,20,6,79,13,7,99,,high,
+049,Providence EV 2800-3,21,8,86,16,2,104,,high,
+050,Providence EV 2800-3,22,7,92,11,3,106,approve: second digit 2 written heavily over an earlier digit; reject: second digit overwritten; total: last digit 6 written heavily over an earlier digit,low,"final digits read as 92 / 11 / 106 (consistent sum), but all three were overwritten and the earlier digits are not legible"
+051,Providence EV 2800-3,23,6,87,13,2,102,,high,
+052,Providence EV 2800-3,24,4,78,19,4,101,,high,
+053,Providence EV 2800-3,25,5,83,9,10,102,,high,
+054,Providence EV 2800-3,26,9,86,10,3,99,,high,
+055,Providence EV 2800-3,27,3,84,12,5,101,,high,
+056,Providence EV 2800-3,28,10,78,17,5,100,,high,"audit team ""#10"""
+057,Providence EV 2800-3,29,8,71,8,2,81,,high,
+058,Smithfield 3105-1,1,6,0,0,198,198,,high,
+059,Smithfield 3105-1,2,2,30,25,143,198,"batch name: ""3106-1"" partly struck, ""3105-1"" written above it",high,
+060,Smithfield 3105-1,3,4,86,82,39,207,,high,
+061,Smithfield 3105-1,4,9,68,82,2,152,"approve: earlier value scribbled out (illegible) to the left; 68 written beside it, its second digit retraced",low,"approve second digit retraced, read as 8 (0 would give a sum of 144, not 152)"
+062,North Smithfield 2502-2,1,10,48,49,106,203,"no_valid: scribbled-out tally marks and a struck mark to the left, last digit of 106 overwritten (6/5); total: last digit 3 overwritten",low,"no_valid read as 106 and total as 203 (consistent), but 105/202 cannot be ruled out; illegible margin note to the right of No Valid (perhaps ending ""pg 2""); ""#10"" written in the Sign IN label area, signatures in the Audit Team row; batch name ""No Smithfield 2502-2"""
+063,North Smithfield 2502-2,2,9,41,58,104,203,,high,
+064,North Smithfield 2502-2,3,4,50,49,104,203,,high,"batch name ""No. Smithfield 2502-2"""
+065,North Smithfield 2502-2,4,1,34,32,68,134,,high,"batch name written ""Nouth Smithfield 2502-2""; audit team 1; Sign IN/OUT cells hold times 1:30 / 1:45"
+066,Providence 2822-1,1,3,86,10,4,100,,high,"batch name written ""Providence 2822-1"" (no ""EV"" in name)"
+067,Providence 2822-1,2,6,74,19,8,101,,high,
+068,Providence 2822-1,3,2,85,9,5,99,,high,
+069,Providence 2822-1,4,8,74,19,6,99,,high,
+070,Providence 2822-1,5,7,76,17,7,100,,high,"pile number written in the ""Pile #"" label cell"
+071,Providence 2822-1,6,5,69,20,11,100,"reject: earlier value struck/scribbled (illegible, perhaps 19) -> 20; no_valid 11 second digit retraced",high,"batch name ""Prov 2822-1"""
+072,Newport 2108-1,1,3,59,38,3,100,,high,
+073,Newport 2108-1,2,4,52,40,8,100,,high,
+074,Newport 2108-1,3,5,58,36,6,100,"reject 26->36 (3 written over 2); no_valid retraced as 6 (over 5?); total middle digit overwritten, reads 100",high,the final values 58 / 36 / 6 are rewritten clearly in a circled box beside the tallies
+075,Newport 2108-1,4,6,57,36,6,99,,high,"batch name written ""Newport #2108-1"""
+076,Newport 2108-1,5,7,61,35,4,100,,high,"pile number written in the ""Pile #"" label cell; audit team 7 circled in the label cell; Sign OUT blank"
+077,Newport 2108-1,6,8,53,44,3,100,approve 43->53; total 90->100,high,
+078,Newport 2108-1,7,9,21,10,2,32,,high,sum mismatch (21+10+2=33 vs total 32)
+079,MB Providence 2,1,10,69,19,12,100,,high,pile 1 also written in label cell; team written #10
+080,MB Providence 2,2,6,78,15,7,100,,high,
+081,MB Providence 2,3,2,73,23,4,100,,high,
+082,MB Providence 2,4,9,76,16,8,100,,high,
+083,MB Providence 2,5,8,72,22,6,100,,high,
+084,MB Providence 2,6,4,74,20,5,99,approve [illegible scribble]->74,high,original approve value scribbled out and unreadable
+085,MB Providence 2,7,1,77,21,2,100,,high,a scribbled mark in the Pile # label cell; pile value cell reads 7
+086,MB Providence 2,8,5,75,21,4,100,,high,written as 'MB PROV 2'
+087,MB Providence 2,9,1,77,17,6,100,,high,
+088,MB Providence 2,10,2,39,17,5,61,,high,
+089,Cranston 0724-1,1,7,67,28,5,100,"batch name: text after 'Cranston' scribbled out, '0724-1' written outside box with initials",high,batch suffix 0724-1 is outside the cropped area (seen on full page)
+090,Cranston 0724-1,2,8,61,35,3,99,,high,"Audit Team # cell has names; '#8' written outside the box (full page). Tallies identical to p094 (pile 6, same team 8): possible duplicate, check"
+091,Cranston 0724-1,3,9,67,30,6,103,"reject [illegible, possibly 33]->30",high,
+092,Cranston 0724-1,4,10,59,35,5,99,,high,scribble in Pile # label cell; large VOID scribble below the form is countermanded by circled 'VALID / NOT VOID' (full page): treat as valid
+093,Cranston 0724-1,5,5,59,39,2,100,,high,
+094,Cranston 0724-1,6,8,61,35,3,99,total 100->99,high,"tallies identical to p090 (pile 2, same team 8): possible duplicate, check"
+095,Cranston 0724-1,7,5,58,40,1,99,,high,'new' written in margin (full page)
+096,Cranston 0724-1,7,4,98,0,1,99,,high,VOID: circled 'VOID' outside crop (full page). Second sheet for pile 7; approve 98 = 58+40 of p095
+097,Cranston 0724-1,8,2,54,40,6,100,,high,
+098,Cranston 0724-1,9,1,40,33,6,79,,high,
+099,Cranston EV 0700-1,1,3,60,40,4,104,,high,pile 1 written in the label cell; value cell blank
+100,Cranston EV 0700-1,2,6,61,41,3,105,,high,batch name runs off the crop at 'EV 070'
+101,Cranston EV 0700-1,3,9,61,40,3,104,,high,
+102,Cranston EV 0700-1,4,10,65,39,2,106,,high,
+103,Cranston EV 0700-1,5,7,63,40,2,105,,high,
+104,Cranston EV 0700-1,6,5,60,38,7,105,,high,pile and team also written in the label cells
+105,Cranston EV 0700-1,7,6,49,47,10,106,,high,'Team 6 Second review' written at top of page (full page)
+106,Cranston EV 0700-1,7,4,96,0,10,106,,high,VOID: large 'VOID' outside crop (full page). Second sheet for pile 7; approve 96 = 49+47 of p105
+107,Cranston EV 0700-1,8,1,59,40,6,105,,high,
+108,Cranston EV 0700-1,9,8,65,38,2,105,,high,team 8 written in the label cell
+109,Cranston EV 0700-1,10,3,62,38,5,105,,high,
+110,Cranston EV 0700-1,11,6,63,39,4,106,,high,
+111,Cranston EV 0700-1,12,2,64,38,4,106,,high,
+112,Cranston EV 0700-1,13,9,64,36,6,106,,high,
+113,Cranston EV 0700-1,14,10,60,38,7,105,,high,
+114,Cranston EV 0700-1,15,5,53,51,2,106,,high,
+115,Cranston EV 0700-1,16,9,60,42,4,106,,high,
+116,Cranston EV 0700-1,16,4,102,0,4,106,,high,VOID: 'VOID' with initials below form. Second sheet for pile 16; approve 102 = 60+42 of p115
+117,Cranston EV 0700-1,17,6,59,44,3,106,,high,
+118,Cranston EV 0700-1,18,8,56,44,6,106,,high,
+119,Cranston EV 0700-1,19,1,66,37,3,106,,high,
+120,Cranston EV 0700-1,20,3,61,41,3,105,,high,
+121,Cranston EV 0700-1,21,2,68,35,3,106,,high,
+122,Cranston EV 0700-1,22,10,70,32,5,107,,high,pile 22 also written in label cell
+123,Cranston EV 0700-1,22,4,102,1,4,107,,low,VOID: large 'VOID' with initials over lower page (full page). Second sheet for pile 22. Reject digit could be 1 or 7; 1 fits the total. Approve 102 = 70+32 of p122
+124,Cranston EV 0700-1,23,5,65,39,2,106,,high,
+125,Cranston EV 0700-1,24,9,73,28,5,106,,high,
+126,Cranston EV 0700-1,25,7,58,43,6,107,,high,pile 25 written in the label cell; '0700-1' written outside the name box (full page)
+127,Cranston EV 0700-1,26,,15,16,1,32,,low,"Audit Team # cell holds a signature, no number (same signer as team 10 elsewhere)"
+128,MB East Providence 1,1,2,63,34,4,101,,high,
+129,MB East Providence 1,2,6,60,36,5,101,,high,approve traced over in heavy ink; reads 60; name runs off crop
+130,MB East Providence 1,3,9,68,23,10,101,,high,pile 3 written in the label cell
+131,MB East Providence 1,4,8,63,27,11,101,,high,written 'MB E. PROVIDENCE 1'
+132,MB East Providence 1,5,7,64,25,12,101,"batch name: first entry (looks like 'MB Providence') struck, 'MB East Providene 1' written",low,pile 5 written in label cell. Total's middle digit has a hook and could be read as 6 ('161'); 101 matches the sum and the writer's other 0s
+133,MB East Providence 1,6,1,67,27,7,101,,high,
+134,MB East Providence 1,7,4,71,20,10,101,,high,
+135,MB East Providence 1,7,4,91,0,10,101,,high,VOID: large 'VOID' over lower page. Second sheet for pile 7 by same team 4; approve 91 = 71+20 of p134. Written 'MB EAST PROV. 1'
+136,MB East Providence 1,8,5,59,35,7,101,,high,written 'MB E.PROV 1'
+137,Bristol 0208-1,1,1,59,36,1,96,,high,
+138,Bristol 0208-1,2,2,54,35,7,96,,high,
+139,Bristol 0208-1,3,3,52,43,2,97,"reject second digit overwritten (2 and 3 superimposed, likely 42->43)",low,43 fits the total 97; the voided p140 for pile 3 has reject 42
+140,Bristol 0208-1,3,3,51,42,2,95,,high,VOID: large 'VOID' below the form (full page). Pile 3 written in the label cell
+141,Bristol 0208-1,4,4,45,51,1,97,,high,
+142,Bristol 0208-1,4,4,96,0,1,97,,high,VOID: large 'VOID' over right side (full page). Written 'Bristol 02-08-1'. Approve 96 = 45+51 of p141
+143,Bristol 0208-1,5,5,45,49,3,97,,high,written 'Bristol 0208' (no -1); team 5 circled in the label cell
+144,Bristol 0208-1,6,6,60,32,2,94,,high,
+145,East Providence 1008-1,1,6,60,36,4,100,,high,'1008-1' written outside the name box
+146,East Providence 1008-1,2,8,53,43,4,100,,high,
+147,East Providence 1008-1,3,1,51,41,8,100,,high,
+148,East Providence 1008-1,4,10,53,41,6,100,,high,written 'East PROV 1008-1'
+149,East Providence 1008-1,5,3,50,45,5,100,,high,
+150,East Providence 1008-1,6,5,58,39,3,100,,high,written 'E.PROV 1008-1'
+151,East Providence 1008-1,7,8,18,22,5,45,,high,
+152,East Providence 1008-1,7,4,40,0,5,45,,high,VOID: large 'VOID' with initials over lower page. Second sheet for pile 7; approve 40 = 18+22 of p151. Written 'EAST PROV 1008-1'
