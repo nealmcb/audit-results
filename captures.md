@@ -675,6 +675,7 @@ Watched since 2026-11-10T15:19:26Z.
 | 2026-11-10T15:19:26Z | `333c0123002fa005…` | [20261110T151926Z.html](captures/md-rla-page/20261110T151926Z.html) |
 | 2026-11-10T15:50:37Z | `8f71ce59a6ef2ec7…` | [20261110T155037Z.html](captures/md-rla-page/20261110T155037Z.html) |
 | 2026-11-30T20:26:44Z | `e0606d8e7e95b92d…` | [20261130T202644Z.html](captures/md-rla-page/20261130T202644Z.html) |
+| 2026-12-04T00:20:13Z | `0df03a4ef11e4d61…` | [20261204T002013Z.html](captures/md-rla-page/20261204T002013Z.html) |
 
 ## MN: mn-post-election-reviews
 
@@ -904,6 +905,8 @@ Watched since 2026-11-10T15:17:36Z.
 | 2026-11-12T21:46:47Z | `f28770fca54a0815…` | [20261112T214647Z.html](captures/sc-election-audits/20261112T214647Z.html) |
 | 2026-11-12T22:48:44Z | `f28770fca54a0815…` | [20261112T224844Z.html](captures/sc-election-audits/20261112T224844Z.html) |
 | 2026-11-30T20:26:24Z | `668c62d7e2453d96…` | [20261130T202624Z.html](captures/sc-election-audits/20261130T202624Z.html) |
+| 2026-12-04T12:23:27Z | `eab6a7290eb1bc4a…` | [20261204T122327Z.html](captures/sc-election-audits/20261204T122327Z.html) |
+| 2026-12-04T13:53:48Z | `213e1e367db615cc…` | [20261204T135348Z.html](captures/sc-election-audits/20261204T135348Z.html) |
 
 ## SC: sc-hand-count-audit-2026
 
@@ -1006,6 +1009,8 @@ Watched since 2026-11-18T17:10:19Z.
 | 2026-11-23T19:46:36Z | `26fa8671ad414f31…` | [20261123T194636Z.html](captures/wa-king-observing/20261123T194636Z.html) |
 | 2026-11-23T21:20:16Z | `090bb2d513c41d9c…` | [20261123T212016Z.html](captures/wa-king-observing/20261123T212016Z.html) |
 | 2026-11-30T20:27:52Z | `9a7864006bf5a2c3…` | [20261130T202752Z.html](captures/wa-king-observing/20261130T202752Z.html) |
+| 2026-12-04T00:20:23Z | `e15a9738861005fc…` | [20261204T002023Z.html](captures/wa-king-observing/20261204T002023Z.html) |
+| 2026-12-04T15:54:03Z | `d9089c9aef5fd0b7…` | [20261204T155403Z.html](captures/wa-king-observing/20261204T155403Z.html) |
 
 ## WA: wa-post-election-audits
 

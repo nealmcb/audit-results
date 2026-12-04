@@ -46,6 +46,9 @@ ARLO_REPORTS = [
     ("PA", "captures/pa-rla-2026-general-report/20261120T184723Z.csv",
      "https://www.pa.gov/content/dam/copapwp-pagov/en/vote/elections/risk-limiting-audit-reports/"
      "2026-general-election/audit-report-november-3-2026-general-election-2026-11-19t1653z.csv"),
+    ("TX", "evidence/TX/audit-report-Texas-November-3-2026-General-Election-2026-11-20T1544Z.csv",
+     "https://content.govdelivery.com/attachments/TXSOS/2026/11/20/file_atta"
+     "chments/3866638/audit-report-Texas-November-3-2026-General-Election-2026-11-20T1544Z.xlsx"),
 ]
 CO_CONTESTS_BY_COUNTY = "captures/co-rla-2026-general-contests-by-county/20261116T224729Z.csv"
 CORLA = ("CO", "captures/co-rla-2026-general-round2-contest/20261118T224803Z.csv",
@@ -84,6 +87,15 @@ def parse_totals(text):
     return out
 
 
+def percent(value):
+    """Arlo writes the risk limit as "10%"; a report resaved in Excel has 0.1 instead."""
+    try:
+        x = float(value)
+    except ValueError:
+        return value
+    return f"{x:.0%}" if x < 1 else f"{x:g}%"
+
+
 def margin(totals, winners):
     """Last winner's votes minus the top loser's (None if there is no loser)."""
     votes = sorted((v for _, v in totals), reverse=True)
@@ -112,7 +124,7 @@ def from_arlo_report(path, state, source):
         rows.append({
             "state": state, "jurisdiction": "statewide" if cast >= 0.9 * biggest else "district", "contest": name,
             "selection": "targeted" if c.get("Targeted?") == "Targeted" else c.get("Targeted?", "").lower(),
-            "method": method, "risk_limit": settings.get("Risk Limit", ""),
+            "method": method, "risk_limit": percent(settings.get("Risk Limit", "")),
             "winners": "; ".join(n for n, _ in sorted(totals, key=lambda t: -t[1])[:winners]),
             "margin_votes": m, "ballots_cast": cast,
             "diluted_margin": f"{m / cast:.4f}" if m is not None and cast else "",

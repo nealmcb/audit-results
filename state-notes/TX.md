@@ -45,8 +45,18 @@ over the days after the seed; ask your county elections office whether and how y
 
 ### When are the results?
 
-The Secretary of State said the audit runs over the next few days and that a report will be posted
-on the Secretary of State's website afterwards. This page will link to it.
+The audit finished on November 20. The Secretary of State's office emailed county election
+officials that the 10% risk limit was met in the first round, with a measured risk under 1%, so no
+second round was needed ([email](https://content.govdelivery.com/accounts/TXSOS/bulletins/4339384); [Arlo's audit
+report](https://content.govdelivery.com/attachments/TXSOS/2026/11/20/file_attachments/3866638/audit-report-Texas-November-3-2026-General-Election-2026-11-20T1544Z.xlsx)). It was a ballot-polling audit of U.S.
+Senator: 1,200 ballots were drawn from the manifests of all 254 counties and read by hand, giving
+Paxton 494, Talarico 613 and Brown 20, with 7 ballots that couldn't be found counted for the loser,
+as a risk-limiting audit should. Copies of the email and the report are in this site's
+[evidence folder](https://github.com/nealmcb/audit-results/tree/main/evidence/TX).
+
+The posted report is an Excel file that stores the random seed as a number, which rounds it to
+55781838668306702000. The seed rolled on November 18 was 55781838668306731400. Publishing the seed
+as text keeps every digit, so anyone can reproduce the sample.
 
 ### What would make the evidence even stronger?
 

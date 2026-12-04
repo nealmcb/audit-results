@@ -26,13 +26,13 @@ title: Maryland
 - **Nov 23**: RLA dice roll ceremony, 10 am ET (15:00 UTC) (Comptroller, drawn Nov 12); seed 85125893834391917815, 10% risk limit. · _official (recording)_. <https://elections.maryland.gov/voting_system/ballot_audit_plan_manual.html>
 - **from Nov 24**: County RLAs may start (county notices expected). · _official (calendar)_. <https://elections.maryland.gov/elections/2026/2026_Election_Calendar.pdf>
 - **Dec 1**: Anne Arundel County RLA, 9 am ET (14:00 UTC), Glen Burnie. · _official_. <https://www.aacounty.org/elections/meeting-calendar/2026-general-election-risk-limiting-audit>
-- **Dec 2**: RLA completion deadline. · _official_. <https://elections.maryland.gov/elections/2026/2026_Election_Calendar.pdf>
+- **Dec 2**: RLA completed: Comptroller confirmed in round 1, risk limit met (p = 0.058 against a 10% risk limit). 9 batches (16,282 ballots) drawn at random matched the machine counts exactly; counties also hand-counted other batches (85,198 ballots in all), where hand and machine differed by one vote in three batches. Audit report posted Dec 3. · _official ([audit report](https://elections.maryland.gov/voting_system/documents/gp26%20reports/2026-Gubernatorial-General-Election-Audit_Report.pdf); copy in the evidence folder)_. <https://elections.maryland.gov/voting_system/ballot_audit_plan_manual.html>
 - **Dec 3**: State Board of Canvassers certifies. · _official_. <https://elections.maryland.gov/elections/2026/2026_Election_Calendar.pdf>
 
 ## Watched pages
 
 - <https://elections.maryland.gov/elections/2026/2026_Election_Calendar.pdf> (RLA contest selection Nov 23, due Dec 2; fetched regularly; 2 saved copies)
-- <https://elections.maryland.gov/voting_system/ballot_audit_plan_manual.html> (RLA results and ceremony posting; fetched regularly; 3 saved copies)
+- <https://elections.maryland.gov/voting_system/ballot_audit_plan_manual.html> (RLA results and ceremony posting; fetched regularly; 4 saved copies)
 - <https://elections.maryland.gov/voting_system/ballot_audit_plan.html> (2026 audit plan; fetched regularly; 4 saved copies)
 - <https://www.aacounty.org/elections/meeting-calendar/2026-general-election-risk-limiting-audit> (Anne Arundel County RLA notice, Dec 1; batches and counts to be posted; fetched regularly; 1 saved copy)
 

@@ -55,8 +55,18 @@ over the days after the seed; ask your county elections office whether and how y
 
 ### When are the results?
 
-The Secretary of State said the audit runs over the next few days and that a report will be posted
-on the Secretary of State's website afterwards. This page will link to it.
+The audit finished on November 20. The Secretary of State's office emailed county election
+officials that the 10% risk limit was met in the first round, with a measured risk under 1%, so no
+second round was needed ([email](https://content.govdelivery.com/accounts/TXSOS/bulletins/4339384); [Arlo's audit
+report](https://content.govdelivery.com/attachments/TXSOS/2026/11/20/file_attachments/3866638/audit-report-Texas-November-3-2026-General-Election-2026-11-20T1544Z.xlsx)). It was a ballot-polling audit of U.S.
+Senator: 1,200 ballots were drawn from the manifests of all 254 counties and read by hand, giving
+Paxton 494, Talarico 613 and Brown 20, with 7 ballots that couldn't be found counted for the loser,
+as a risk-limiting audit should. Copies of the email and the report are in this site's
+[evidence folder](https://github.com/nealmcb/audit-results/tree/main/evidence/TX).
+
+The posted report is an Excel file that stores the random seed as a number, which rounds it to
+55781838668306702000. The seed rolled on November 18 was 55781838668306731400. Publishing the seed
+as text keeps every digit, so anyone can reproduce the sample.
 
 ### What would make the evidence even stronger?
 
@@ -86,11 +96,11 @@ for how observers can fix the evidence in time before an audit.
 
 - **Wed Nov 18**: Secretary of State generates the RLA's random seed, livestreamed 2:30 pm CT (20:30 UTC) ([YouTube](https://www.youtube.com/live/aPkAeLzbxVg)); the contest audited is U.S. Senate. Seed: 55781838668306731400 (shown on the livestream as 55781 83866 83067 31400), 20 digits from dice rolls called out and repeated, rolled 20:33–20:37 UTC and read back at 20:38 UTC; the audit uses Arlo, and the Secretary of State's staff noted that anyone can run the same open-source software with the same seed to get the same selection ([livestream](https://www.youtube.com/live/aPkAeLzbxVg)). · _official ([SOS release, Nov 16](https://www.sos.state.tx.us/about/newsreleases/2026/111626.shtml))_. Texas's first statewide RLA. YouTube shows the start in each viewer's own time zone, e.g. 1:30 pm in Mountain time
 - **Nov 19–20**: First risk-limiting audit under SB 827. · _official (SOS training deck)_. At the seed meeting the Secretary of State's office said counties do the audit over the next one to two days, pulling the selected ballots and reporting back, and that the results will be posted on the SOS website once reviewed
+- **Fri Nov 20**: RLA of U.S. Senate completed: risk limit (10%) met in round 1, measured risk under 1% (p = 0.0048). A ballot-polling audit of 1,200 ballots drawn from all 254 counties: Paxton 494, Talarico 613, Brown 20, and 7 ballots not found, counted for the loser. · _official ([Secretary of State's email to county officials, Nov 20](https://content.govdelivery.com/accounts/TXSOS/bulletins/4339384), with [Arlo's audit report](https://content.govdelivery.com/attachments/TXSOS/2026/11/20/file_attachments/3866638/audit-report-Texas-November-3-2026-General-Election-2026-11-20T1544Z.xlsx); copies in the evidence folder)_. The report's "Total Ballots Cast", 10,722,383, is the number of ballot sheets in the manifests. In the posted spreadsheet the seed is stored as a number, which rounds it to 55781838668306702000; the seed rolled was 55781838668306731400
 
 _Not yet confirmed by an official source:_
 
 - Thu Nov 19: Cameron County reviews three races for the statewide audits, 9 am CT (15:00 UTC). · _news ([KRGV](https://www.krgv.com/news/cameron-county-elections-department-to-review-three-races-as-part-of-first-statewide-audit/))_.
-- by Nov 26: The RLA of U.S. Senate, at a 10% risk limit, reportedly supported the reported winner. · _news ([Texas Scorecard](https://texasscorecard.com/state/texas-first-risk-limiting-audit-supports-talarico-win/))_. The Secretary of State's advisory says results are posted on its website within three days of the audit's completion; not found there yet
 
 ### Full calendar, Nov 10 – Jan 2027
 

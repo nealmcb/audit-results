@@ -13,13 +13,13 @@ Every contest we know was audited after the November 3, 2026 general election, w
 | <a href="#arizona" style="white-space: nowrap">Arizona</a> | 65 | hand count |  | 2–6 polling places and early-ballot batches; vote centers and early-ballot batches |
 | <a href="#colorado" style="white-space: nowrap">Colorado</a> | 71 | ballot comparison | 3% | 23–273 ballot cards |
 | <a href="#georgia" style="white-space: nowrap">Georgia</a> | 20 | batch comparison | 5% | 7–67 batches |
-| <a href="#maryland" style="white-space: nowrap">Maryland</a> | 1 | batch comparison (Arlo) | 10% |   |
+| <a href="#maryland" style="white-space: nowrap">Maryland</a> | 1 | batch comparison (Arlo) | 10% | 9 batches |
 | <a href="#minnesota" style="white-space: nowrap">Minnesota</a> | 10 | hand count |  | 6–223 precincts |
 | <a href="#new-hampshire" style="white-space: nowrap">New Hampshire</a> | 9 | device audit |  | 1 device |
 | <a href="#pennsylvania" style="white-space: nowrap">Pennsylvania</a> | 1 | batch comparison | 10% | 14 batches |
 | <a href="#rhode-island" style="white-space: nowrap">Rhode Island</a> | 2 | risk-limiting audit | 9% | 14 batches |
 | <a href="#south-carolina" style="white-space: nowrap">South Carolina</a> | 170 | hand count |  | 1–2 early-voting centers; precincts; precincts and early-voting centers; wards |
-| <a href="#texas" style="white-space: nowrap">Texas</a> | 2 | hand count (sample); risk-limiting audit (Arlo) | 10% |   |
+| <a href="#texas" style="white-space: nowrap">Texas</a> | 2 | ballot polling; hand count (sample) | 10% | 1,200 ballots |
 | <a href="#virginia" style="white-space: nowrap">Virginia</a> | 1 | batch comparison | 10% |   |
 | <a href="#washington" style="white-space: nowrap">Washington</a> | 6 | ballot comparison (Arlo) | 5% |   |
 | <a href="#wisconsin" style="white-space: nowrap">Wisconsin</a> | 1 | voting equipment audit |  | 3 wards |
@@ -205,9 +205,9 @@ Sources: <https://mcusercontent.com/bb95d9c7cf4b94c9f44421f7c/files/>
 
 | Contest | Where | How chosen | Margin (votes) | Diluted margin | Sample | Outcome |
 |---|---|---|---|---|---|---|
-| Comptroller | statewide (24 jurisdictions) | random draw (by the State Administrator, Nov 12) | 808,737 | 35.4% |  | pending (county RLAs due by Dec 2; no results on hand) |
+| Comptroller | statewide (24 jurisdictions) | random draw (by the State Administrator, Nov 12) | 872,900 | 38.3% | 9 batches (16,282 ballots) | risk limit met (p = 0.058) |
 
-Sources: <https://elections.maryland.gov/voting_system/ballot_audit_plan_manual.html>
+Sources: <https://elections.maryland.gov/voting_system/documents/gp26%20reports/2026-Gubernatorial-General-Election-Audit_Report.pdf>
 
 ## Minnesota
 
@@ -440,10 +440,10 @@ Sources: <https://scvotes.gov/wp-content/uploads/2026/11/EVCsPctsContests-1.pdf>
 
 | Contest | Where | How chosen | Margin (votes) | Diluted margin | Sample | Outcome |
 |---|---|---|---|---|---|---|
-| U.S. Senate | statewide | targeted (chosen by the Secretary of State) |  |  |  | supported the reported winner (news report); official results not posted |
+| U.S. Senator | statewide | targeted | 1,205,314 | 11.2% | 1,200 ballots | risk limit met (p = 0.005) |
 | U.S. Senate; Chief Justice, Supreme Court; one local race per county | each county using electronic equipment | targeted (statewide races by the Secretary of State; local race by each county) |  |  |  | not reported |
 
-Sources: <https://www.sos.state.tx.us/about/newsreleases/2026/111626.shtml>
+Sources: <https://content.govdelivery.com/attachments/TXSOS/2026/11/20/file_attachments/3866638/audit-report-Texas-November-3-2026-General-Election-2026-11-20T1544Z.xlsx>, <https://www.sos.state.tx.us/about/newsreleases/2026/111626.shtml>
 
 ## Virginia
 
