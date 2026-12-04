@@ -1,0 +1,47 @@
+{
+  "_about": "Which protection service answered each watched page that turned away our capture program, from the response headers (server: cloudflare / cf-ray; Imperva's x-iinfo and incap_ses cookie), checked 2026-12-04. Pages not in the watchlist that turned us away during searches are listed under other_pages.",
+  "services": {
+    "ga-sos-audit-information": "Cloudflare",
+    "ga-sos-news": "Cloudflare",
+    "ga-sos-rla-results-release": "Cloudflare",
+    "tx-elections-home": "Cloudflare",
+    "ri-rla-center": "Cloudflare",
+    "mt-elections": "Cloudflare",
+    "wi-audit-selection": "Cloudflare",
+    "az-sos-hand-count": "Cloudflare",
+    "nv-rla": "Imperva",
+    "mn-post-election-reviews": "not identified",
+    "co-arapahoe-calendar-data": "not identified",
+    "ga-clayton-rla-notice": "Sucuri"
+  },
+  "other_pages": [
+    {
+      "state": "OH",
+      "url": "https://www.lucascountyohiovotes.gov/public_notices/index.php",
+      "what": "Lucas County Board of Elections public notices",
+      "service": "Cloudflare",
+      "result": "403 Forbidden"
+    },
+    {
+      "state": "FL",
+      "url": "https://www.colliervotes.gov/DocumentCenter/View/1973/2026-General-Canvassing-Board-Calendar-PDF",
+      "what": "Collier County canvassing board calendar",
+      "service": "not identified",
+      "result": "403 Forbidden"
+    },
+    {
+      "state": "OR",
+      "url": "https://sos.oregon.gov/voting/pages/current-election.aspx",
+      "what": "Oregon current-election page",
+      "service": "not identified",
+      "result": "connection reset"
+    },
+    {
+      "state": "GA",
+      "url": "https://sos.ga.gov/news/raffensperger-releases-additional-statewide-audit-confirming-every-election-outcome",
+      "what": "Georgia's ballot image audit release",
+      "service": "Cloudflare",
+      "result": "403 Forbidden"
+    }
+  ]
+}

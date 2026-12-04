@@ -46,5 +46,5 @@ check the result (see
 
 ## Watched pages
 
-- <https://www.nvsos.gov/elections/election-information/2026-election-information> (2026 election information page, which links each election's RLA certificate (the old RLA page is gone; refuses scripts); blocked to scripts; 0 saved copies)
+- <https://www.nvsos.gov/elections/election-information/2026-election-information> (2026 election information page, which links each election's RLA certificate (the old RLA page is gone); [turns away automatic capture](../access.md); 0 saved copies)
 

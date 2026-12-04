@@ -10,7 +10,7 @@ title: New Jersey
 
 ## 2026 audit dates
 
-### Watch now (Nov 10–24)
+### Main audit period (Nov 10–24)
 
 - **about Nov 15–16**: County public draws of audit units; audits begin about Nov 16. · _precedent; computed_. 2025: Hudson drew Nov 17, 2 pm
 

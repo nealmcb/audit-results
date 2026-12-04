@@ -10,7 +10,7 @@ title: Virginia
 
 ## 2026 audit dates
 
-### Watch now (Nov 10–24)
+### Main audit period (Nov 10–24)
 
 - **Thu Nov 19**: RLA of U.S. Congressional District 3, 10 am ET (15:00 UTC), batch comparison, 10% risk limit set by the State Board: Chesapeake, Hampton, Newport News, Norfolk and Portsmouth; location from each general registrar. · _official ([ELECT RLA page](https://www.elections.virginia.gov/resultsreports/election-security/rla))_. Under Va. Code § 24.2-671.2
 

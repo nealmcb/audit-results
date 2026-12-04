@@ -10,7 +10,7 @@ title: District of Columbia
 
 ## 2026 audit dates
 
-### Watch now (Nov 10–24)
+### Main audit period (Nov 10–24)
 
 - **Sat Nov 21**: Public manual audit begins, 10 am ET (15:00 UTC) (tentative). · _official_. Precincts and contests were drawn Oct 9, before the election
 

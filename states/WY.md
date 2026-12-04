@@ -40,7 +40,7 @@ was made, and the hand-count results.
 
 ## 2026 audit dates
 
-### Watch now (Nov 10–24)
+### Main audit period (Nov 10–24)
 
 - **Nov 6–15**: SF 113 hand counts: at its canvass (by Fri Nov 6) each county canvassing board chose tabulators covering about 5% of Election Day ballots; counts due 9 days after the canvass, Sun Nov 15 at the latest. · _computed (W.S. 22-16-103(c)(i); SF 113 § 2(b))_. The act does not require the tabulators to be chosen at random or in public. [Text](https://wyoleg.gov/2026/Enroll/SF0113.pdf)
 

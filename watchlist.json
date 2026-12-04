@@ -72,7 +72,7 @@
   "slug": "nv-rla",
   "state": "NV",
   "url": "https://www.nvsos.gov/elections/election-information/2026-election-information",
-  "why": "2026 election information page, which links each election's RLA certificate (the old RLA page is gone; refuses scripts)"
+  "why": "2026 election information page, which links each election's RLA certificate (the old RLA page is gone)"
  },
  {
   "slug": "mt-elections",
@@ -198,7 +198,7 @@
   "slug": "ga-clayton-rla-notice",
   "state": "GA",
   "url": "https://www.claytoncountyga.gov/news/risk-limiting-audit-november-3-2026-general-election/",
-  "why": "county RLA notice: starts Nov 12, 12 pm (site may block scripts)"
+  "why": "county RLA notice: starts Nov 12, 12 pm"
  },
  {
   "slug": "pa-dos-newsroom",
@@ -472,7 +472,7 @@
   "slug": "ga-sos-rla-results-release",
   "state": "GA",
   "url": "https://sos.ga.gov/news/historic-number-risk-limiting-audits-confirm-election-outcomes",
-  "why": "SOS release: RLAs confirm outcomes (refuses scripts)"
+  "why": "SOS release: RLAs confirm outcomes"
  },
  {
   "slug": "pa-rla-2026-general-report",

@@ -23,7 +23,7 @@ verification is done.
 
 ## 2026 audit dates
 
-### Watch now (Nov 10–24)
+### Main audit period (Nov 10–24)
 
 - **Mon Nov 16**: Public random seed meeting, 10 am MT (17:00 UTC): at least 20 digits from sequential rolls of a 10-sided die, by members of the public or staff; SOS, 1700 Broadway, Denver, 5th floor Red Rocks Conference Room, and on Zoom; seed posted on the Audit Center right after. Seed rolled: 38589646444703560910. · _official ([SOS notice, Nov 9](https://content.govdelivery.com/accounts/COSOS/bulletins/431eddd); seed from the [SOS release, Nov 16](https://content.govdelivery.com/accounts/COSOS/bulletins/431c9c8) and the Audit Center's [notice of random seed](https://www.sos.state.co.us/pubs/elections/RLA/2026/general/seedNotice.html), which also names CORLA version 3.0.14 and links the [meeting recording](https://us02web.zoom.us/rec/share/cPeB8ex_RpMhjLwDxqB0NmaW1VlyakVIC9Ym9X-58xOjXrSmpAX62QDNynKlOvVT.MiSL_mNyV59qGhqH); the Audit Center linked both in our 17:49 UTC Nov 17 capture, not in the one at 05:36 UTC)_. Citizen observers timestamp the pre-seed data and verify the audit as it happens: a model of what can be achieved ([Citizen Election Verification](https://sites.google.com/view/auditenhancement)); RLA must finish by Tue Nov 24
 - **Tue Nov 17**: Boulder County RLA begins, 10 am MT (17:00 UTC), 1750 33rd St, Boulder (RSVP by 5 pm MT (00:00 UTC Nov 17) Mon Nov 16); continues Nov 18 if needed; round 2 Thu Nov 19 if needed; canvass board Tue Nov 24, 2 pm MT (21:00 UTC), online. · _official ([Boulder County, Nov 11](https://content.govdelivery.com/accounts/COBOULDER/bulletins/4327813))_. Open to the public
@@ -59,7 +59,7 @@ _Not yet confirmed by an official source:_
 - <https://www.sos.state.co.us/pubs/elections/RLA/2026/general/files/tabulateCountyPlurality.csv> (candidate vote totals by county; fetched regularly; 1 saved copy)
 - <https://www.sos.state.co.us/pubs/elections/RLA/2026/general/files/tabulatePlurality.csv> (candidate vote totals summary; fetched regularly; 1 saved copy)
 - <https://www.sos.state.co.us/pubs/elections/RLA/2026/general/files/2026GeneralCanonicalList.csv> (canonical list of contests and choices; fetched regularly; 1 saved copy)
-- <https://www.arapahoeco.gov/_assets_/plugins/revizeCalendar/calendar_data_handler.php?webspace=arapahoe&relative_revize_url=//cms2.revize.com&protocol=https:> (county calendar event data: RLA Wed Nov 18, canvass Fri Nov 20 (events 351, 352); blocked to scripts; 2 saved copies)
+- <https://www.arapahoeco.gov/_assets_/plugins/revizeCalendar/calendar_data_handler.php?webspace=arapahoe&relative_revize_url=//cms2.revize.com&protocol=https:> (county calendar event data: RLA Wed Nov 18, canvass Fri Nov 20 (events 351, 352); [turns away automatic capture](../access.md); 2 saved copies)
 - <https://www.sos.state.co.us/pubs/elections/RLA/2026/general/seedNotice.html> (notice of random seed, with CORLA version; fetched regularly; 1 saved copy)
 - <https://www.sos.state.co.us/pubs/elections/RLA/2026/general/files/round1/contest.csv> (contests list, round 1; fetched regularly; 1 saved copy)
 - <https://www.sos.state.co.us/pubs/elections/RLA/2026/general/files/round1/contestSelection.csv> (contest margins and CVR IDs, round 1; fetched regularly; 1 saved copy)

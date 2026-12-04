@@ -65,5 +65,5 @@ sample came from records fixed in advance (see
 
 ## Watched pages
 
-- <https://azsos.gov/node/876> (hand count before canvass; blocked to scripts; 0 saved copies)
+- <https://azsos.gov/node/876> (hand count before canvass; [turns away automatic capture](../access.md); 0 saved copies)
 

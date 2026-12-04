@@ -10,7 +10,7 @@ title: New Mexico
 
 ## 2026 audit dates
 
-### Watch now (Nov 10–24)
+### Main audit period (Nov 10–24)
 
 - **by Sun Nov 15**: Auditor's public random precinct selection. · _computed (NMSA 1-14-13.2)_. Primary draw was at the State Land Office, Santa Fe
 

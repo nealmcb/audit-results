@@ -133,7 +133,7 @@ for how observers can fix the evidence in time before an audit.
 
 ## 2026 audit dates
 
-### Watch now (Nov 10–24)
+### Main audit period (Nov 10–24)
 
 - **Wed Nov 18**: Secretary of State generates the RLA's random seed, livestreamed 2:30 pm CT (20:30 UTC) ([YouTube](https://www.youtube.com/live/aPkAeLzbxVg)); the contest audited is U.S. Senate. Seed: 55781838668306731400 (shown on the livestream as 55781 83866 83067 31400), 20 digits from dice rolls called out and repeated, rolled 20:33–20:37 UTC and read back at 20:38 UTC; the audit uses Arlo, and the Secretary of State's staff noted that anyone can run the same open-source software with the same seed to get the same selection ([livestream](https://www.youtube.com/live/aPkAeLzbxVg)). · _official ([SOS release, Nov 16](https://www.sos.state.tx.us/about/newsreleases/2026/111626.shtml))_. Texas's first statewide RLA. YouTube shows the start in each viewer's own time zone, e.g. 1:30 pm in Mountain time
 - **Nov 19–20**: First risk-limiting audit under SB 827. · _official (SOS training deck)_. At the seed meeting the Secretary of State's office said counties do the audit over the next one to two days, pulling the selected ballots and reporting back, and that the results will be posted on the SOS website once reviewed
@@ -151,7 +151,7 @@ _Not yet confirmed by an official source:_
 
 ## Watched pages
 
-- <https://www.sos.texas.gov/elections/forms/seminar/2026/planning-risk-limiting-audits.pdf> (first SB 827 RLA Nov 19-20; blocked to scripts; 1 saved copy)
+- <https://www.sos.texas.gov/elections/forms/seminar/2026/planning-risk-limiting-audits.pdf> (first SB 827 RLA Nov 19-20; [turns away automatic capture](../access.md); 1 saved copy)
 - <https://www.sos.texas.gov/elections/> (RLA seed event notice; fetched regularly; 1 saved copy)
 - <https://www.sos.state.tx.us/about/newsreleases/2026/111626.shtml> (release: seed generated Nov 18, 2:30 pm CT; U.S. Senate; fetched regularly; 5 saved copies)
 - <https://www.sos.state.tx.us/elections/fad/index.shtml> (SOS Audit Program page, where RLA results are expected; fetched regularly; 4 saved copies)

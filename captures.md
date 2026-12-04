@@ -6,7 +6,7 @@ title: Captures
 
 # Captures of state audit pages
 
-Each watched page is fetched every 30 minutes until it goes quiet, then less often (at least every 12 hours; pages that refuse automated fetches, once a day). Requests are conditional, so an unchanged page may answer HTTP 304. A copy is kept whenever its content changes; the time is when we fetched it (UTC), and the sha256 identifies the exact bytes. Pages marked blocked refuse automated fetches and need a browser capture.
+Each watched page is fetched every 30 minutes until it goes quiet, then less often (at least every 12 hours; pages that refuse automated fetches, once a day). Requests are conditional, so an unchanged page may answer HTTP 304. A copy is kept whenever its content changes; the time is when we fetched it (UTC), and the sha256 identifies the exact bytes. Some sites turn away automatic fetches; their pages have to be saved by a person in a web browser (see [Pages that turn away automatic capture](access.md)).
 
 ## AZ: az-sos-hand-count
 
@@ -14,7 +14,7 @@ https://azsos.gov/node/876
 
 hand count before canvass
 
-Watched since 2026-11-10T15:17:39Z; every fetch has been refused (HTTP 403), so a browser capture is needed.
+Watched since 2026-11-10T15:17:39Z. The site has turned away every automatic fetch (HTTP 403, "Forbidden"), so copies have to be saved by a person in a web browser; see [Pages that turn away automatic capture](access.md).
 
 ## CA: ca-1pct-manual-tally
 
@@ -34,7 +34,7 @@ https://www.arapahoeco.gov/_assets_/plugins/revizeCalendar/calendar_data_handler
 
 county calendar event data: RLA Wed Nov 18, canvass Fri Nov 20 (events 351, 352)
 
-Watched since 2026-11-17T01:29:58Z; fetched successfully until 2026-12-02T12:09:44Z, refused since (HTTP 403).
+Watched since 2026-11-17T01:29:58Z; fetched successfully until 2026-12-02T12:09:44Z, turned away since (HTTP 403, "Forbidden"); see [Pages that turn away automatic capture](access.md).
 
 | Changed at (UTC) | sha256 | Copy |
 |---|---|---|
@@ -389,9 +389,9 @@ Watched since 2026-11-10T15:17:44Z.
 
 https://www.claytoncountyga.gov/news/risk-limiting-audit-november-3-2026-general-election/
 
-county RLA notice: starts Nov 12, 12 pm (site may block scripts)
+county RLA notice: starts Nov 12, 12 pm
 
-Watched since 2026-11-12T05:25:03Z; every fetch has been refused (HTTP 307), so a browser capture is needed.
+Watched since 2026-11-12T05:25:03Z. The site has turned away every automatic fetch (HTTP 307), so copies have to be saved by a person in a web browser; see [Pages that turn away automatic capture](access.md).
 
 ## GA: ga-cobb-certification-release
 
@@ -572,7 +572,7 @@ https://sos.ga.gov/page/elections-audit-information
 
 RLA artifacts, hashes; kickoff expected Nov 12
 
-Watched since 2026-11-10T15:16:45Z; fetched successfully until 2026-11-10T15:34:04Z, refused since (HTTP 403).
+Watched since 2026-11-10T15:16:45Z; fetched successfully until 2026-11-10T15:34:04Z, turned away since (HTTP 403, "Forbidden"); see [Pages that turn away automatic capture](access.md).
 
 | Changed at (UTC) | sha256 | Copy |
 |---|---|---|
@@ -584,7 +584,7 @@ https://sos.ga.gov/news
 
 RLA kickoff media advisory and results release
 
-Watched since 2026-11-10T15:16:48Z; fetched successfully until 2026-11-10T15:34:19Z, refused since (HTTP 403).
+Watched since 2026-11-10T15:16:48Z; fetched successfully until 2026-11-10T15:34:19Z, turned away since (HTTP 403, "Forbidden"); see [Pages that turn away automatic capture](access.md).
 
 | Changed at (UTC) | sha256 | Copy |
 |---|---|---|
@@ -594,9 +594,9 @@ Watched since 2026-11-10T15:16:48Z; fetched successfully until 2026-11-10T15:34:
 
 https://sos.ga.gov/news/historic-number-risk-limiting-audits-confirm-election-outcomes
 
-SOS release: RLAs confirm outcomes (refuses scripts)
+SOS release: RLAs confirm outcomes
 
-Watched since 2026-11-20T02:47:56Z; every fetch has been refused (HTTP 403), so a browser capture is needed.
+Watched since 2026-11-20T02:47:56Z. The site has turned away every automatic fetch (HTTP 403, "Forbidden"), so copies have to be saved by a person in a web browser; see [Pages that turn away automatic capture](access.md).
 
 ## KS: ks-audit-dates-xlsx
 
@@ -683,7 +683,7 @@ https://www.sos.mn.gov/elections-voting/how-elections-work/post-election-reviews
 
 selected precincts
 
-Watched since 2026-11-10T15:17:46Z; fetched successfully until 2026-11-19T20:14:22Z, refused since (HTTP 200).
+Watched since 2026-11-10T15:17:46Z; fetched successfully until 2026-11-19T20:14:22Z, turned away since (HTTP 200); see [Pages that turn away automatic capture](access.md).
 
 | Changed at (UTC) | sha256 | Copy |
 |---|---|---|
@@ -695,7 +695,7 @@ https://sosmt.gov/elections/
 
 State Board dice draw Nov 10-12
 
-Watched since 2026-11-10T15:17:19Z.
+Watched since 2026-11-10T15:17:19Z; fetched successfully until 2026-12-04T17:31:00Z, turned away since (HTTP 403, "Forbidden"); see [Pages that turn away automatic capture](access.md).
 
 | Changed at (UTC) | sha256 | Copy |
 |---|---|---|
@@ -746,9 +746,9 @@ Watched since 2026-11-10T15:17:49Z.
 
 https://www.nvsos.gov/elections/election-information/2026-election-information
 
-2026 election information page, which links each election's RLA certificate (the old RLA page is gone; refuses scripts)
+2026 election information page, which links each election's RLA certificate (the old RLA page is gone)
 
-Watched since 2026-11-10T15:17:17Z; every fetch has been refused (HTTP 200 or a bot-challenge page), so a browser capture is needed.
+Watched since 2026-11-10T15:17:17Z. The site has turned away every automatic fetch (HTTP 200 or a "verify you are human" page instead of the content), so copies have to be saved by a person in a web browser; see [Pages that turn away automatic capture](access.md).
 
 ## OR: or-current-election
 
@@ -810,7 +810,7 @@ https://elections.ri.gov/elections/risk-limiting-audit-center
 
 targets by Nov 13; seed ceremony
 
-Watched since 2026-11-10T15:17:12Z.
+Watched since 2026-11-10T15:17:12Z; fetched successfully until 2026-12-04T17:30:00Z, turned away since (HTTP 403, "Forbidden"); see [Pages that turn away automatic capture](access.md).
 
 | Changed at (UTC) | sha256 | Copy |
 |---|---|---|
@@ -949,7 +949,7 @@ https://www.sos.texas.gov/elections/forms/seminar/2026/planning-risk-limiting-au
 
 first SB 827 RLA Nov 19-20
 
-Watched since 2026-11-10T15:17:03Z; fetched successfully until 2026-12-01T20:34:10Z, refused since (HTTP 404).
+Watched since 2026-11-10T15:17:03Z; fetched successfully until 2026-12-01T20:34:10Z, turned away since (HTTP 404); see [Pages that turn away automatic capture](access.md).
 
 | Changed at (UTC) | sha256 | Copy |
 |---|---|---|
@@ -1043,7 +1043,7 @@ https://elections.wi.gov/node/11791
 
 WEC random selection
 
-Watched since 2026-11-10T15:17:21Z.
+Watched since 2026-11-10T15:17:21Z; fetched successfully until 2026-12-04T17:30:00Z, turned away since (HTTP 403, "Forbidden"); see [Pages that turn away automatic capture](access.md).
 
 | Changed at (UTC) | sha256 | Copy |
 |---|---|---|

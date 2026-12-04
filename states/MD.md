@@ -10,7 +10,7 @@ title: Maryland
 
 ## 2026 audit dates
 
-### Watch now (Nov 10–24)
+### Main audit period (Nov 10–24)
 
 - **Mon Nov 23**: State Board's RLA dice roll ceremony, 10 am ET (15:00 UTC), livestreamed ([recording](https://www.youtube.com/watch?v=k4KqqLKTJjY)). The statewide contest, drawn at random on Nov 12 at 1:15 pm ET (18:15 UTC) ([recording](https://youtube.com/shorts/ZzU4GtHCQ4o)), is Comptroller. · _official ([SBE RLA page](https://elections.maryland.gov/voting_system/ballot_audit_plan_manual.html))_. Seed 85125893834391917815, from 20 rolls of 10-sided dice shown on camera, as shown in Arlo's seed entry box at 5:36 into the recording, with a 10% risk limit and all 24 jurisdictions' files uploaded; the State Board's page doesn't give it in text yet. First Maryland general-election RLA under the 2025 law; RLAs due by Wed Dec 2
 - **Tue Dec 1**: Anne Arundel County RLA, 9 am ET (14:00 UTC)–5 pm ET (22:00 UTC), Board of Elections, 6740 Baymeadow Drive, Glen Burnie; open to the public; the county posts the batches chosen with their machine and hand counts. · _official ([Anne Arundel County](https://www.aacounty.org/elections/meeting-calendar/2026-general-election-risk-limiting-audit))_.

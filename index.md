@@ -30,6 +30,8 @@ check it.
   sample size, from the states' audit reports.
 - **[Captures](captures.md)**: timestamped, hashed copies of state audit pages, taken every 30
   minutes, so anyone can see what was public before each random draw.
+- **[Pages that turn away automatic capture](access.md)**: the state and county sites whose
+  security services refuse our capture script, why, and how people can help save those pages.
 - **[News](news.md)**: articles and official posts about the 2026 audits, tagged by state.
 - **[Help wanted](help-wanted.md)**: confirmations, records requests and observations that need
   a person.

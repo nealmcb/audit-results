@@ -10,7 +10,7 @@ title: Montana
 
 ## 2026 audit dates
 
-### Watch now (Nov 10–24)
+### Main audit period (Nov 10–24)
 
 - **Nov 10–12**: State Board of Canvassers dice draw of races and precincts (7–9 days after the election). · _computed (MCA 13-17-505)_. SOS release: provisionals counted Mon Nov 9 pm, "before the post-election audit and canvassing procedures begin"; draw time and place not posted
 
@@ -24,5 +24,5 @@ _Not yet confirmed by an official source:_
 
 ## Watched pages
 
-- <https://sosmt.gov/elections/> (State Board dice draw Nov 10-12; blocked to scripts; 1 saved copy)
+- <https://sosmt.gov/elections/> (State Board dice draw Nov 10-12; [turns away automatic capture](../access.md); 1 saved copy)
 

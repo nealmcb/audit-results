@@ -10,7 +10,7 @@ title: Florida
 
 ## 2026 audit dates
 
-### Watch now (Nov 10–24)
+### Main audit period (Nov 10–24)
 
 - **Mon Nov 16**: Marion County audit, 1:30 pm ET (18:30 UTC); county returns due noon. · _official (search snippet); computed_. Florida's audits run after county certification
 - **Fri Nov 20**: Collier County manual audit, 9:00 am ET (14:00 UTC), 3750 Enterprise Ave, Naples. · _official_. Precinct and race selected Fri Nov 13, 5:05 pm ET, at certification

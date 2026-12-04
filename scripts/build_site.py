@@ -71,7 +71,7 @@ def with_utc(cells):
 def calendar_md(src):
     """Render calendar-source.md for the site, readable on phones.
 
-    The "Watch now" table becomes a list grouped by date (what a phone visitor most needs); the
+    The "Main audit period" table becomes a list grouped by date (what a phone visitor most needs); the
     other, longer tables stay tables, wrapped in a box that scrolls sideways on narrow screens
     instead of squeezing every column (see .table-scroll in _includes/header.html).
     """
@@ -82,7 +82,7 @@ def calendar_md(src):
             return
         rows = [[c.strip() for c in l.strip().strip("|").split("|")] for l in block]
         body = [r for r in rows[2:]]
-        if section.startswith("Watch now"):
+        if section.startswith(("Watch now", "Main audit period")):
             last = None
             for c in body:
                 if c[0] != last:
@@ -145,13 +145,132 @@ def fetch_status(rs):
         how = f"HTTP {', '.join(codes)}" if codes else "a bot-challenge page"
         if codes and any(refused(r) for r in rs):
             how += " or a bot-challenge page"
-        return (f"Watched since {rs[0]['time']}; every fetch has been refused ({how}), "
-                "so a browser capture is needed.")
+        return (f"Watched since {rs[0]['time']}. The site has turned away every automatic fetch "
+                f"({plain_refusal(how)}), so copies have to be saved by a person in a web browser; "
+                "see [Pages that turn away automatic capture](access.md).")
     last = rs[-1]
     if last is not ok[-1]:
         return (f"Watched since {rs[0]['time']}; fetched successfully until {ok[-1]['time']}, "
-                f"refused since (HTTP {last.get('status') or last.get('error')}).")
+                f"turned away since ({plain_refusal('HTTP ' + str(last.get('status') or last.get('error')))}); "
+                "see [Pages that turn away automatic capture](access.md).")
     return f"Watched since {rs[0]['time']}."
+
+
+def plain_refusal(how):
+    """'HTTP 403' -> 'HTTP 403, "Forbidden"', so the code means something to non-technical readers."""
+    return (how.replace("HTTP 403", 'HTTP 403, "Forbidden"')
+               .replace("a bot-challenge page", 'a "verify you are human" page instead of the content'))
+
+
+def access_rows(watch, by):
+    """One row per watched page that has turned away our capture program at least once."""
+    svc = json.loads((ROOT / "data" / "blocked-services.json").read_text())
+    rows = []
+    for w in watch:
+        rs = by.get(w["slug"], [])
+        auto = [r for r in rs if not r.get("via")]
+        # turned away: blocked or refused (403, 429); or, for a page that never once answered
+        # usably, redirects that never end (Sucuri's 307s). Network errors and 404s don't count.
+        good = lambda r: r.get("status") and (200 <= r["status"] < 300 or r["status"] == 304)
+        never_ok = not any(good(r) for r in auto)
+        turned = [r for r in auto if r.get("blocked") or r.get("status") in (403, 429)
+                  or (never_ok and r.get("status") == 307)]
+        if not turned:
+            continue
+        codes = sorted({str(r.get("status")) for r in turned})
+        what = ('"verify you are human" page' if codes == ["200"]
+                else ", ".join('403 "Forbidden"' if c == "403" else "endless redirects (HTTP 307)"
+                               if c == "307" else f"HTTP {c}" for c in codes))
+        hand = sum(1 for r in rs if r.get("via"))
+        rows.append({"state": w["state"], "url": w["url"], "why": w["why"], "slug": w["slug"],
+                     "service": svc["services"].get(w["slug"], "not identified"), "what": what,
+                     "turned": len(turned), "auto": len(auto), "hand": hand,
+                     "first": datetime.date.fromisoformat(turned[0]["time"][:10]).strftime("%b %-d"), "last_ok": next((r["time"][:10] for r in reversed(auto)
+                                                                       if not r.get("blocked") and r.get("status")), "")})
+    return rows, svc.get("other_pages", [])
+
+
+def access_md(watch, by):
+    """The site-wide page on pages that turn away our automatic capture program."""
+    rows, other = access_rows(watch, by)
+    always = [r for r in rows if r["turned"] == r["auto"]]
+    states = sorted({r["state"] for r in rows} | {o["state"] for o in other})
+    services = collections.Counter(r["service"] for r in rows)
+    out = [front("Pages that turn away automatic capture") + """<style>
+  .wrapper { max-width: min(96vw, 1500px); }
+  .access table { width: auto; font-size: 0.9em; }
+  .access td, .access th { white-space: nowrap; padding: 3px 8px; }
+  .access td:nth-child(2) { white-space: normal; min-width: 22em; }
+</style>
+""",
+           "# Pages that turn away automatic capture\n",
+           "This site keeps timestamped copies of the official pages where states and counties post "
+           "their audit plans, data and results (see [Captures](captures.md)). A small program, our "
+           "*capture script*, visits each watched page every 30 minutes, the way a web browser "
+           "would but without a person at the keyboard, and saves a copy whenever the page changes. "
+           "Copies made before an audit's random draw matter most: they show what the data being "
+           "audited looked like before anyone knew which ballots would be checked.\n",
+           "## What we have found\n",
+           f"Of the {len(watch)} pages we watch, **{len(rows)} have turned the capture script away** at "
+           f"least once, and **{len(always)} turn it away every time**. Counting pages we tried during "
+           f"searches, sites in {len(states)} states have done so: {', '.join(states)}. "
+           + "Of the watched pages, " + ", ".join(f"{k} answers for {n}" for k, n in services.most_common()
+                                                  if k != "not identified")
+           + (f", and for {services['not identified']} we could not tell which service" if services["not identified"] else "")
+           + ".\n",
+           "Instead of the page, the site sends one of two things:\n",
+           '- **"403 Forbidden"**: a short refusal. (403 is the web\'s standard code for "you may not '
+           'see this".)',
+           '- **A "verify you are human" page**: a check that a person in a browser passes '
+           "automatically or with a click, but a program can't. The site reports success "
+           "(HTTP 200), so these have to be recognized by their content.\n",
+           "## Why it happens\n",
+           "These sites put a security service such as Cloudflare, Imperva or Sucuri in front of their "
+           "pages, to fend off floods of automated traffic, scrapers and attacks. The service guesses "
+           "whether each visitor is a person, from signals like whether the visitor runs the page's "
+           "scripts, how its software identifies itself and how often it returns. A program that "
+           "fetches a page on a schedule fails those tests by design, however politely it behaves. "
+           "As far as we can tell the blocking is a general setting for the whole site, not aimed at "
+           "this project or at audit pages, and none of these pages needs a login. Our script fetches "
+           "each page at most every 30 minutes, asks only whether it has changed, and never tries to "
+           "get around a check.\n",
+           "## What we do instead\n",
+           "- **A person saves the page from an ordinary browser.** We have done this by hand and with "
+           "Claude Cowork, an AI assistant that operates a real browser; such copies are marked "
+           "\"saved by hand\" below and on [Captures](captures.md). They are only as frequent as "
+           "someone's attention, so changes between visits can be missed.",
+           "- **Other copies of the same content**: email bulletins (Colorado and Texas send their "
+           "releases through GovDelivery), news reprints, official social media posts, and the "
+           "Internet Archive's [Wayback Machine](https://web.archive.org/).",
+           "- **Asking the office**: for the file itself, for a plain feed of updates, or for audit "
+           "pages to be left open to archiving; and, where needed, a public records request.\n",
+           "Election offices could make all of this easier by exempting their audit and results "
+           "pages from bot checks, or by posting audit files where archiving is allowed, such as a "
+           "public file repository.\n",
+           "## Help wanted\n",
+           "Most useful: people who can save a page from their own browser at a set time, such as "
+           "the hour before a random draw, and send us the file. See [Help wanted](help-wanted.md).\n",
+           "## Watched pages that have turned the script away\n"]
+    lines = ["| State | Page | What the site sent | Service | Turned away | First turned away | Saved by hand |",
+             "|---|---|---|---|---|---|---|"]
+    for r in sorted(rows, key=lambda r: (r["state"], r["slug"])):
+        host = re.sub(r"^https?://(www\.)?", "", r["url"]).split("/")[0]
+        turned = "every fetch" if r["turned"] == r["auto"] else f"{r['turned']} of {r['auto']} fetches"
+        lines.append(f"| [{r['state']}](states/{r['state']}.md) | [{host}]({r['url']}): {r['why']} | "
+                     f"{r['what']} | {r['service']} | {turned} | {r['first']} | "
+                     f"{r['hand'] or ''} |".replace("\n", " "))
+    out += ['<div class="table-scroll access" markdown="1">', "", *lines, "", "</div>", ""]
+    if other:
+        out += ["## Other pages that turned us away\n",
+                "Found during searches; not watched on a schedule.\n",
+                '<div class="table-scroll access" markdown="1">', "",
+                "| State | Page | What the site sent | Service |", "|---|---|---|---|"]
+        for o in other:
+            host = re.sub(r"^https?://(www\.)?", "", o["url"]).split("/")[0]
+            sent = '403 "Forbidden"' if o["result"].startswith("403") else o["result"]
+            out.append(f"| [{o['state']}](states/{o['state']}.md) | [{host}]({o['url']}): {o['what']} | {sent} | {o['service']} |")
+        out += ["", "</div>", ""]
+    return "\n".join(out) + "\n"
 
 
 def large_copies():
@@ -166,7 +285,8 @@ def captures_md(watch, by):
            "every 12 hours; pages that refuse automated fetches, once a day). Requests are conditional, "
            "so an unchanged page may answer HTTP 304. A copy is kept whenever its content changes; "
            "the time is when we fetched it (UTC), and the sha256 identifies the exact bytes. "
-           "Pages marked blocked refuse automated fetches and need a browser capture.\n"]
+           "Some sites turn away automatic fetches; their pages have to be saved by a person in a "
+           "web browser (see [Pages that turn away automatic capture](access.md)).\n"]
     for w in sorted(watch, key=lambda w: (w["state"], w["slug"])):
         rs = by.get(w["slug"], [])
         out.append(f"## {w['state']}: {w['slug']}\n\n{w['url']}\n\n{w['why']}\n")
@@ -239,7 +359,7 @@ def state_md(code, rows, watch, by):
             rs = by.get(w["slug"], [])
             last = rs[-1] if rs else None
             fetched = last and last.get("status") and (200 <= last["status"] < 300 or last["status"] == 304)
-            note = ("blocked to scripts" if last and (last.get("blocked") or not fetched)
+            note = ("[turns away automatic capture](../access.md)" if last and (last.get("blocked") or not fetched)
                     else "fetched regularly" if last else "not fetched yet")
             n = sum(1 for r in rs if r.get("file") and (ROOT / r["file"]).exists())
             out.append(f"- <{w['url']}> ({w['why']}; {note}; {n} saved {'copy' if n == 1 else 'copies'})")
@@ -673,6 +793,7 @@ def main():
     watch = json.loads((ROOT / "watchlist.json").read_text())
     by = load_log()
     (ROOT / "captures.md").write_text(captures_md(watch, by))
+    (ROOT / "access.md").write_text(access_md(watch, by))
     version = site_version(by)
     (ROOT / "news.md").write_text(news_md())
     sd = ROOT / "states"

@@ -17,7 +17,9 @@ basis:
 Treat **computed**, **precedent** and **unverified** dates as provisional until a notice appears.
 All times are local to the state unless a zone is given.
 
-## Watch now (Nov 10–24)
+## Main audit period (Nov 10–24)
+
+These dates have passed; see the full calendar below for what is still ahead.
 
 These are the events where something can still be captured before it happens: a public draw, a
 seed, or evidence published before a seed.
@@ -276,15 +278,8 @@ No 2026 date was found for these audit events:
 - **No audit this election:** Massachusetts (presidential years only), Louisiana (paperless
   machines), and Maine (optional; none announced).
 
-## Pages to fetch another way
+## Pages we can't capture automatically
 
-These pages blocked automated fetches. None needs a login, so a browser save, archive.ph or a
-Cowork prompt carries no account risk.
-
-- https://sos.ga.gov/page/elections-audit-information (Cloudflare): Georgia's kickoff and contests
-- https://elections.ri.gov/elections/risk-limiting-audit-center (403): Rhode Island's seed ceremony
-- https://elections.wi.gov/node/11791 (403): Wisconsin's selection notice
-- https://sosmt.gov/elections/ (403): Montana's dice draw
-- https://www.nvsos.gov/sos/elections/election-information/risk-limiting-audits (renders empty)
-- https://www.colliervotes.gov/DocumentCenter/View/1973/2026-General-Canvassing-Board-Calendar-PDF (403)
-- https://sos.oregon.gov/voting/pages/current-election.aspx (connection reset)
+Some state and county sites turn away our capture script, so their pages have to be saved by a
+person in a browser. See [Pages that turn away automatic capture](access.md) for the list, the
+reasons and how to help.

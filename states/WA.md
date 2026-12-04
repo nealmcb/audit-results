@@ -55,7 +55,7 @@ Wanted: the manifests and CVRs for the six audits, their upload times, and Arlo'
 
 ## 2026 audit dates
 
-### Watch now (Nov 10–24)
+### Main audit period (Nov 10–24)
 
 - **Thu Nov 19**: County RLAs: Supreme Court Pos. 7 statewide, CD1, and four local contests. King County's starts at 9:00 am PT (17:00 UTC). · _official ([SOS audit page](https://www.sos.wa.gov/elections/data-research/election-technology/post-election-audits); King County's time from its [observing elections activities](https://kingcounty.gov/en/dept/elections/about-us/security-and-accountability/observing-elections-activities) page)_. Seed already rolled Fri Nov 6 (`04912937865602606747`, confirmed in the recording). Reproducing the sample needs the counties' manifests and CVRs, requested from the Elections Division on Nov 13
 

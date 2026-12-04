@@ -32,7 +32,7 @@ Wanted: Arlo's list of batches for each county, and the manifests and results wh
 
 ## 2026 audit dates
 
-### Watch now (Nov 10–24)
+### Main audit period (Nov 10–24)
 
 - **Fri Nov 13**: Department of State RLA dice roll, 12:00 pm ET (17:00 UTC), livestreamed, with Secretary of the Commonwealth Al Schmidt; staff rolled 10-sided dice for a 20-digit seed; audits the Governor contest. · _official ([Department of State release](https://www.pa.gov/agencies/dos/newsroom/risk-limiting-audit-2026-general-election); [recording](https://www.facebook.com/PADepartmentofState/videos/2172973120761958))_. Seed 48828428706800623218, from the Department's [recording](https://www.facebook.com/PADepartmentofState/videos/2172973120761958): digits typed from 4:50 to 7:47 into the video, about 17:02:52–17:05:49 UTC if the video's 16:58:02 UTC timestamp marks the stream's start. Posted on the audit page between 18:02 and 18:57 UTC, matching, with Arlo's 8 counties: Allegheny, Bucks, Delaware, Lancaster, Luzerne, Montgomery, Somerset and Tioga; Audit complete Nov 19: all 14 sampled batches (5,752 ballots in 8 counties) matched the reported counts exactly, meeting the 10% risk limit in round 1 ([Arlo audit report](https://www.pa.gov/content/dam/copapwp-pagov/en/vote/elections/risk-limiting-audit-reports/2026-general-election/audit-report-november-3-2026-general-election-2026-11-19t1653z.csv))
 
