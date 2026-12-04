@@ -24,7 +24,7 @@ Every contest we know was audited after the November 3, 2026 general election, w
 | State | Contests | Method | Risk limit | Highest measured risk | Sample per contest |
 |---|---|---|---|---|---|
 | <a href="#arizona">Arizona</a> | 65 | hand count |  |  | 2–6 polling places and early-ballot batches; vote centers and early-ballot batches |
-| <a href="#colorado">Colorado</a> | 71 | ballot comparison | 3% | 2.9% | 23–273 ballot cards |
+| <a href="#colorado">Colorado</a> | 52 | ballot comparison | 3% | 2.9% | 23–273 ballot cards |
 | <a href="#georgia">Georgia</a> | 20 | batch comparison | 5% | 4.8% | 7–67 batches |
 | <a href="#maryland">Maryland</a> | 1 | batch comparison (Arlo) | 10% | 5.8% | 9 batches |
 | <a href="#minnesota">Minnesota</a> | 10 | hand count |  |  | 6–223 precincts |
@@ -141,20 +141,15 @@ Sources: <https://apps.azsos.gov/election/2026/handcount/2026_General_HandCount_
 
 | Contest | Where | How chosen | Margin (votes) | Diluted margin | Sample | Risk limit | Measured risk | Outcome |
 |---|---|---|---|---|---|---|---|---|
-| Attorney General | statewide | targeted | 477,667 | 10.9% | 68 ballot cards | 3% | 2.6% | risk limit met |
-| Governor / Lieutenant Governor | statewide | targeted | 748,386 | 17.1% | 44 ballot cards | 3% | 2.3% | risk limit met |
-| Secretary of State | statewide | targeted | 624,522 | 14.2% | 53 ballot cards | 3% | 2.3% | risk limit met |
-| State Treasurer | statewide | targeted | 536,415 | 12.2% | 61 ballot cards | 3% | 2.5% | risk limit met |
-| U.S. Senator | statewide | targeted | 687,174 | 15.7% | 48 ballot cards | 3% | 2.3% | risk limit met |
+| Attorney General | statewide | statewide target | 477,667 | 10.9% | 68 ballot cards | 3% | 2.6% | risk limit met |
+| Governor / Lieutenant Governor | statewide | statewide target | 748,386 | 17.1% | 44 ballot cards | 3% | 2.3% | risk limit met |
+| Secretary of State | statewide | statewide target | 624,522 | 14.2% | 53 ballot cards | 3% | 2.3% | risk limit met |
+| State Treasurer | statewide | statewide target | 536,415 | 12.2% | 61 ballot cards | 3% | 2.5% | risk limit met |
+| U.S. Senator | statewide | statewide target | 687,174 | 15.7% | 48 ballot cards | 3% | 2.3% | risk limit met |
 | Arapahoe County Commissioner - District 2 | Arapahoe | targeted | 14,504 | 2.7% | 273 ballot cards | 3% | 2.9% | risk limit met |
 | Archuleta County Ballot Issue 1A | Archuleta | targeted | 2,594 | 33.3% | 23 ballot cards | 3% | 1.8% | risk limit met |
-| Colorado Supreme Court Justice - Hood | Baca | county portion | 145 | 9.0% | 83 ballot cards | 3% | 2.5% | risk limit met |
-| Proposition 137 (STATUTORY) | Bent | county portion | 282 | 16.7% | 45 ballot cards | 3% | 2.3% | risk limit met |
 | Boulder County Ballot Issue 1A | Boulder | targeted | 29,605 | 8.3% | 89 ballot cards | 3% | 2.6% | risk limit met |
-| Front Range Passenger Rail District Ballot Issue 7A | Boulder | county portion | 33,188 | 9.4% | 79 ballot cards | 3% | 2.6% | risk limit met |
-| Proposition 132 (STATUTORY) | Broomfield | county portion | 3,302 | 8.1% | 92 ballot cards | 3% | 2.6% | risk limit met |
 | Chaffee County Commissioner - District 3 | Chaffee | targeted | 2,127 | 16.1% | 47 ballot cards | 3% | 2.2% | risk limit met |
-| Colorado Court of Appeals Judge - Harris | Cheyenne | county portion | 104 | 11.7% | 64 ballot cards | 3% | 2.5% | risk limit met |
 | City of Alamosa Ballot Issue 2A - Extension of Streets Trust Fund Sales Tax | Alamosa | targeted | 443 | 7.1% | 104 ballot cards | 3% | 2.7% | risk limit met |
 | City of Grand Junction Referred Measure 2B | Mesa | targeted | 3,663 | 4.7% | 156 ballot cards | 3% | 2.8% | risk limit met |
 | City of Holyoke Ballot Measure 2B Tax Reallocation | Phillips | targeted | 487 | 24.7% | 31 ballot cards | 3% | 2.0% | risk limit met |
@@ -166,41 +161,29 @@ Sources: <https://apps.azsos.gov/election/2026/handcount/2026_General_HandCount_
 | Costilla County Sheriff | Costilla | targeted | 378 | 14.6% | 51 ballot cards | 3% | 2.4% | risk limit met |
 | Councilmember At-Large - Seat B | Denver | targeted | 32,729 | 5.2% | 141 ballot cards | 3% | 2.8% | risk limit met |
 | Crowley County Court Judge - Boyce | Crowley | targeted | 158 | 11.6% | 64 ballot cards | 3% | 2.5% | risk limit met |
-| Proposition 137 (STATUTORY) | Custer | county portion | 378 | 11.2% | 67 ballot cards | 3% | 2.5% | risk limit met |
-| Colorado Court of Appeals Judge - Moultrie | Delta | county portion | 2,702 | 12.1% | 62 ballot cards | 3% | 2.4% | risk limit met |
-| Front Range Passenger Rail District Ballot Issue 7A | Denver | county portion | 93,307 | 14.9% | 50 ballot cards | 3% | 2.4% | risk limit met |
 | Dolores County Sheriff | Dolores | targeted | 239 | 18.9% | 40 ballot cards | 3% | 2.2% | risk limit met |
 | Douglas County Ballot Question 200 | Douglas | targeted | 7,872 | 3.6% | 204 ballot cards | 3% | 2.8% | risk limit met |
 | Eagle County Sheriff | Eagle | targeted | 4,116 | 8.6% | 86 ballot cards | 3% | 2.7% | risk limit met |
-| District Court Judge - 23rd Judicial District - Slade | Elbert | county portion | 1,895 | 10.8% | 69 ballot cards | 3% | 2.5% | risk limit met |
 | Fremont County Court Judge - Robak | Fremont | targeted | 1,462 | 7.0% | 106 ballot cards | 3% | 2.7% | risk limit met |
-| Colorado Court of Appeals Judge - Sullivan | Garfield | county portion | 5,730 | 11.0% | 68 ballot cards | 3% | 2.5% | risk limit met |
 | Gilpin County Clerk and Recorder | Gilpin | targeted | 548 | 13.9% | 54 ballot cards | 3% | 2.4% | risk limit met |
 | Grand County Clerk and Recorder | Grand | targeted | 601 | 5.3% | 140 ballot cards | 3% | 2.7% | risk limit met |
-| Proposition 135 (STATUTORY) | Gunnison | county portion | 1,010 | 10.4% | 71 ballot cards | 3% | 2.6% | risk limit met |
-| District Court Judge - 7th Judicial District - Jackson | Hinsdale | county portion | 85 | 16.6% | 45 ballot cards | 3% | 2.4% | risk limit met |
-| Proposition 136 (STATUTORY) | Huerfano | county portion | 554 | 14.4% | 52 ballot cards | 3% | 2.4% | risk limit met |
 | Jackson County Assessor | Jackson | targeted | 155 | 23.1% | 39 ballot cards | 3% | 2.0% | risk limit met in round 2 |
 | Kiowa County Ballot Issue 1B | Kiowa | targeted | 162 | 22.3% | 34 ballot cards | 3% | 2.1% | risk limit met |
 | Kit Carson County Assessor | Kit Carson | targeted | 479 | 16.0% | 47 ballot cards | 3% | 2.4% | risk limit met |
 | Lake County Commissioner District 1 | Lake | targeted | 562 | 16.3% | 46 ballot cards | 3% | 2.3% | risk limit met |
 | La Plata County Treasurer | La Plata | targeted | 3,190 | 10.4% | 71 ballot cards | 3% | 2.6% | risk limit met |
-| Front Range Passenger Rail District Ballot Issue 7A | Larimer | county portion | 19,833 | 5.0% | 147 ballot cards | 3% | 2.8% | risk limit met |
 | Las Animas County Treasurer | Las Animas | targeted | 625 | 9.3% | 80 ballot cards | 3% | 2.5% | risk limit met |
 | LINCOLN COUNTY BALLOT ISSUE 1A: LODGING TAX | Lincoln | targeted | 259 | 12.8% | 58 ballot cards | 3% | 2.5% | risk limit met |
 | Mineral County Coroner | Mineral | targeted | 203 | 31.0% | 25 ballot cards | 3% | 1.8% | risk limit met |
 | Moffat County Court Judge - Hesson | Moffat | targeted | 594 | 11.0% | 68 ballot cards | 3% | 2.5% | risk limit met |
 | Montezuma County Commissioner District 1 | Montezuma | targeted | 1,617 | 12.6% | 70 ballot cards | 3% | 2.4% | risk limit met in round 2 |
-| Proposition 137 (STATUTORY) | Morgan | county portion | 1,577 | 7.6% | 98 ballot cards | 3% | 2.6% | risk limit met |
 | Otero County Sheriff | Otero | targeted | 1,059 | 14.6% | 51 ballot cards | 3% | 2.4% | risk limit met |
 | Ouray County Ballot Issue 1A | Ouray | targeted | 467 | 12.9% | 58 ballot cards | 3% | 2.4% | risk limit met |
 | Park County Commissioner District 3 | Park | targeted | 1,214 | 12.2% | 61 ballot cards | 3% | 1.3% | risk limit met |
 | Pitkin County Commissioner - District 1 | Pitkin | targeted | 1,544 | 8.2% | 90 ballot cards | 3% | 2.7% | risk limit met |
-| Colorado Court of Appeals Judge - Lum | Prowers | county portion | 367 | 9.0% | 83 ballot cards | 3% | 2.6% | risk limit met |
 | Representative to the 120th U.S. Congress - District 5 | El Paso | targeted | 15,815 | 4.9% | 150 ballot cards | 3% | 2.8% | risk limit met |
 | Rio Blanco County Ballot Question 1C | Rio Blanco | targeted | 450 | 14.9% | 50 ballot cards | 3% | 2.4% | risk limit met |
 | Rio Grande County Sheriff | Rio Grande | targeted | 1,254 | 25.4% | 30 ballot cards | 3% | 2.0% | risk limit met |
-| Proposition 135 (STATUTORY) | Routt | county portion | 787 | 5.5% | 135 ballot cards | 3% | 2.7% | risk limit met |
 | Saguache County Commissioner District 3 | Saguache | targeted | 461 | 16.1% | 47 ballot cards | 3% | 2.3% | risk limit met |
 | San Miguel County Sheriff | San Miguel | targeted | 354 | 8.4% | 88 ballot cards | 3% | 2.7% | risk limit met |
 | Sedgwick County Ballot Issue 1A | Sedgwick | targeted | 194 | 17.4% | 43 ballot cards | 3% | 2.3% | risk limit met |
@@ -209,13 +192,56 @@ Sources: <https://apps.azsos.gov/election/2026/handcount/2026_General_HandCount_
 | State Senator - District 24 | Adams | targeted | 15,803 | 3.8% | 194 ballot cards | 3% | 2.8% | risk limit met |
 | State Senator - District 3 | Pueblo | targeted | 5,985 | 4.3% | 171 ballot cards | 3% | 2.8% | risk limit met |
 | Summit School District RE-1 Ballot Issue 4A | Summit | targeted | 768 | 5.1% | 143 ballot cards | 3% | 2.8% | risk limit met |
-| District Court Judge - 13th Judicial District - Christiansen | Washington | county portion | 278 | 11.4% | 66 ballot cards | 3% | 2.4% | risk limit met |
 | Weld County Council - At-Large | Weld | targeted | 7,840 | 5.1% | 144 ballot cards | 3% | 2.7% | risk limit met |
-| District Court Judge - 13th Judicial District - Christiansen | Yuma | county portion | 497 | 13.0% | 58 ballot cards | 3% | 2.4% | risk limit met |
 
 </div>
 
 Sources: <https://www.sos.state.co.us/pubs/elections/RLA/2026/general/files/round2/>
+
+### County portions are not audited contests
+
+In 19 of its targets, ColoradoRLA treated one county's share of a statewide or multi-county
+contest as if it were a separate contest ("Bent - Proposition 137"), and sized that county's
+sample from the margin within that county alone. The county's cards were compared with its cast
+vote records, so the sample is real evidence about how that county counted the contest. But it
+says little about whether the contest's reported winner really won: the outcome depends on every
+county's votes, and in 12 of the 19 the county's own leading choice was the contest's loser, so
+ColoradoRLA's "risk limit met" for those rows refers to a different result from the one that was
+certified. No sample was sized for these 13 contests as wholes; like other contests on the drawn
+cards, they were audited only opportunistically, with no risk limit. A sound design sizes the
+sample for the whole contest from its own margin, statewide or across its counties, as Colorado
+did for five statewide races, and meets any need for local coverage with a minimum sample in
+every county.
+
+These 19 rows are not counted among the audited contests above. Every contest that appeared on
+the cards drawn, including these 13, is listed with its examined cards and discrepancies on
+[Colorado's opportunistic contests](../colorado-opportunistic/).
+
+<div class="table-scroll contests" markdown="1">
+
+| County | Part of contest | County's sample | County's leader | Contest winner | Outcome |
+|---|---|---|---|---|---|
+| Baca | Colorado Supreme Court Justice - Hood | 83 ballot cards | No | Yes | county's cards compared; contest not risk-limited |
+| Bent | Proposition 137 (STATUTORY) | 45 ballot cards | No/Against | Yes/For | county's cards compared; contest not risk-limited |
+| Boulder | Front Range Passenger Rail District Ballot Issue 7A | 79 ballot cards | Yes/For | No/Against | county's cards compared; contest not risk-limited |
+| Broomfield | Proposition 132 (STATUTORY) | 92 ballot cards | No/Against | Yes/For | county's cards compared; contest not risk-limited |
+| Cheyenne | Colorado Court of Appeals Judge - Harris | 64 ballot cards | No | Yes | county's cards compared; contest not risk-limited |
+| Custer | Proposition 137 (STATUTORY) | 67 ballot cards | No/Against | Yes/For | county's cards compared; contest not risk-limited |
+| Delta | Colorado Court of Appeals Judge - Moultrie | 62 ballot cards | Yes | Yes | county's cards compared; contest not risk-limited |
+| Denver | Front Range Passenger Rail District Ballot Issue 7A | 50 ballot cards | Yes/For | No/Against | county's cards compared; contest not risk-limited |
+| Elbert | District Court Judge - 23rd Judicial District - Slade | 69 ballot cards | Yes | Yes | county's cards compared; contest not risk-limited |
+| Garfield | Colorado Court of Appeals Judge - Sullivan | 68 ballot cards | Yes | Yes | county's cards compared; contest not risk-limited |
+| Gunnison | Proposition 135 (STATUTORY) | 71 ballot cards | No/Against | Yes/For | county's cards compared; contest not risk-limited |
+| Hinsdale | District Court Judge - 7th Judicial District - Jackson | 45 ballot cards | Yes | Yes | county's cards compared; contest not risk-limited |
+| Huerfano | Proposition 136 (STATUTORY) | 52 ballot cards | Yes/For | No/Against | county's cards compared; contest not risk-limited |
+| Larimer | Front Range Passenger Rail District Ballot Issue 7A | 147 ballot cards | Yes/For | No/Against | county's cards compared; contest not risk-limited |
+| Morgan | Proposition 137 (STATUTORY) | 98 ballot cards | No/Against | Yes/For | county's cards compared; contest not risk-limited |
+| Prowers | Colorado Court of Appeals Judge - Lum | 83 ballot cards | Yes | Yes | county's cards compared; contest not risk-limited |
+| Routt | Proposition 135 (STATUTORY) | 135 ballot cards | No/Against | Yes/For | county's cards compared; contest not risk-limited |
+| Washington | District Court Judge - 13th Judicial District - Christiansen | 66 ballot cards | No | No | county's cards compared; contest not risk-limited |
+| Yuma | District Court Judge - 13th Judicial District - Christiansen | 58 ballot cards | No | No | county's cards compared; contest not risk-limited |
+
+</div>
 
 ## Georgia
 

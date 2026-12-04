@@ -18,6 +18,7 @@ Run from the repo root after editing calendar-source.md or after a capture round
     python3 -I scripts/build_site.py
 """
 import collections
+import csv
 import datetime
 import html
 import json
@@ -458,6 +459,10 @@ def contests_md(rows):
            "reports, and for Colorado is computed from ColoradoRLA's sample and discrepancy counts "
            "with the same Kaplan-Markov formula ColoradoRLA uses. In the state tables, short entries "
            "carry a numbered note, under the table, with the full wording; \"EV\" is early voting.\n"]
+    # A county-only target for part of a multi-county contest doesn't audit that contest, so those
+    # rows are kept out of the counts and tables and listed separately (see county_portions_md).
+    portions = [r for r in rows if r["selection"].startswith("county portion")]
+    rows = [r for r in rows if not r["selection"].startswith("county portion")]
     by = collections.OrderedDict()
     for r in sorted(rows, key=lambda r: (STATES.get(r["state"], r["state"]), r["jurisdiction"] != "statewide")):
         by.setdefault(r["state"], []).append(r)
@@ -508,7 +513,77 @@ def contests_md(rows):
         srcs = sorted({r["source"] for r in rr if r["source"]})
         if srcs:
             out += ["", "Sources: " + ", ".join(f"<{u}>" for u in srcs)]
+        out += county_portions_md([r for r in portions if r["state"] == st])
     return "\n".join(out) + "\n"
+
+
+def county_portions_md(rows):
+    """A state's county-only targets within multi-county contests: not audits of those contests.
+    Shown only with the explanatory text in state-notes/<ST>-county-portions.md."""
+    if not rows:
+        return []
+    text = ROOT / "state-notes" / f"{rows[0]['state']}-county-portions.md"
+    if not text.exists():
+        return []
+    leaders = {}
+    lf = ROOT / "data" / f"{rows[0]['state'].lower()}-2026-county-portions.csv"
+    if lf.exists():
+        leaders = {r["county"]: r for r in csv.DictReader(open(lf, newline="", encoding="utf-8"))}
+    lines = ["| County | Part of contest | County's sample | County's leader | Contest winner | Outcome |",
+             "|---|---|---|---|---|---|"]
+    for r in sorted(rows, key=lambda r: r["jurisdiction"]):
+        lead = leaders.get(r["jurisdiction"], {})
+        lines.append(f"| {r['jurisdiction']} | {short_contest(r['contest'], r['jurisdiction'])} | "
+                     f"{num(r['sample_size'])} {r['sample_units']} | {lead.get('county_leader', '')} | "
+                     f"{lead.get('contest_winner', '')} | {r['outcome']} |")
+    return ["", text.read_text().strip(), ""] + table_block(lines)
+
+
+def colorado_opportunistic_md(path):
+    """Every Colorado contest not targeted as a whole, with what the drawn cards showed of it."""
+    rows = list(csv.DictReader(open(path, newline="", encoding="utf-8")))
+    cov = collections.Counter(r["coverage"] for r in rows)
+    out = [front("Colorado: opportunistic contests"), CONTESTS_STYLE,
+           "# Colorado: opportunistic contests, 2026 general\n",
+           "Colorado's risk-limiting audit of the November 3, 2026 general election targeted 71 "
+           "contests or county portions of contests (see [Audited contests](../contests/#colorado)). "
+           "Its audit boards compared every contest on each card drawn, so many other contests were "
+           "**audited opportunistically: on cards drawn for other contests; no sample was sized for "
+           "them, so no risk limit applies**. This page lists all "
+           f"{len(rows)} contests ColoradoRLA did not target as wholes: {cov['compared']} with at least "
+           "one examined card, "
+           f"{cov['county portions targeted']} whose county portions were targeted (their counts cover "
+           "every examined card carrying the contest, in every county), and "
+           f"{cov['no card examined']} that no drawn card carried.\n",
+           "Margins, ballot cards and the diluted margin (the margin over the ballot cards in the "
+           "counties where the contest appears) are ColoradoRLA's figures for the whole contest. "
+           "Discrepancies are counted per card and contest from ColoradoRLA's round-2 comparison "
+           "export, typed as ColoradoRLA types them (o2/o1: two- and one-vote overstatements, "
+           "u1/u2: understatements; a \"no consensus\" entry counts as an overstatement); a card "
+           "drawn twice counts once. \"Statewide\" means all 63 counties in ColoradoRLA's data, "
+           "which has none for San Juan County. The City of Boulder mayoral contest is ranked-choice; "
+           "its margin is ColoradoRLA's figure. The data are in "
+           "[co-2026-opportunistic-contests.csv](https://github.com/nealmcb/audit-results/blob/main/data/co-2026-opportunistic-contests.csv), "
+           "from ColoradoRLA's round-2 `contest.csv` and `contestComparison.csv` (captured Nov 18).\n"]
+    order = {"statewide": 0, "multi-county": 1, "single county": 2}
+    rows.sort(key=lambda r: (order.get(r["contest_scope"], 3), r["contest"]))
+    lines = ["| Contest | Scope | Counties | Winner(s) | Margin (votes) | Diluted margin | "
+             "Cards examined | o2 | o1 | u1 | u2 | Coverage |",
+             "|---|---|---|---|---|---|---|---|---|---|---|---|"]
+    notes = Notes("opp")
+    for r in rows:
+        counties = r["counties"] if int(r["county_count"] or 0) <= 4 else f"{r['county_count']} counties"
+        if r["contest_scope"] == "statewide":
+            counties = ""
+        cov_cell = notes.mark("portions targeted", "county portions targeted: " + r["county_portions_targeted"]) \
+            if r["coverage"] == "county portions targeted" else r["coverage"]
+        dm = f"{float(r['diluted_margin']):.1%}" if r["diluted_margin"] else ""
+        winners = r["winners"] if len(r["winners"]) <= 40 else notes.mark(r["winners"][:37] + "…", r["winners"])
+        contest = r["contest"] if len(r["contest"]) <= 60 else notes.mark(r["contest"][:57].rstrip() + "…", r["contest"])
+        lines.append("| " + " | ".join(str(c).replace("|", "/") for c in [
+            contest, r["contest_scope"], counties, winners, num(r["margin_votes"]), dm,
+            num(r["cards_examined"]), r["o2"], r["o1"], r["u1"], r["u2"], cov_cell]) + " |")
+    return "\n".join(out + table_block(lines, notes)) + "\n"
 
 
 def main():
@@ -516,6 +591,9 @@ def main():
     contests = audited_contests.collect()
     audited_contests.write(contests)
     (ROOT / "contests.md").write_text(contests_md(contests))
+    opp = ROOT / "data" / "co-2026-opportunistic-contests.csv"
+    if opp.exists():
+        (ROOT / "colorado-opportunistic.md").write_text(colorado_opportunistic_md(opp))
     src = (ROOT / "calendar-source.md").read_text()
     (ROOT / "calendar.md").write_text(front("Calendar") + calendar_md(src))
     rows = list(calendar_rows(src))

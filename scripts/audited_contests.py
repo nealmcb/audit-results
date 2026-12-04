@@ -11,7 +11,8 @@ data/audited-contests-manual.csv, writing data/audited-contests.csv.
 Fields (one row per audited contest, per state; see FIELDS):
 - selection: how the contest came to be audited: "targeted" (chosen by the state or county),
   "random draw" (chosen at random, e.g. Georgia's extra statewide office or Maryland's contest),
-  "county portion" (Colorado's county-only audit of part of a statewide contest), or as published.
+  "statewide target", "county portion (not a contest audit)" (Colorado's county-only target for part
+  of a multi-county contest, which does not audit the contest), or as published.
 - margin_votes: last winner's votes minus the top loser's, from the reported totals.
 - ballots_cast: the audit's universe (Arlo's "Total Ballots Cast"; ColoradoRLA's ballot cards in the
   counties auditing the contest). diluted_margin = margin_votes / ballots_cast.
@@ -235,6 +236,13 @@ def corla_counties(contests_by_county_csv):
     return out
 
 
+# A county's share of a multi-county contest, targeted as if it were a contest of its own. Its sample
+# is sized on the county's margin alone, so it doesn't audit the contest (wording from the corla
+# analysis, 2026-12-04).
+PORTION = "county portion (not a contest audit)"
+PORTION_OUTCOME = "county's cards compared; contest not risk-limited"
+
+
 def from_corla(contest_csv, results_xlsx, state, source, contests_by_county_csv=None):
     """Targeted contests from ColoradoRLA's contest.csv, with final sample counts if available.
 
@@ -273,13 +281,15 @@ def from_corla(contest_csv, results_xlsx, state, source, contests_by_county_csv=
             status = "risk_limit_achieved in round 2"
         rows.append({
             "state": state, "jurisdiction": where, "contest": name,
-            "selection": "county portion" if portion else "targeted",
+            "selection": PORTION if portion else "statewide target" if reason == "state_wide_contest" else "targeted",
             "method": "ballot comparison", "risk_limit": f"{float(r['risk_limit']):.0%}",
             "winners": r["winners"].strip('"'), "margin_votes": m, "ballots_cast": cast,
             "diluted_margin": f"{m / cast:.4f}" if cast else "",
             "sample_size": n, "sample_units": "ballot cards", "ballots_sampled": "",
-            "rounds": "", "measured_risk": f"{risk:.4f}", "outcome": status.replace("risk_limit_achieved", "risk limit met").replace("_", " "),
-            "source": source, "notes": "",
+            "rounds": "", "measured_risk": "" if portion else f"{risk:.4f}",
+            "outcome": PORTION_OUTCOME if portion else status.replace("risk_limit_achieved", "risk limit met").replace("_", " "),
+            "source": source,
+            "notes": f"county-portion risk {risk:.4f} (for the county's own leading choice, not the contest's outcome)" if portion else "",
         })
     return rows
 

@@ -23,5 +23,5 @@ title: Rhode Island
 
 ## Watched pages
 
-- <https://elections.ri.gov/elections/risk-limiting-audit-center> (targets by Nov 13; seed ceremony; fetched regularly; 1 saved copy)
+- <https://elections.ri.gov/elections/risk-limiting-audit-center> (targets by Nov 13; seed ceremony; blocked to scripts; 1 saved copy)
 

@@ -24,5 +24,5 @@ _Not yet confirmed by an official source:_
 
 ## Watched pages
 
-- <https://sosmt.gov/elections/> (State Board dice draw Nov 10-12; fetched regularly; 1 saved copy)
+- <https://sosmt.gov/elections/> (State Board dice draw Nov 10-12; blocked to scripts; 1 saved copy)
 

@@ -21,6 +21,6 @@ title: Wisconsin
 
 ## Watched pages
 
-- <https://elections.wi.gov/node/11791> (WEC random selection; fetched regularly; 1 saved copy)
+- <https://elections.wi.gov/node/11791> (WEC random selection; blocked to scripts; 1 saved copy)
 - <https://www.cityofmadison.com/city-hall/committees/meeting-schedule/documents/agendas/Public%20Notice_1.pdf> (City of Madison voting equipment audit notice, Nov 20; fetched regularly; 1 saved copy)
 
