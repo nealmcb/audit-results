@@ -150,6 +150,7 @@ seed, or evidence published before a seed.
 | Nov 24 | OH | County canvass complete | computed | https://codes.ohio.gov/ohio-revised-code/section-3505.32 |
 | Nov 24 | WA | County certification | computed | https://app.leg.wa.gov/RCW/default.aspx?cite=29A.60.190 |
 | Nov 24 | IL | Local canvass | computed | — |
+| by Mon Nov 30 | SC | Ballot image audit report posted: Enhanced Voting re-tabulated 2,051,812 ballot images from all 46 counties (printed text on ballot-marking-device ballots read by OCR, marks on hand-marked ballots sensed) and confirmed all 861 outcomes; 128 ballots with discrepancies, 331 not fully readable, 5 images not submitted. The report says its county audits finished before state certification on Nov 9 | official (report PDF dated Nov 25, spreadsheets Nov 30; first listed in our Nov 30 capture; copies in the evidence folder) | https://scvotes.gov/elections-statistics/election-audits/ |
 | from Nov 24 | MD | County RLAs may start (county notices expected) | official (calendar) | https://elections.maryland.gov/elections/2026/2026_Election_Calendar.pdf |
 | Nov 25 | CO | County canvass deadline | official | https://clerkandrecorder.elpasoco.com/elections/election-information/ |
 | Nov 25 | OR | SOS notice of randomly selected contests and precincts, 5 pm PT | computed | https://oregon.public.law/statutes/ors_254.529 |
