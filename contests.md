@@ -386,9 +386,8 @@ Sources: <https://www.pa.gov/content/dam/copapwp-pagov/en/vote/elections/risk-li
 
 <div class="callout" markdown="1">
 
-Rhode Island has posted its audit teams' tally sheets but no report. Our unreviewed transcription
-and its batch-by-batch comparison with the manifests are on the
-**[Rhode Island page](../states/RI/)**.
+Rhode Island has posted its audit teams' tally sheets but no report yet. Our raw, unreviewed
+transcriptions of the sheets are linked from the **[Rhode Island page](../states/RI/)**.
 
 </div>
 
