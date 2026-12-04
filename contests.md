@@ -384,6 +384,14 @@ Sources: <https://www.pa.gov/content/dam/copapwp-pagov/en/vote/elections/risk-li
 
 ## Rhode Island
 
+<div class="callout" markdown="1">
+
+Rhode Island has posted its audit teams' tally sheets but no report. Our unreviewed transcription
+and its batch-by-batch comparison with the manifests are on the
+**[Rhode Island page](../states/RI/)**.
+
+</div>
+
 <div class="table-scroll contests" markdown="1">
 
 | Contest | Where | How chosen | Margin (votes) | Diluted margin | Sample | Outcome |
