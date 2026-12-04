@@ -343,6 +343,14 @@ def num(v):
         return v or ""
 
 
+def risk_pct(value):
+    """A measured risk as a percentage: 0.0048 -> "0.48%", 0.000003 -> "<0.01%"."""
+    if not value:
+        return ""
+    x = float(value)
+    return "<0.01%" if x < 0.0001 else f"{x:.2%}" if x < 0.01 else f"{x:.1%}"
+
+
 def contests_md(rows):
     """The audited-contests page: a summary by state, then each state's contests."""
     out = [front("Audited contests"), "# Audited contests\n",
@@ -354,8 +362,13 @@ def contests_md(rows):
            "[audited-contests.csv](https://github.com/nealmcb/audit-results/blob/main/data/audited-contests.csv), "
            "built by `scripts/audited_contests.py`. One sampled ballot or batch often counts toward "
            "several contests, so a state's per-contest samples don't add up to the number of "
-           "ballots or batches it drew.\n",
-           "| State | Contests | Method | Risk limit | Sample per contest |", "|---|---|---|---|---|"]
+           "ballots or batches it drew. For a risk-limiting audit, the **measured risk** is an "
+           "upper bound on the chance that the audit would have confirmed the reported outcome if it "
+           "were wrong, as of the audit's end; the audit stops once it is at or below the risk limit. It comes from Arlo's "
+           "reports, and for Colorado is computed from ColoradoRLA's sample and discrepancy counts "
+           "with the same Kaplan-Markov formula ColoradoRLA uses.\n",
+           "| State | Contests | Method | Risk limit | Highest measured risk | Sample per contest |",
+           "|---|---|---|---|---|---|"]
     by = collections.OrderedDict()
     for r in sorted(rows, key=lambda r: (STATES.get(r["state"], r["state"]), r["jurisdiction"] != "statewide")):
         by.setdefault(r["state"], []).append(r)
@@ -369,17 +382,24 @@ def contests_md(rows):
             units = units[:-1]
         name = STATES.get(st, st)
         link = f'<a href="#{name.lower().replace(" ", "-")}" style="white-space: nowrap">{name}</a>'
-        out.append(f"| {link} | {len(rr)} | {methods} | {limits} | {span} {units} |")
+        risks = [float(r["measured_risk"]) for r in rr if r.get("measured_risk")]
+        top = risk_pct(max(risks)) if risks else ""
+        out.append(f"| {link} | {len(rr)} | {methods} | {limits} | {top} | {span} {units} |")
     for st, rr in by.items():
+        risky = any(r.get("measured_risk") for r in rr)
         out += ["", f"## {STATES.get(st, st)}", "",
-                "| Contest | Where | How chosen | Margin (votes) | Diluted margin | Sample | Outcome |",
-                "|---|---|---|---|---|---|---|"]
+                "| Contest | Where | How chosen | Margin (votes) | Diluted margin | Sample |"
+                + (" Risk limit | Measured risk |" if risky else "") + " Outcome |",
+                "|---|---|---|---|---|---|" + ("---|---|" if risky else "") + "---|"]
         for r in rr:
             sample = f"{num(r['sample_size'])} {r['sample_units']}".strip()
             if r.get("ballots_sampled"):
                 sample += f" ({num(r['ballots_sampled'])} ballots)"
             dm = f"{float(r['diluted_margin']):.1%}" if r.get("diluted_margin") else ""
-            cells = [r["contest"], r["jurisdiction"], r["selection"], num(r["margin_votes"]), dm, sample, r["outcome"]]
+            cells = [r["contest"], r["jurisdiction"], r["selection"], num(r["margin_votes"]), dm, sample]
+            if risky:
+                cells += [r.get("risk_limit", ""), risk_pct(r.get("measured_risk"))]
+            cells.append(re.sub(r" \(p = [^)]*\)", "", r["outcome"]) if risky else r["outcome"])
             out.append("| " + " | ".join(str(c).replace("|", "/") for c in cells) + " |")
         srcs = sorted({r["source"] for r in rr if r["source"]})
         if srcs:

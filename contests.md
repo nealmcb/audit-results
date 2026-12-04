@@ -6,23 +6,23 @@ title: Audited contests
 
 # Audited contests
 
-Every contest we know was audited after the November 3, 2026 general election, with its reported margin and the size of the audit's sample, from the states' own audit reports. The **diluted margin** is the margin divided by the ballots in the audit's universe; the smaller it is, the larger the sample a risk-limiting audit needs. Contests and states are added as their reports appear. The data are in [audited-contests.csv](https://github.com/nealmcb/audit-results/blob/main/data/audited-contests.csv), built by `scripts/audited_contests.py`. One sampled ballot or batch often counts toward several contests, so a state's per-contest samples don't add up to the number of ballots or batches it drew.
+Every contest we know was audited after the November 3, 2026 general election, with its reported margin and the size of the audit's sample, from the states' own audit reports. The **diluted margin** is the margin divided by the ballots in the audit's universe; the smaller it is, the larger the sample a risk-limiting audit needs. Contests and states are added as their reports appear. The data are in [audited-contests.csv](https://github.com/nealmcb/audit-results/blob/main/data/audited-contests.csv), built by `scripts/audited_contests.py`. One sampled ballot or batch often counts toward several contests, so a state's per-contest samples don't add up to the number of ballots or batches it drew. For a risk-limiting audit, the **measured risk** is an upper bound on the chance that the audit would have confirmed the reported outcome if it were wrong, as of the audit's end; the audit stops once it is at or below the risk limit. It comes from Arlo's reports, and for Colorado is computed from ColoradoRLA's sample and discrepancy counts with the same Kaplan-Markov formula ColoradoRLA uses.
 
-| State | Contests | Method | Risk limit | Sample per contest |
-|---|---|---|---|---|
-| <a href="#arizona" style="white-space: nowrap">Arizona</a> | 65 | hand count |  | 2–6 polling places and early-ballot batches; vote centers and early-ballot batches |
-| <a href="#colorado" style="white-space: nowrap">Colorado</a> | 71 | ballot comparison | 3% | 23–273 ballot cards |
-| <a href="#georgia" style="white-space: nowrap">Georgia</a> | 20 | batch comparison | 5% | 7–67 batches |
-| <a href="#maryland" style="white-space: nowrap">Maryland</a> | 1 | batch comparison (Arlo) | 10% | 9 batches |
-| <a href="#minnesota" style="white-space: nowrap">Minnesota</a> | 10 | hand count |  | 6–223 precincts |
-| <a href="#new-hampshire" style="white-space: nowrap">New Hampshire</a> | 9 | device audit |  | 1 device |
-| <a href="#pennsylvania" style="white-space: nowrap">Pennsylvania</a> | 1 | batch comparison | 10% | 14 batches |
-| <a href="#rhode-island" style="white-space: nowrap">Rhode Island</a> | 2 | risk-limiting audit | 9% | 14 batches |
-| <a href="#south-carolina" style="white-space: nowrap">South Carolina</a> | 170 | hand count |  | 1–2 early-voting centers; precincts; precincts and early-voting centers; wards |
-| <a href="#texas" style="white-space: nowrap">Texas</a> | 2 | ballot polling; hand count (sample) | 10% | 1,200 ballots |
-| <a href="#virginia" style="white-space: nowrap">Virginia</a> | 1 | batch comparison | 10% |   |
-| <a href="#washington" style="white-space: nowrap">Washington</a> | 6 | ballot comparison (Arlo) | 5% |   |
-| <a href="#wisconsin" style="white-space: nowrap">Wisconsin</a> | 1 | voting equipment audit |  | 3 wards |
+| State | Contests | Method | Risk limit | Highest measured risk | Sample per contest |
+|---|---|---|---|---|---|
+| <a href="#arizona" style="white-space: nowrap">Arizona</a> | 65 | hand count |  |  | 2–6 polling places and early-ballot batches; vote centers and early-ballot batches |
+| <a href="#colorado" style="white-space: nowrap">Colorado</a> | 71 | ballot comparison | 3% | 2.9% | 23–273 ballot cards |
+| <a href="#georgia" style="white-space: nowrap">Georgia</a> | 20 | batch comparison | 5% | 4.8% | 7–67 batches |
+| <a href="#maryland" style="white-space: nowrap">Maryland</a> | 1 | batch comparison (Arlo) | 10% | 5.8% | 9 batches |
+| <a href="#minnesota" style="white-space: nowrap">Minnesota</a> | 10 | hand count |  |  | 6–223 precincts |
+| <a href="#new-hampshire" style="white-space: nowrap">New Hampshire</a> | 9 | device audit |  |  | 1 device |
+| <a href="#pennsylvania" style="white-space: nowrap">Pennsylvania</a> | 1 | batch comparison | 10% | 6.9% | 14 batches |
+| <a href="#rhode-island" style="white-space: nowrap">Rhode Island</a> | 2 | risk-limiting audit | 9% |  | 14 batches |
+| <a href="#south-carolina" style="white-space: nowrap">South Carolina</a> | 170 | hand count |  |  | 1–2 early-voting centers; precincts; precincts and early-voting centers; wards |
+| <a href="#texas" style="white-space: nowrap">Texas</a> | 2 | ballot polling; hand count (sample) | 10% | 0.48% | 1,200 ballots |
+| <a href="#virginia" style="white-space: nowrap">Virginia</a> | 1 | batch comparison | 10% |  |   |
+| <a href="#washington" style="white-space: nowrap">Washington</a> | 6 | ballot comparison (Arlo) | 5% |  |   |
+| <a href="#wisconsin" style="white-space: nowrap">Wisconsin</a> | 1 | voting equipment audit |  |  | 3 wards |
 
 ## Arizona
 
@@ -98,114 +98,114 @@ Sources: <https://apps.azsos.gov/election/2026/handcount/2026_General_HandCount_
 
 ## Colorado
 
-| Contest | Where | How chosen | Margin (votes) | Diluted margin | Sample | Outcome |
-|---|---|---|---|---|---|---|
-| Attorney General | statewide | targeted | 477,667 | 10.9% | 68 ballot cards | risk limit met |
-| Governor / Lieutenant Governor | statewide | targeted | 748,386 | 17.1% | 44 ballot cards | risk limit met |
-| Secretary of State | statewide | targeted | 624,522 | 14.2% | 53 ballot cards | risk limit met |
-| State Treasurer | statewide | targeted | 536,415 | 12.2% | 61 ballot cards | risk limit met |
-| United States Senator | statewide | targeted | 687,174 | 15.7% | 48 ballot cards | risk limit met |
-| Arapahoe County Commissioner - District 2 | Arapahoe | targeted | 14,504 | 2.7% | 273 ballot cards | risk limit met |
-| Archuleta County Ballot Issue 1A | Archuleta | targeted | 2,594 | 33.3% | 23 ballot cards | risk limit met |
-| Baca - Colorado Supreme Court Justice - Hood | Baca | county portion | 145 | 9.0% | 83 ballot cards | risk limit met |
-| Bent - Proposition 137 (STATUTORY) | Bent | county portion | 282 | 16.7% | 45 ballot cards | risk limit met |
-| Boulder County Ballot Issue 1A | Boulder | targeted | 29,605 | 8.3% | 89 ballot cards | risk limit met |
-| Boulder - Front Range Passenger Rail District Ballot Issue 7A | Boulder | county portion | 33,188 | 9.4% | 79 ballot cards | risk limit met |
-| Broomfield - Proposition 132 (STATUTORY) | Broomfield | county portion | 3,302 | 8.1% | 92 ballot cards | risk limit met |
-| Chaffee County Commissioner - District 3 | Chaffee | targeted | 2,127 | 16.1% | 47 ballot cards | risk limit met |
-| Cheyenne - Colorado Court of Appeals Judge - Harris | Cheyenne | county portion | 104 | 11.7% | 64 ballot cards | risk limit met |
-| City of Alamosa Ballot Issue 2A - Extension of Streets Trust Fund Sales Tax | Alamosa | targeted | 443 | 7.1% | 104 ballot cards | risk limit met |
-| City of Grand Junction Referred Measure 2B | Mesa | targeted | 3,663 | 4.7% | 156 ballot cards | risk limit met |
-| City of Holyoke Ballot Measure 2B Tax Reallocation | Phillips | targeted | 487 | 24.7% | 31 ballot cards | risk limit met |
-| City of Montrose Term Limits Ballot Question 2B | Montrose | targeted | 2,598 | 12.0% | 62 ballot cards | risk limit met |
-| City of Sterling Referred Ballot Issue 2A | Logan | targeted | 369 | 4.6% | 159 ballot cards | risk limit met |
-| City of Woodland Park Ballot Issue 2B | Teller | targeted | 1,461 | 10.1% | 73 ballot cards | risk limit met |
-| CLEAR CREEK COUNTY BALLOT ISSUE 1A | Clear Creek | targeted | 258 | 4.9% | 150 ballot cards | risk limit met |
-| Conejos County Sheriff | Conejos | targeted | 834 | 23.4% | 33 ballot cards | risk limit met |
-| Costilla County Sheriff | Costilla | targeted | 378 | 14.6% | 51 ballot cards | risk limit met |
-| Councilmember At-Large - Seat B | Denver | targeted | 32,729 | 5.2% | 141 ballot cards | risk limit met |
-| Crowley County Court Judge - Boyce | Crowley | targeted | 158 | 11.6% | 64 ballot cards | risk limit met |
-| Custer - Proposition 137 (STATUTORY) | Custer | county portion | 378 | 11.2% | 67 ballot cards | risk limit met |
-| Delta - Colorado Court of Appeals Judge - Moultrie | Delta | county portion | 2,702 | 12.1% | 62 ballot cards | risk limit met |
-| Denver - Front Range Passenger Rail District Ballot Issue 7A | Denver | county portion | 93,307 | 14.9% | 50 ballot cards | risk limit met |
-| Dolores County Sheriff | Dolores | targeted | 239 | 18.9% | 40 ballot cards | risk limit met |
-| Douglas County Ballot Question 200 | Douglas | targeted | 7,872 | 3.6% | 204 ballot cards | risk limit met |
-| Eagle County Sheriff | Eagle | targeted | 4,116 | 8.6% | 86 ballot cards | risk limit met |
-| Elbert - District Court Judge - 23rd Judicial District - Slade | Elbert | county portion | 1,895 | 10.8% | 69 ballot cards | risk limit met |
-| Fremont County Court Judge - Robak | Fremont | targeted | 1,462 | 7.0% | 106 ballot cards | risk limit met |
-| Garfield - Colorado Court of Appeals Judge - Sullivan | Garfield | county portion | 5,730 | 11.0% | 68 ballot cards | risk limit met |
-| Gilpin County Clerk and Recorder | Gilpin | targeted | 548 | 13.9% | 54 ballot cards | risk limit met |
-| Grand County Clerk and Recorder | Grand | targeted | 601 | 5.3% | 140 ballot cards | risk limit met |
-| Gunnison - Proposition 135 (STATUTORY) | Gunnison | county portion | 1,010 | 10.4% | 71 ballot cards | risk limit met |
-| Hinsdale - District Court Judge - 7th Judicial District - Jackson | Hinsdale | county portion | 85 | 16.6% | 45 ballot cards | risk limit met |
-| Huerfano - Proposition 136 (STATUTORY) | Huerfano | county portion | 554 | 14.4% | 52 ballot cards | risk limit met |
-| Jackson County Assessor | Jackson | targeted | 155 | 23.1% | 39 ballot cards | risk limit met in round 2 |
-| Kiowa County Ballot Issue 1B | Kiowa | targeted | 162 | 22.3% | 34 ballot cards | risk limit met |
-| Kit Carson County Assessor | Kit Carson | targeted | 479 | 16.0% | 47 ballot cards | risk limit met |
-| Lake County Commissioner District 1 | Lake | targeted | 562 | 16.3% | 46 ballot cards | risk limit met |
-| La Plata County Treasurer | La Plata | targeted | 3,190 | 10.4% | 71 ballot cards | risk limit met |
-| Larimer - Front Range Passenger Rail District Ballot Issue 7A | Larimer | county portion | 19,833 | 5.0% | 147 ballot cards | risk limit met |
-| Las Animas County Treasurer | Las Animas | targeted | 625 | 9.3% | 80 ballot cards | risk limit met |
-| LINCOLN COUNTY BALLOT ISSUE 1A: LODGING TAX | Lincoln | targeted | 259 | 12.8% | 58 ballot cards | risk limit met |
-| Mineral County Coroner | Mineral | targeted | 203 | 31.0% | 25 ballot cards | risk limit met |
-| Moffat County Court Judge - Hesson | Moffat | targeted | 594 | 11.0% | 68 ballot cards | risk limit met |
-| Montezuma County Commissioner District 1 | Montezuma | targeted | 1,617 | 12.6% | 70 ballot cards | risk limit met in round 2 |
-| Morgan - Proposition 137 (STATUTORY) | Morgan | county portion | 1,577 | 7.6% | 98 ballot cards | risk limit met |
-| Otero County Sheriff | Otero | targeted | 1,059 | 14.6% | 51 ballot cards | risk limit met |
-| Ouray County Ballot Issue 1A | Ouray | targeted | 467 | 12.9% | 58 ballot cards | risk limit met |
-| Park County Commissioner District 3 | Park | targeted | 1,214 | 12.2% | 61 ballot cards | risk limit met |
-| Pitkin County Commissioner - District 1 | Pitkin | targeted | 1,544 | 8.2% | 90 ballot cards | risk limit met |
-| Prowers - Colorado Court of Appeals Judge - Lum | Prowers | county portion | 367 | 9.0% | 83 ballot cards | risk limit met |
-| Representative to the 120th United States Congress - District 5 | El Paso | targeted | 15,815 | 4.9% | 150 ballot cards | risk limit met |
-| Rio Blanco County Ballot Question 1C | Rio Blanco | targeted | 450 | 14.9% | 50 ballot cards | risk limit met |
-| Rio Grande County Sheriff | Rio Grande | targeted | 1,254 | 25.4% | 30 ballot cards | risk limit met |
-| Routt - Proposition 135 (STATUTORY) | Routt | county portion | 787 | 5.5% | 135 ballot cards | risk limit met |
-| Saguache County Commissioner District 3 | Saguache | targeted | 461 | 16.1% | 47 ballot cards | risk limit met |
-| San Miguel County Sheriff | San Miguel | targeted | 354 | 8.4% | 88 ballot cards | risk limit met |
-| Sedgwick County Ballot Issue 1A | Sedgwick | targeted | 194 | 17.4% | 43 ballot cards | risk limit met |
-| State Representative - District 52 | Larimer | targeted | 18,279 | 4.6% | 159 ballot cards | risk limit met |
-| State Senator - District 20 | Jefferson | targeted | 18,044 | 2.9% | 257 ballot cards | risk limit met |
-| State Senator - District 24 | Adams | targeted | 15,803 | 3.8% | 194 ballot cards | risk limit met |
-| State Senator - District 3 | Pueblo | targeted | 5,985 | 4.3% | 171 ballot cards | risk limit met |
-| Summit School District RE-1 Ballot Issue 4A | Summit | targeted | 768 | 5.1% | 143 ballot cards | risk limit met |
-| Washington - District Court Judge - 13th Judicial District - Christiansen | Washington | county portion | 278 | 11.4% | 66 ballot cards | risk limit met |
-| Weld County Council - At-Large | Weld | targeted | 7,840 | 5.1% | 144 ballot cards | risk limit met |
-| Yuma - District Court Judge - 13th Judicial District - Christiansen | Yuma | county portion | 497 | 13.0% | 58 ballot cards | risk limit met |
+| Contest | Where | How chosen | Margin (votes) | Diluted margin | Sample | Risk limit | Measured risk | Outcome |
+|---|---|---|---|---|---|---|---|---|
+| Attorney General | statewide | targeted | 477,667 | 10.9% | 68 ballot cards | 3% | 2.6% | risk limit met |
+| Governor / Lieutenant Governor | statewide | targeted | 748,386 | 17.1% | 44 ballot cards | 3% | 2.3% | risk limit met |
+| Secretary of State | statewide | targeted | 624,522 | 14.2% | 53 ballot cards | 3% | 2.3% | risk limit met |
+| State Treasurer | statewide | targeted | 536,415 | 12.2% | 61 ballot cards | 3% | 2.5% | risk limit met |
+| United States Senator | statewide | targeted | 687,174 | 15.7% | 48 ballot cards | 3% | 2.3% | risk limit met |
+| Arapahoe County Commissioner - District 2 | Arapahoe | targeted | 14,504 | 2.7% | 273 ballot cards | 3% | 2.9% | risk limit met |
+| Archuleta County Ballot Issue 1A | Archuleta | targeted | 2,594 | 33.3% | 23 ballot cards | 3% | 1.8% | risk limit met |
+| Baca - Colorado Supreme Court Justice - Hood | Baca | county portion | 145 | 9.0% | 83 ballot cards | 3% | 2.5% | risk limit met |
+| Bent - Proposition 137 (STATUTORY) | Bent | county portion | 282 | 16.7% | 45 ballot cards | 3% | 2.3% | risk limit met |
+| Boulder County Ballot Issue 1A | Boulder | targeted | 29,605 | 8.3% | 89 ballot cards | 3% | 2.6% | risk limit met |
+| Boulder - Front Range Passenger Rail District Ballot Issue 7A | Boulder | county portion | 33,188 | 9.4% | 79 ballot cards | 3% | 2.6% | risk limit met |
+| Broomfield - Proposition 132 (STATUTORY) | Broomfield | county portion | 3,302 | 8.1% | 92 ballot cards | 3% | 2.6% | risk limit met |
+| Chaffee County Commissioner - District 3 | Chaffee | targeted | 2,127 | 16.1% | 47 ballot cards | 3% | 2.2% | risk limit met |
+| Cheyenne - Colorado Court of Appeals Judge - Harris | Cheyenne | county portion | 104 | 11.7% | 64 ballot cards | 3% | 2.5% | risk limit met |
+| City of Alamosa Ballot Issue 2A - Extension of Streets Trust Fund Sales Tax | Alamosa | targeted | 443 | 7.1% | 104 ballot cards | 3% | 2.7% | risk limit met |
+| City of Grand Junction Referred Measure 2B | Mesa | targeted | 3,663 | 4.7% | 156 ballot cards | 3% | 2.8% | risk limit met |
+| City of Holyoke Ballot Measure 2B Tax Reallocation | Phillips | targeted | 487 | 24.7% | 31 ballot cards | 3% | 2.0% | risk limit met |
+| City of Montrose Term Limits Ballot Question 2B | Montrose | targeted | 2,598 | 12.0% | 62 ballot cards | 3% | 2.5% | risk limit met |
+| City of Sterling Referred Ballot Issue 2A | Logan | targeted | 369 | 4.6% | 159 ballot cards | 3% | 2.8% | risk limit met |
+| City of Woodland Park Ballot Issue 2B | Teller | targeted | 1,461 | 10.1% | 73 ballot cards | 3% | 2.6% | risk limit met |
+| CLEAR CREEK COUNTY BALLOT ISSUE 1A | Clear Creek | targeted | 258 | 4.9% | 150 ballot cards | 3% | 2.8% | risk limit met |
+| Conejos County Sheriff | Conejos | targeted | 834 | 23.4% | 33 ballot cards | 3% | 1.9% | risk limit met |
+| Costilla County Sheriff | Costilla | targeted | 378 | 14.6% | 51 ballot cards | 3% | 2.4% | risk limit met |
+| Councilmember At-Large - Seat B | Denver | targeted | 32,729 | 5.2% | 141 ballot cards | 3% | 2.8% | risk limit met |
+| Crowley County Court Judge - Boyce | Crowley | targeted | 158 | 11.6% | 64 ballot cards | 3% | 2.5% | risk limit met |
+| Custer - Proposition 137 (STATUTORY) | Custer | county portion | 378 | 11.2% | 67 ballot cards | 3% | 2.5% | risk limit met |
+| Delta - Colorado Court of Appeals Judge - Moultrie | Delta | county portion | 2,702 | 12.1% | 62 ballot cards | 3% | 2.4% | risk limit met |
+| Denver - Front Range Passenger Rail District Ballot Issue 7A | Denver | county portion | 93,307 | 14.9% | 50 ballot cards | 3% | 2.4% | risk limit met |
+| Dolores County Sheriff | Dolores | targeted | 239 | 18.9% | 40 ballot cards | 3% | 2.2% | risk limit met |
+| Douglas County Ballot Question 200 | Douglas | targeted | 7,872 | 3.6% | 204 ballot cards | 3% | 2.8% | risk limit met |
+| Eagle County Sheriff | Eagle | targeted | 4,116 | 8.6% | 86 ballot cards | 3% | 2.7% | risk limit met |
+| Elbert - District Court Judge - 23rd Judicial District - Slade | Elbert | county portion | 1,895 | 10.8% | 69 ballot cards | 3% | 2.5% | risk limit met |
+| Fremont County Court Judge - Robak | Fremont | targeted | 1,462 | 7.0% | 106 ballot cards | 3% | 2.7% | risk limit met |
+| Garfield - Colorado Court of Appeals Judge - Sullivan | Garfield | county portion | 5,730 | 11.0% | 68 ballot cards | 3% | 2.5% | risk limit met |
+| Gilpin County Clerk and Recorder | Gilpin | targeted | 548 | 13.9% | 54 ballot cards | 3% | 2.4% | risk limit met |
+| Grand County Clerk and Recorder | Grand | targeted | 601 | 5.3% | 140 ballot cards | 3% | 2.7% | risk limit met |
+| Gunnison - Proposition 135 (STATUTORY) | Gunnison | county portion | 1,010 | 10.4% | 71 ballot cards | 3% | 2.6% | risk limit met |
+| Hinsdale - District Court Judge - 7th Judicial District - Jackson | Hinsdale | county portion | 85 | 16.6% | 45 ballot cards | 3% | 2.4% | risk limit met |
+| Huerfano - Proposition 136 (STATUTORY) | Huerfano | county portion | 554 | 14.4% | 52 ballot cards | 3% | 2.4% | risk limit met |
+| Jackson County Assessor | Jackson | targeted | 155 | 23.1% | 39 ballot cards | 3% | 2.0% | risk limit met in round 2 |
+| Kiowa County Ballot Issue 1B | Kiowa | targeted | 162 | 22.3% | 34 ballot cards | 3% | 2.1% | risk limit met |
+| Kit Carson County Assessor | Kit Carson | targeted | 479 | 16.0% | 47 ballot cards | 3% | 2.4% | risk limit met |
+| Lake County Commissioner District 1 | Lake | targeted | 562 | 16.3% | 46 ballot cards | 3% | 2.3% | risk limit met |
+| La Plata County Treasurer | La Plata | targeted | 3,190 | 10.4% | 71 ballot cards | 3% | 2.6% | risk limit met |
+| Larimer - Front Range Passenger Rail District Ballot Issue 7A | Larimer | county portion | 19,833 | 5.0% | 147 ballot cards | 3% | 2.8% | risk limit met |
+| Las Animas County Treasurer | Las Animas | targeted | 625 | 9.3% | 80 ballot cards | 3% | 2.5% | risk limit met |
+| LINCOLN COUNTY BALLOT ISSUE 1A: LODGING TAX | Lincoln | targeted | 259 | 12.8% | 58 ballot cards | 3% | 2.5% | risk limit met |
+| Mineral County Coroner | Mineral | targeted | 203 | 31.0% | 25 ballot cards | 3% | 1.8% | risk limit met |
+| Moffat County Court Judge - Hesson | Moffat | targeted | 594 | 11.0% | 68 ballot cards | 3% | 2.5% | risk limit met |
+| Montezuma County Commissioner District 1 | Montezuma | targeted | 1,617 | 12.6% | 70 ballot cards | 3% | 2.4% | risk limit met in round 2 |
+| Morgan - Proposition 137 (STATUTORY) | Morgan | county portion | 1,577 | 7.6% | 98 ballot cards | 3% | 2.6% | risk limit met |
+| Otero County Sheriff | Otero | targeted | 1,059 | 14.6% | 51 ballot cards | 3% | 2.4% | risk limit met |
+| Ouray County Ballot Issue 1A | Ouray | targeted | 467 | 12.9% | 58 ballot cards | 3% | 2.4% | risk limit met |
+| Park County Commissioner District 3 | Park | targeted | 1,214 | 12.2% | 61 ballot cards | 3% | 1.3% | risk limit met |
+| Pitkin County Commissioner - District 1 | Pitkin | targeted | 1,544 | 8.2% | 90 ballot cards | 3% | 2.7% | risk limit met |
+| Prowers - Colorado Court of Appeals Judge - Lum | Prowers | county portion | 367 | 9.0% | 83 ballot cards | 3% | 2.6% | risk limit met |
+| Representative to the 120th United States Congress - District 5 | El Paso | targeted | 15,815 | 4.9% | 150 ballot cards | 3% | 2.8% | risk limit met |
+| Rio Blanco County Ballot Question 1C | Rio Blanco | targeted | 450 | 14.9% | 50 ballot cards | 3% | 2.4% | risk limit met |
+| Rio Grande County Sheriff | Rio Grande | targeted | 1,254 | 25.4% | 30 ballot cards | 3% | 2.0% | risk limit met |
+| Routt - Proposition 135 (STATUTORY) | Routt | county portion | 787 | 5.5% | 135 ballot cards | 3% | 2.7% | risk limit met |
+| Saguache County Commissioner District 3 | Saguache | targeted | 461 | 16.1% | 47 ballot cards | 3% | 2.3% | risk limit met |
+| San Miguel County Sheriff | San Miguel | targeted | 354 | 8.4% | 88 ballot cards | 3% | 2.7% | risk limit met |
+| Sedgwick County Ballot Issue 1A | Sedgwick | targeted | 194 | 17.4% | 43 ballot cards | 3% | 2.3% | risk limit met |
+| State Representative - District 52 | Larimer | targeted | 18,279 | 4.6% | 159 ballot cards | 3% | 2.8% | risk limit met |
+| State Senator - District 20 | Jefferson | targeted | 18,044 | 2.9% | 257 ballot cards | 3% | 2.9% | risk limit met |
+| State Senator - District 24 | Adams | targeted | 15,803 | 3.8% | 194 ballot cards | 3% | 2.8% | risk limit met |
+| State Senator - District 3 | Pueblo | targeted | 5,985 | 4.3% | 171 ballot cards | 3% | 2.8% | risk limit met |
+| Summit School District RE-1 Ballot Issue 4A | Summit | targeted | 768 | 5.1% | 143 ballot cards | 3% | 2.8% | risk limit met |
+| Washington - District Court Judge - 13th Judicial District - Christiansen | Washington | county portion | 278 | 11.4% | 66 ballot cards | 3% | 2.4% | risk limit met |
+| Weld County Council - At-Large | Weld | targeted | 7,840 | 5.1% | 144 ballot cards | 3% | 2.7% | risk limit met |
+| Yuma - District Court Judge - 13th Judicial District - Christiansen | Yuma | county portion | 497 | 13.0% | 58 ballot cards | 3% | 2.4% | risk limit met |
 
 Sources: <https://www.sos.state.co.us/pubs/elections/RLA/2026/general/files/round2/>
 
 ## Georgia
 
-| Contest | Where | How chosen | Margin (votes) | Diluted margin | Sample | Outcome |
-|---|---|---|---|---|---|---|
-| US Senate | statewide | targeted | 755,387 | 17.9% | 20 batches (81,625 ballots) | risk limit met (p = 0.037) |
-| Governor | statewide | targeted | 362,993 | 8.6% | 37 batches (129,464 ballots) | risk limit met (p = 0.043) |
-| Lieutenant Governor | statewide | targeted | 497,504 | 11.8% | 28 batches (108,038 ballots) | risk limit met (p = 0.044) |
-| Secretary of State | statewide | targeted | 474,873 | 11.3% | 30 batches (114,944 ballots) | risk limit met (p = 0.041) |
-| Attorney General | statewide | targeted | 464,250 | 11.0% | 30 batches (114,944 ballots) | risk limit met (p = 0.044) |
-| Commissioner of Agriculture | statewide | targeted | 320,840 | 7.6% | 41 batches (149,948 ballots) | risk limit met (p = 0.046) |
-| US House of Representatives - District 1 | district | targeted | 7,655 | 2.8% | 67 batches (150,994 ballots) | risk limit met (p = 0.048) |
-| US House of Representatives - District 2 | district | targeted | 52,784 | 21.4% | 15 batches (34,396 ballots) | risk limit met (p = 0.037) |
-| US House of Representatives - District 3 | district | targeted | 55,384 | 17.0% | 19 batches (59,799 ballots) | risk limit met (p = 0.037) |
-| US House of Representatives - District 4 | district | targeted | 171,696 | 64.3% | 7 batches (23,290 ballots) | risk limit met (p = 0.019) |
-| US House of Representatives - District 5 | district | targeted | 245,060 | 79.0% | 7 batches (41,886 ballots) | risk limit met (p = 0.017) |
-| US House of Representatives - District 6 | district | targeted | 201,645 | 61.1% | 8 batches (20,086 ballots) | risk limit met (p = 0.022) |
-| US House of Representatives - District 7 | district | targeted | 42,167 | 12.2% | 25 batches (96,358 ballots) | risk limit met (p = 0.045) |
-| US House of Representatives - District 8 | district | targeted | 55,163 | 20.6% | 16 batches (32,112 ballots) | risk limit met (p = 0.034) |
-| US House of Representatives - District 9 | district | targeted | 57,333 | 18.4% | 19 batches (70,737 ballots) | risk limit met (p = 0.041) |
-| US House of Representatives - District 10 | district | targeted | 23,720 | 7.2% | 38 batches (104,184 ballots) | risk limit met (p = 0.044) |
-| US House of Representatives - District 11 | district | targeted | 35,263 | 10.6% | 29 batches (89,779 ballots) | risk limit met (p = 0.044) |
-| US House of Representatives - District 12 | district | targeted | 11,268 | 4.1% | 61 batches (83,809 ballots) | risk limit met (p = 0.047) |
-| US House of Representatives - District 13 | district | targeted | 185,414 | 59.1% | 8 batches (27,881 ballots) | risk limit met (p = 0.024) |
-| US House of Representatives - District 14 | district | targeted | 50,384 | 17.4% | 18 batches (62,909 ballots) | risk limit met (p = 0.040) |
+| Contest | Where | How chosen | Margin (votes) | Diluted margin | Sample | Risk limit | Measured risk | Outcome |
+|---|---|---|---|---|---|---|---|---|
+| US Senate | statewide | targeted | 755,387 | 17.9% | 20 batches (81,625 ballots) | 5% | 3.7% | risk limit met |
+| Governor | statewide | targeted | 362,993 | 8.6% | 37 batches (129,464 ballots) | 5% | 4.3% | risk limit met |
+| Lieutenant Governor | statewide | targeted | 497,504 | 11.8% | 28 batches (108,038 ballots) | 5% | 4.4% | risk limit met |
+| Secretary of State | statewide | targeted | 474,873 | 11.3% | 30 batches (114,944 ballots) | 5% | 4.1% | risk limit met |
+| Attorney General | statewide | targeted | 464,250 | 11.0% | 30 batches (114,944 ballots) | 5% | 4.4% | risk limit met |
+| Commissioner of Agriculture | statewide | targeted | 320,840 | 7.6% | 41 batches (149,948 ballots) | 5% | 4.6% | risk limit met |
+| US House of Representatives - District 1 | district | targeted | 7,655 | 2.8% | 67 batches (150,994 ballots) | 5% | 4.8% | risk limit met |
+| US House of Representatives - District 2 | district | targeted | 52,784 | 21.4% | 15 batches (34,396 ballots) | 5% | 3.7% | risk limit met |
+| US House of Representatives - District 3 | district | targeted | 55,384 | 17.0% | 19 batches (59,799 ballots) | 5% | 3.7% | risk limit met |
+| US House of Representatives - District 4 | district | targeted | 171,696 | 64.3% | 7 batches (23,290 ballots) | 5% | 1.9% | risk limit met |
+| US House of Representatives - District 5 | district | targeted | 245,060 | 79.0% | 7 batches (41,886 ballots) | 5% | 1.7% | risk limit met |
+| US House of Representatives - District 6 | district | targeted | 201,645 | 61.1% | 8 batches (20,086 ballots) | 5% | 2.2% | risk limit met |
+| US House of Representatives - District 7 | district | targeted | 42,167 | 12.2% | 25 batches (96,358 ballots) | 5% | 4.5% | risk limit met |
+| US House of Representatives - District 8 | district | targeted | 55,163 | 20.6% | 16 batches (32,112 ballots) | 5% | 3.4% | risk limit met |
+| US House of Representatives - District 9 | district | targeted | 57,333 | 18.4% | 19 batches (70,737 ballots) | 5% | 4.1% | risk limit met |
+| US House of Representatives - District 10 | district | targeted | 23,720 | 7.2% | 38 batches (104,184 ballots) | 5% | 4.4% | risk limit met |
+| US House of Representatives - District 11 | district | targeted | 35,263 | 10.6% | 29 batches (89,779 ballots) | 5% | 4.4% | risk limit met |
+| US House of Representatives - District 12 | district | targeted | 11,268 | 4.1% | 61 batches (83,809 ballots) | 5% | 4.7% | risk limit met |
+| US House of Representatives - District 13 | district | targeted | 185,414 | 59.1% | 8 batches (27,881 ballots) | 5% | 2.4% | risk limit met |
+| US House of Representatives - District 14 | district | targeted | 50,384 | 17.4% | 18 batches (62,909 ballots) | 5% | 4.0% | risk limit met |
 
 Sources: <https://mcusercontent.com/bb95d9c7cf4b94c9f44421f7c/files/>
 
 ## Maryland
 
-| Contest | Where | How chosen | Margin (votes) | Diluted margin | Sample | Outcome |
-|---|---|---|---|---|---|---|
-| Comptroller | statewide (24 jurisdictions) | random draw (by the State Administrator, Nov 12) | 872,900 | 38.3% | 9 batches (16,282 ballots) | risk limit met (p = 0.058) |
+| Contest | Where | How chosen | Margin (votes) | Diluted margin | Sample | Risk limit | Measured risk | Outcome |
+|---|---|---|---|---|---|---|---|---|
+| Comptroller | statewide (24 jurisdictions) | random draw (by the State Administrator, Nov 12) | 872,900 | 38.3% | 9 batches (16,282 ballots) | 10% | 5.8% | risk limit met |
 
 Sources: <https://elections.maryland.gov/voting_system/documents/gp26%20reports/2026-Gubernatorial-General-Election-Audit_Report.pdf>
 
@@ -244,9 +244,9 @@ Sources: <https://www.sos.nh.gov/sites/g/files/ehbemt561/files/media/media_docum
 
 ## Pennsylvania
 
-| Contest | Where | How chosen | Margin (votes) | Diluted margin | Sample | Outcome |
-|---|---|---|---|---|---|---|
-| Governor | statewide | targeted | 1,115,188 | 22.2% | 14 batches (5,752 ballots) | risk limit met (p = 0.069) |
+| Contest | Where | How chosen | Margin (votes) | Diluted margin | Sample | Risk limit | Measured risk | Outcome |
+|---|---|---|---|---|---|---|---|---|
+| Governor | statewide | targeted | 1,115,188 | 22.2% | 14 batches (5,752 ballots) | 10% | 6.9% | risk limit met |
 
 Sources: <https://www.pa.gov/content/dam/copapwp-pagov/en/vote/elections/risk-limiting-audit-reports/2026-general-election/audit-report-november-3-2026-general-election-2026-11-19t1653z.csv>
 
@@ -438,10 +438,10 @@ Sources: <https://scvotes.gov/wp-content/uploads/2026/11/EVCsPctsContests-1.pdf>
 
 ## Texas
 
-| Contest | Where | How chosen | Margin (votes) | Diluted margin | Sample | Outcome |
-|---|---|---|---|---|---|---|
-| U.S. Senator | statewide | targeted | 1,205,314 | 11.2% | 1,200 ballots | risk limit met (p = 0.005) |
-| U.S. Senate; Chief Justice, Supreme Court; one local race per county | each county using electronic equipment | targeted (statewide races by the Secretary of State; local race by each county) |  |  |  | not reported |
+| Contest | Where | How chosen | Margin (votes) | Diluted margin | Sample | Risk limit | Measured risk | Outcome |
+|---|---|---|---|---|---|---|---|---|
+| U.S. Senator | statewide | targeted | 1,205,314 | 11.2% | 1,200 ballots | 10% | 0.48% | risk limit met; 7 sampled ballots not found, counted for the loser |
+| U.S. Senate; Chief Justice, Supreme Court; one local race per county | each county using electronic equipment | targeted (statewide races by the Secretary of State; local race by each county) |  |  |  |  |  | not reported |
 
 Sources: <https://content.govdelivery.com/attachments/TXSOS/2026/11/20/file_attachments/3866638/audit-report-Texas-November-3-2026-General-Election-2026-11-20T1544Z.xlsx>, <https://www.sos.state.tx.us/about/newsreleases/2026/111626.shtml>
 

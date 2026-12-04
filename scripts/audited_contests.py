@@ -17,6 +17,10 @@ Fields (one row per audited contest, per state; see FIELDS):
   counties auditing the contest). diluted_margin = margin_votes / ballots_cast.
 - sample_size, sample_units: what was drawn (ballot cards, ballots, batches, precincts...);
   ballots_sampled gives ballots in sampled batches for batch audits.
+- measured_risk: for risk-limiting audits, the risk the audit reached at its end (added 2026-12-04):
+  the last round's p-value in an Arlo report, or for Colorado the Kaplan-Markov risk computed from
+  ColoradoRLA's sample and discrepancy counts (rla_sample_size.kaplan_markov_risk). The audit
+  stops once this is at or below the risk limit.
 
 Library use:
     from audited_contests import from_arlo_report, from_corla, read_manual, FIELDS
@@ -31,13 +35,15 @@ import xml.etree.ElementTree as ET
 import zipfile
 from pathlib import Path
 
+from rla_sample_size import kaplan_markov_risk
+
 ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "data" / "audited-contests.csv"
 MANUAL = ROOT / "data" / "audited-contests-manual.csv"
 
 FIELDS = ["state", "jurisdiction", "contest", "selection", "method", "risk_limit", "winners",
           "margin_votes", "ballots_cast", "diluted_margin", "sample_size", "sample_units",
-          "ballots_sampled", "rounds", "outcome", "source", "notes"]
+          "ballots_sampled", "rounds", "measured_risk", "outcome", "source", "notes"]
 
 # Machine-readable sources on disk: (state, parser, path relative to ROOT, public URL).
 ARLO_REPORTS = [
@@ -133,11 +139,41 @@ def from_arlo_report(path, state, source):
             "sample_units": units,
             "ballots_sampled": sum(int(r["Ballots Sampled"] or 0) for r in rr) if units == "batches" else "",
             "rounds": len(rr),
+            "measured_risk": f"{float(last['P-Value']):.4f}" if last.get("P-Value") else "",
             "outcome": ("risk limit met" if last.get("Risk Limit Met?") == "Yes" else "in progress")
             + (f" (p = {float(last['P-Value']):.3f})" if last.get("P-Value") else "") if rr else "not audited",
             "source": source, "notes": "",
         })
+    if "SAMPLED BALLOTS" in s and len(rows) == 1:
+        missing = arlo_sampled_ballots(path)[0].get("NOT_FOUND", 0)
+        if missing:
+            rows[0]["outcome"] += (f"; {missing} sampled ballots not found"
+                                   + (", counted for the loser" if method == "ballot polling" else ""))
     return rows
+
+
+def arlo_sampled_ballots(path):
+    """Tally the SAMPLED BALLOTS section of an Arlo ballot-polling or ballot-comparison report.
+
+    Added 2026-12-04 to document Texas's sample: ballots not found, sheets without the contest,
+    blanks and the audit boards' comments. Returns (counts, exceptions): counts maps each audit
+    result (comment stripped) to its number of draws, a ballot drawn twice counting twice;
+    exceptions lists every sampled ballot that wasn't audited or carries a comment, as
+    (jurisdiction, batch, position, status, result, comment).
+    """
+    counts, exceptions = {}, []
+    for r in arlo_sections(path).get("SAMPLED BALLOTS", []):
+        result_key = next((k for k in r if k.startswith("Audit Result")), None)
+        ticket_key = next((k for k in r if k.startswith("Ticket Numbers")), None)
+        draws = r[ticket_key].count(",") + 1 if ticket_key and r[ticket_key] else 1
+        result, _, comment = (r.get(result_key) or "").partition("; COMMENT: ")
+        status = r.get("Audited?", "")
+        key = result or status
+        counts[key] = counts.get(key, 0) + draws
+        if status != "AUDITED" or comment:
+            exceptions.append((r.get("Jurisdiction Name", ""), r.get("Batch Name", ""),
+                               r.get("Ballot Position", ""), status, result, comment))
+    return counts, exceptions
 
 
 # ---------------------------------------------------------------- minimal xlsx reader
@@ -226,6 +262,12 @@ def from_corla(contest_csv, results_xlsx, state, source, contests_by_county_csv=
             where = "; ".join(cs) if cs else ""
         m, cast = int(r["min_margin"]), int(r["ballot_card_count"])
         n = finals.get(name, int(r["audited_sample_count"]))
+        # Measured risk from the contest file's own counts; for a contest still in progress in that
+        # snapshot, the final sample from the results report with the snapshot's discrepancies.
+        c = {k: int(r[f"{k}_count"]) for k in ("one_vote_over", "two_vote_over", "one_vote_under", "two_vote_under")}
+        n_risk = int(r["audited_sample_count"]) if r["random_audit_status"] == "risk_limit_achieved" else n
+        risk = kaplan_markov_risk(m, cast, n_risk, c["one_vote_over"], c["two_vote_over"],
+                                  c["one_vote_under"], c["two_vote_under"], float(r["gamma"]))
         status = r["random_audit_status"]
         if status != "risk_limit_achieved" and name in finals:
             status = "risk_limit_achieved in round 2"
@@ -236,7 +278,7 @@ def from_corla(contest_csv, results_xlsx, state, source, contests_by_county_csv=
             "winners": r["winners"].strip('"'), "margin_votes": m, "ballots_cast": cast,
             "diluted_margin": f"{m / cast:.4f}" if cast else "",
             "sample_size": n, "sample_units": "ballot cards", "ballots_sampled": "",
-            "rounds": "", "outcome": status.replace("risk_limit_achieved", "risk limit met").replace("_", " "),
+            "rounds": "", "measured_risk": f"{risk:.4f}", "outcome": status.replace("risk_limit_achieved", "risk limit met").replace("_", " "),
             "source": source, "notes": "",
         })
     return rows

@@ -68,6 +68,47 @@ The posted report is an Excel file that stores the random seed as a number, whic
 55781838668306702000. The seed rolled on November 18 was 55781838668306731400. Publishing the seed
 as text keeps every digit, so anyone can reproduce the sample.
 
+#### What the 1,200 sampled ballot sheets showed
+
+The manifests list ballot *sheets*, so some draws landed on a sheet of a multi-page ballot that
+doesn't carry the Senate race. Per the report's sampled-ballot list:
+
+| Result | Sheets |
+|---|---|
+| James Talarico | 613 |
+| Ken Paxton | 494 |
+| Ted Brown | 20 |
+| Sheet without the U.S. Senate contest | 59 (Denton 30, Harris 13, Tarrant 11, Cameron 4, Comal 1) |
+| Not found | 7 |
+| Blank for U.S. Senate | 5 |
+| Invalid write-in | 2 |
+
+**The seven ballots not found** were counted as votes for the loser, as a risk-limiting audit
+should, so a missing ballot can only make the audit harder to pass:
+
+| County | Batch | Position in batch |
+|---|---|---|
+| Cameron | EV-Brownsville Public Library Box M2 31 | 959 |
+| Cameron | EV-UTRGV Student Union Salon Jacaranda Box 2 | 318 |
+| Harris | BBM Station 6 Tub 12 of 13 | 164 |
+| Harris | BBM Station 8 Tub 3 of 14 | 1107 |
+| Tarrant | SO-EV-City of Arlington South Service Center - (BTB0523) (Scan 2) | 2147 |
+| Tarrant | same batch | 13724 |
+| Tarrant | same batch | 13900 |
+
+Three of the seven are in one Tarrant County batch. A ballot that can't be found where the
+manifest says it is usually means the manifest's count or order doesn't match the container, so
+each county's explanation of these would show whether its manifests need correcting before the
+next audit.
+
+**One ballot was replaced.** Dallas County's draw was ballot 141 in batch "V0083B-Ministerios
+Charisma"; the audit board's comment reads "Per SOS ballot selection and location was changed.
+Pulled ballot 408 in Location V0083A." (a Talarico vote). Publishing the reason for the change,
+such as a manifest error found during retrieval, and how the replacement was chosen would let
+observers confirm that the sample stayed random.
+
+Tom Green County's board noted serial numbers for three ballots it audited (6378, 306 and 372).
+
 ### What would make the evidence even stronger?
 
 A random sample is evidence about the records it was drawn from and compared with only if those
