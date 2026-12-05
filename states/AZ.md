@@ -56,7 +56,7 @@ sample came from records fixed in advance (see
 
 ### Already happened (selections, seeds and draws)
 
-- **Wed Nov 4**: County hand count audit draws by the parties' county representatives (Yavapai Nov 6); counts Nov 4–10. All 15 counties' reports confirm the machine results: ten found no differences, five found differences of one to seven votes in a race, all within the designated margin, so none was expanded (see the [Arizona page](states/AZ.md)). · _official ([county reports](https://azsos.gov/elections/election-information/2026-election-info); copies in the site's evidence folder)_.
+- **Wed Nov 4**: County hand count audit draws by the parties' county representatives (Yavapai Nov 6); counts Nov 4–10. All 15 counties' reports confirm the machine results: ten found no differences, five found differences of one to seven votes in a race, all within the designated margin, so none was expanded (see the [Arizona page](AZ.md)). · _official ([county reports](https://azsos.gov/elections/election-information/2026-election-info); copies in the site's evidence folder)_.
 
 ### Full calendar, Nov 10 – Jan 2027
 

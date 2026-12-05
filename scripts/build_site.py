@@ -520,7 +520,8 @@ def short_outcome(t):
         return SHORT_OUTCOME[t2]
     if len(t2) <= 28:
         return t2
-    for head in ("risk limit met", "within expected margins", "pending", "matched"):
+    for head in ("risk limit met", "within expected margins", "pending", "small differences, explained",
+                 "matched"):
         if t2.startswith(head):
             return head
     if t2.startswith("hand tallies posted"):
@@ -800,7 +801,8 @@ def main():
     sd.mkdir(exist_ok=True)
     idx = [front("States"), "# States\n", "| State | 2026 dates listed | Watched pages |", "|---|---|---|"]
     for code, name in sorted(STATES.items(), key=lambda kv: kv[1]):
-        (sd / f"{code}.md").write_text(state_md(code, rows, watch, by))
+        # calendar rows link "states/XX.md" from the site root; a state page is already in states/
+        (sd / f"{code}.md").write_text(state_md(code, rows, watch, by).replace("](states/", "]("))
         n = sum(1 for s, c in rows if code in re.split(r"[ ,]+", c[1]))
         nw = sum(1 for w in watch if w["state"] == code)
         idx.append(f"| [{name}]({code}.md) | {n} | {nw} |")

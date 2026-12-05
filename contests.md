@@ -40,6 +40,7 @@ These are the elements of [evidence-based elections](https://www.stat.berkeley.e
 | <a href="#maryland">Maryland</a> | 1 | batch comparison (Arlo) | 10% | 5.8% | 9 batches |
 | <a href="#minnesota">Minnesota</a> | 10 | hand count |  |  | 6–223 precincts |
 | <a href="#new-hampshire">New Hampshire</a> | 9 | device audit |  |  | 1 device |
+| <a href="#north-carolina">North Carolina</a> | 1 | hand count |  |  | 200 precincts, early-voting sites and absentee groups |
 | <a href="#pennsylvania">Pennsylvania</a> | 1 | batch comparison | 10% | 6.9% | 14 batches |
 | <a href="#rhode-island">Rhode Island</a> | 2 | risk-limiting audit | 9% |  | 14 batches |
 | <a href="#south-carolina">South Carolina</a> | 170 | hand count |  |  | 1–2 early-voting centers; precincts; precincts and early-voting centers; wards |
@@ -369,6 +370,23 @@ Sources: <https://www.sos.mn.gov/elections-voting/how-elections-work/post-electi
 </div>
 
 Sources: <https://www.sos.nh.gov/sites/g/files/ehbemt561/files/media/media_document/2026-general-election-audit-report.pdf>
+
+## North Carolina
+
+<div class="table-scroll contests" markdown="1">
+
+| Contest | Where | How chosen | Margin (votes) | Diluted margin | Sample | Outcome |
+|---|---|---|---|---|---|---|
+| U.S. Senate | statewide (100 counties) | the top contest, counted in every county<sup><a href="#nc-1">1</a></sup> |  |  | 200 precincts, early-voting sites and absentee groups | small differences, explained<sup><a href="#nc-2">2</a></sup> |
+
+</div>
+
+<div class="table-notes">
+<p id="nc-1"><sup>1</sup> the top contest, counted in every county (per the State Board)</p>
+<p id="nc-2"><sup>2</sup> small differences, explained: 182 of 200 samples matched exactly and 16 differed by 3 votes or fewer, which the State Board attributes to unclear voter marks and hand-count mistakes. The two larger ones: in Avery County (5 and 7 votes) the State Board blames distractions during the hand count; in Halifax County, ballots re-fed after a scanner jam made the machine count 12 and 4 votes too high, a real counting error that the audit caught (the report doesn't say whether it was corrected). Too small to affect a statewide outcome; not a risk-limiting audit, so it gives no measured confidence in the outcome</p>
+</div>
+
+Sources: <https://s3.amazonaws.com/dl.ncsbe.gov/State_Board_Meeting_Docs/2026-11-24/Canvass/Post-Election_Audit_Report_November_2026.pdf>
 
 ## Pennsylvania
 

@@ -12,9 +12,12 @@ title: Ohio
 
 - **Ottawa County** recounted its part of Ohio House District 44 by machine on December 2: Fournier
   1,479, Schimmel 2,112, Stough 109, the same as its official canvass of November 16.
-- **Lucas County** recounts District 44 and Sylvania Issue 14 starting Thursday, December 3, 8:30 am
-  ET (13:30 UTC), at the Early Vote Center, 3737 W. Sylvania Ave., Toledo (board notice of November
-  25).
+- **Lucas County** recounted District 44 and Sylvania Issue 14 from Thursday, December 3, and
+  certified the recounts late Friday, December 4. They confirmed the corrected outcomes: Fournier
+  wins District 44 and Issue 14 passes. Some ballots were hand-counted because repeated handling
+  had left them too worn to run through a scanner. The county's post-election audit, monitored by
+  the Secretary of State's office, was expected to begin the following week
+  ([WTOL, Dec 4](https://www.wtol.com/article/news/politics/elections/recount-confirms-flipped-outcomes-in-district-44-race-sylvania-issue-14-ohio-lucas-county/512-fd6d8d12-2a94-429e-a8f4-cb6ab0cbb3dc)).
 - **The post-election audit** under
   [R.C. 3505.331](https://codes.ohio.gov/ohio-revised-code/section-3505.331) hand-counts at least
   three contests and is compared with the certified results. It begins at least six days after the
@@ -101,10 +104,14 @@ Wanted: Lucas County's complete cast vote record, and its audit notice and resul
 
 - **Nov 24**: County canvass complete. · _computed_. <https://codes.ohio.gov/ohio-revised-code/section-3505.32>
 - **from Nov 30**: Audit may begin (6 days after results are declared). · _computed_. <https://codes.ohio.gov/ohio-revised-code/section-3505.331>
-- **Dec 1**: Lucas County amends and recertifies its results, adding 2,567 early in-person ballots left out of the certified count; Ohio House District 44's winner changes (see the [Ohio page](states/OH.md)). · _official_. <https://www.13abc.com/2026/12/02/lucas-county-board-elections-apologizes-after-2567-early-voting-ballots-omitted-then-amended/>
+- **Dec 1**: Lucas County amends and recertifies its results, adding 2,567 early in-person ballots left out of the certified count; Ohio House District 44's winner changes (see the [Ohio page](OH.md)). · _official_. <https://www.13abc.com/2026/12/02/lucas-county-board-elections-apologizes-after-2567-early-voting-ballots-omitted-then-amended/>
 - **Dec 2**: Ottawa County recounts its part of House District 44: no change. · _official_. <https://boe.ottawa.oh.gov/wp-content/uploads/2026/12/44th-District-Recount-results-for-Nov.-3-2026-election.pdf>
 - **Dec 3**: Lucas County recounts House District 44 and Sylvania Issue 14, from 8:30 am ET (13:30 UTC), Early Vote Center, 3737 W. Sylvania Ave., Toledo; its audit follows once the recounts are certified. · _official_. <https://www.lucascountyohiovotes.gov/public_notices/index.php>
 - **Dec 15**: Audit complete (if results declared Nov 24). · _computed_. <https://codes.ohio.gov/ohio-revised-code/section-3505.331>
+
+_Not yet confirmed by an official source:_
+
+- Fri Dec 4: Lucas County certifies its recounts of House District 44 and Sylvania Issue 14, confirming the corrected outcomes (Fournier wins District 44; Issue 14 passes); some ballots were hand-counted because they had become too worn to run through a scanner. Its post-election audit, monitored by the state, is expected to begin the next week. · _news (WTOL)_. <https://www.wtol.com/article/news/politics/elections/recount-confirms-flipped-outcomes-in-district-44-race-sylvania-issue-14-ohio-lucas-county/512-fd6d8d12-2a94-429e-a8f4-cb6ab0cbb3dc>
 
 ## Watched pages
 

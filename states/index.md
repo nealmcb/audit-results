@@ -41,9 +41,9 @@ title: States
 | [New Jersey](NJ.md) | 2 | 0 |
 | [New Mexico](NM.md) | 2 | 1 |
 | [New York](NY.md) | 3 | 0 |
-| [North Carolina](NC.md) | 3 | 1 |
+| [North Carolina](NC.md) | 4 | 1 |
 | [North Dakota](ND.md) | 5 | 1 |
-| [Ohio](OH.md) | 6 | 0 |
+| [Ohio](OH.md) | 7 | 0 |
 | [Oklahoma](OK.md) | 0 | 0 |
 | [Oregon](OR.md) | 4 | 1 |
 | [Pennsylvania](PA.md) | 4 | 3 |
