@@ -187,7 +187,7 @@ def access_rows(watch, by):
                      "turned": len(turned), "auto": len(auto), "hand": hand,
                      "first": datetime.date.fromisoformat(turned[0]["time"][:10]).strftime("%b %-d"), "last_ok": next((r["time"][:10] for r in reversed(auto)
                                                                        if not r.get("blocked") and r.get("status")), "")})
-    return rows, svc.get("other_pages", [])
+    return rows, sorted(svc.get("other_pages", []), key=lambda o: (o["state"], o["url"]))
 
 
 def access_md(watch, by):

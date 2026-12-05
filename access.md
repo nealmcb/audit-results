@@ -68,10 +68,10 @@ Found during searches; not watched on a schedule.
 
 | State | Page | What the site sent | Service |
 |---|---|---|---|
-| [OH](states/OH.md) | [lucascountyohiovotes.gov](https://www.lucascountyohiovotes.gov/public_notices/index.php): Lucas County Board of Elections public notices | 403 "Forbidden" | Cloudflare |
 | [FL](states/FL.md) | [colliervotes.gov](https://www.colliervotes.gov/DocumentCenter/View/1973/2026-General-Canvassing-Board-Calendar-PDF): Collier County canvassing board calendar | 403 "Forbidden" | not identified |
-| [OR](states/OR.md) | [sos.oregon.gov](https://sos.oregon.gov/voting/pages/current-election.aspx): Oregon current-election page | connection reset | not identified |
 | [GA](states/GA.md) | [sos.ga.gov](https://sos.ga.gov/news/raffensperger-releases-additional-statewide-audit-confirming-every-election-outcome): Georgia's ballot image audit release | 403 "Forbidden" | Cloudflare |
+| [OH](states/OH.md) | [lucascountyohiovotes.gov](https://www.lucascountyohiovotes.gov/public_notices/index.php): Lucas County Board of Elections public notices | 403 "Forbidden" | Cloudflare |
+| [OR](states/OR.md) | [sos.oregon.gov](https://sos.oregon.gov/voting/pages/current-election.aspx): Oregon current-election page | connection reset | not identified |
 
 </div>
 
