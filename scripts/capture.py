@@ -115,8 +115,16 @@ NOISE = [
     re.compile(r"\b\d{1,2}/\d{1,2}/\d{2,4} +\d{1,2}:\d{2}(?::\d{2})? *[AP]M\b", re.I),
     # South Carolina's live count of registered voters
     re.compile(r"\b\d{1,3}(?:,\d{3})+ Current number of registered voters", re.I),
-    # a spam-trap form field whose label rotates between loads ("CAPTCHA Comments", "CAPTCHA Email")
-    re.compile(r"CAPTCHA \w+ This field is for validation purposes"),
+
+]
+
+
+# Text removed outright, not replaced by a marker, because it also moves around the page between loads.
+REMOVE = [
+    # a spam-trap form field (Gravity Forms "honeypot") whose label rotates between loads and which
+    # sits at a different place in the form each time: "CAPTCHA Comments" on South Carolina's audit
+    # page in November 2026, plain "Phone", "LinkedIn", "Company", "Instagram" from December 7
+    re.compile(r"(?:CAPTCHA )?[\w-]+ This field is for validation purposes and should be left unchanged\."),
 ]
 
 
@@ -194,6 +202,8 @@ def text_hash(body, ctype):
     s = re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", s))).strip()
     for rx in NOISE:
         s = rx.sub("~", s)
+    for rx in REMOVE:
+        s = rx.sub(" ", s)
     return hashlib.sha256(s.encode()).hexdigest()
 
 
