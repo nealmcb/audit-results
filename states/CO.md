@@ -48,7 +48,7 @@ _Not yet confirmed by an official source:_
 
 ## Watched pages
 
-- <https://www.sos.state.co.us/pubs/elections/auditCenter.html> (RLA files: target contests, manifests, CVR hash values, seed (seed Nov 16); fetched regularly; 8 saved copies)
+- <https://www.sos.state.co.us/pubs/elections/auditCenter.html> (RLA files: target contests, manifests, CVR hash values, seed (seed Nov 16); [turns away automatic capture](../access.md); 8 saved copies)
 - <https://www.sos.state.co.us/pubs/elections/RLA/2026/general/riskLimit.html> (risk-limit notice (3%); fetched regularly; 2 saved copies)
 - <https://www.sos.state.co.us/pubs/elections/RLA/2026/general/files/2026GeneralRLAContestList.xlsx> (target contests; fetched regularly; 1 saved copy)
 - <https://www.sos.state.co.us/pubs/elections/RLA/2026/general/countyManifest.html> (county ballot manifests; fetched regularly; 1 saved copy)
@@ -74,8 +74,8 @@ _Not yet confirmed by an official source:_
 - <https://www.sos.state.co.us/pubs/elections/RLA/2026/general/files/round2/resultsReport.xlsx> (audit results report, round 2; fetched regularly; 1 saved copy)
 - <https://www.sos.state.co.us/pubs/elections/RLA/2026/general/files/round2/stateGeneral.xlsx> (state audit report, round 2; fetched regularly; 1 saved copy)
 - <https://content.govdelivery.com/accounts/COSOS/bulletins/431cb69> (release: statewide RLA complete Nov 19; fetched regularly; 1 saved copy)
-- <https://content.govdelivery.com/accounts/COSOS/bulletins/431cd09> (Colorado statewide certification release, Nov 27; fetched regularly; 1 saved copy)
-- <https://content.govdelivery.com/accounts/COBOULDER/bulletins/43407ee> (Boulder County results after RLA, Nov 24; fetched regularly; 1 saved copy)
+- <https://content.govdelivery.com/accounts/COSOS/bulletins/431cd09> (Colorado statewide certification release, Nov 27; [turns away automatic capture](../access.md); 1 saved copy)
+- <https://content.govdelivery.com/accounts/COBOULDER/bulletins/43407ee> (Boulder County results after RLA, Nov 24; [turns away automatic capture](../access.md); 1 saved copy)
 
 ## In the news
 

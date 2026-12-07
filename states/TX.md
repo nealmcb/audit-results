@@ -152,7 +152,7 @@ _Not yet confirmed by an official source:_
 ## Watched pages
 
 - <https://www.sos.texas.gov/elections/forms/seminar/2026/planning-risk-limiting-audits.pdf> (first SB 827 RLA Nov 19-20; [turns away automatic capture](../access.md); 1 saved copy)
-- <https://www.sos.texas.gov/elections/> (RLA seed event notice; fetched regularly; 1 saved copy)
+- <https://www.sos.texas.gov/elections/> (RLA seed event notice; [turns away automatic capture](../access.md); 1 saved copy)
 - <https://www.sos.state.tx.us/about/newsreleases/2026/111626.shtml> (release: seed generated Nov 18, 2:30 pm CT; U.S. Senate; fetched regularly; 5 saved copies)
 - <https://www.sos.state.tx.us/elections/fad/index.shtml> (SOS Audit Program page, where RLA results are expected; fetched regularly; 4 saved copies)
 
