@@ -33,13 +33,17 @@ title: Maryland
 
 - <https://elections.maryland.gov/elections/2026/2026_Election_Calendar.pdf> (RLA contest selection Nov 23, due Dec 2; fetched regularly; 2 saved copies)
 - <https://elections.maryland.gov/voting_system/ballot_audit_plan_manual.html> (RLA results and ceremony posting; fetched regularly; 4 saved copies)
-- <https://elections.maryland.gov/voting_system/ballot_audit_plan.html> (2026 audit plan; fetched regularly; 4 saved copies)
-- <https://www.aacounty.org/elections/meeting-calendar/2026-general-election-risk-limiting-audit> (Anne Arundel County RLA notice, Dec 1; batches and counts to be posted; [turns away automatic capture](../access.md); 1 saved copy)
+- <https://elections.maryland.gov/voting_system/ballot_audit_plan.html> (2026 audit plan; fetched regularly; 5 saved copies)
+- <https://www.aacounty.org/elections/meeting-calendar/2026-general-election-risk-limiting-audit> (Anne Arundel County RLA notice, Dec 1; batches and counts to be posted; fetched regularly; 1 saved copy)
 
 ## In the news
 
 Articles and posts from the site's [news log](../news.md), newest first. They are leads, not evidence: the dates above rest on official sources where we have them.
 
+- 2026-12-07 · The Maryland Wire: [Wired Maryland: Claire Ernst - by J. Barry O'Connell](https://www.themarylandwire.com/p/wired-maryland-claire-ernst)
+- 2026-12-05 · The BayNet: [Maryland Certifies 2026 Election Results, Making Question 3 Redistricting Win Official](https://thebaynet.com/maryland-certifies-2026-election-results-making-question-3-redistricting-win-official/)
+- 2026-12-05 · Wisevoter: [Maryland Certifies 2026 General Election Results - Wisevoter](https://wisevoter.com/world/us/md/2026/12/05/maryland-certifies-2026-general-election-results)
+- 2026-12-04 · t.co / X: [Counted Later, Decided Later: How Mail Ballots Reversed Five Maryland Seats While Israel ...](https://t.co/NaKuXZDVa1)
 - 2026-11-30 · Anne Arundel County Government: [2026 General Election Risk Limiting Audit \| Anne Arundel County Government](https://www.aacounty.org/elections/meeting-calendar/2026-general-election-risk-limiting-audit)
 - 2026-11-30 · The BayNet: [Maryland Begins Random Ballot Audit To Verify 2026 Election Results - The BayNet](https://thebaynet.com/maryland-begins-random-ballot-audit-to-verify-2026-election-results/)
 - 2026-11-30 · Wisevoter: [Maryland Begins Risk-Limiting Audit of 2026 Election - Wisevoter](https://wisevoter.com/world/us/md/2026/11/24/maryland-risk-limiting-audit-2026-election)

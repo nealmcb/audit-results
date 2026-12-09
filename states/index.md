@@ -46,7 +46,7 @@ title: States
 | [Ohio](OH.md) | 7 | 0 |
 | [Oklahoma](OK.md) | 0 | 0 |
 | [Oregon](OR.md) | 4 | 1 |
-| [Pennsylvania](PA.md) | 4 | 3 |
+| [Pennsylvania](PA.md) | 5 | 3 |
 | [Rhode Island](RI.md) | 5 | 1 |
 | [South Carolina](SC.md) | 2 | 2 |
 | [South Dakota](SD.md) | 0 | 0 |

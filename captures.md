@@ -14,7 +14,7 @@ https://azsos.gov/node/876
 
 hand count before canvass
 
-Watched since 2026-11-10T15:17:39Z. The site has turned away every automatic fetch (HTTP 403, "Forbidden"), so copies have to be saved by a person in a web browser; see [Pages that turn away automatic capture](access.md).
+Watched since 2026-11-10T15:17:39Z. The site has turned away every automatic fetch (HTTP 403, "Forbidden", curl: (6) Could not resolve host: azsos.gov), so copies have to be saved by a person in a web browser; see [Pages that turn away automatic capture](access.md).
 
 ## CA: ca-1pct-manual-tally
 
@@ -34,7 +34,7 @@ https://www.arapahoeco.gov/_assets_/plugins/revizeCalendar/calendar_data_handler
 
 county calendar event data: RLA Wed Nov 18, canvass Fri Nov 20 (events 351, 352)
 
-Watched since 2026-11-17T01:29:58Z; fetched successfully until 2026-12-02T12:09:44Z, turned away since (HTTP curl: (7) Failed to connect to www.arapahoeco.gov port 443 after 92 ms: No route to host); see [Pages that turn away automatic capture](access.md).
+Watched since 2026-11-17T01:29:58Z; fetched successfully until 2026-12-02T12:09:44Z, turned away since (HTTP 403, "Forbidden"); see [Pages that turn away automatic capture](access.md).
 
 | Changed at (UTC) | sha256 | Copy |
 |---|---|---|
@@ -47,7 +47,7 @@ https://www.sos.state.co.us/pubs/elections/auditCenter.html
 
 RLA files: target contests, manifests, CVR hash values, seed (seed Nov 16)
 
-Watched since 2026-11-13T20:01:55Z; fetched successfully until 2026-12-06T12:37:34Z, turned away since (HTTP curl: (6) Could not resolve host: www.sos.state.co.us); see [Pages that turn away automatic capture](access.md).
+Watched since 2026-11-13T20:01:55Z.
 
 | Changed at (UTC) | sha256 | Copy |
 |---|---|---|
@@ -66,7 +66,7 @@ https://content.govdelivery.com/accounts/COBOULDER/bulletins/43407ee
 
 Boulder County results after RLA, Nov 24
 
-Watched since 2026-11-30T20:29:03Z; fetched successfully until 2026-12-06T12:37:45Z, turned away since (HTTP curl: (7) Failed to connect to content.govdelivery.com port 443 after 5 ms: No route to host); see [Pages that turn away automatic capture](access.md).
+Watched since 2026-11-30T20:29:03Z.
 
 | Changed at (UTC) | sha256 | Copy |
 |---|---|---|
@@ -78,7 +78,7 @@ https://content.govdelivery.com/accounts/COSOS/bulletins/431cd09
 
 Colorado statewide certification release, Nov 27
 
-Watched since 2026-11-30T20:29:01Z; fetched successfully until 2026-12-06T12:37:42Z, turned away since (HTTP curl: (7) Failed to connect to content.govdelivery.com port 443 after 26 ms: No route to host); see [Pages that turn away automatic capture](access.md).
+Watched since 2026-11-30T20:29:01Z.
 
 | Changed at (UTC) | sha256 | Copy |
 |---|---|---|
@@ -379,7 +379,7 @@ https://www.dcboe.org/getContentAsset/13a662ac-2a85-4d4a-9540-2de88e176abc/5ebbd
 
 audit Nov 21
 
-Watched since 2026-11-10T15:17:44Z.
+Watched since 2026-11-10T15:17:44Z; fetched successfully until 2026-12-08T22:59:45Z, turned away since (HTTP 500); see [Pages that turn away automatic capture](access.md).
 
 | Changed at (UTC) | sha256 | Copy |
 |---|---|---|
@@ -391,7 +391,7 @@ https://www.claytoncountyga.gov/news/risk-limiting-audit-november-3-2026-general
 
 county RLA notice: starts Nov 12, 12 pm
 
-Watched since 2026-11-12T05:25:03Z. The site has turned away every automatic fetch (HTTP 307), so copies have to be saved by a person in a web browser; see [Pages that turn away automatic capture](access.md).
+Watched since 2026-11-12T05:25:03Z. The site has turned away every automatic fetch (HTTP 307, curl: (6) Could not resolve host: www.claytoncountyga.gov), so copies have to be saved by a person in a web browser; see [Pages that turn away automatic capture](access.md).
 
 ## GA: ga-cobb-certification-release
 
@@ -451,7 +451,7 @@ https://www.forsythco.com/government/departments/voter-registrations-elections/c
 
 RLA results to be posted here
 
-Watched since 2026-11-12T05:24:55Z; fetched successfully until 2026-12-06T12:37:32Z, turned away since (HTTP curl: (6) Could not resolve host: www.forsythco.com); see [Pages that turn away automatic capture](access.md).
+Watched since 2026-11-12T05:24:55Z.
 
 | Changed at (UTC) | sha256 | Copy |
 |---|---|---|
@@ -567,6 +567,7 @@ Watched since 2026-11-12T05:24:58Z.
 | 2026-12-03T07:14:21Z | `f687b86ecd7d4247…` | [20261203T071421Z.html](captures/ga-richmond-rla-notice/20261203T071421Z.html) |
 | 2026-12-05T11:00:25Z | `53356d04f7ba7080…` | [20261205T110025Z.html](captures/ga-richmond-rla-notice/20261205T110025Z.html) |
 | 2026-12-06T14:37:49Z | `eba0aee92159d656…` | [20261206T143749Z.html](captures/ga-richmond-rla-notice/20261206T143749Z.html) |
+| 2026-12-07T18:25:12Z | `58b365e8572bafa7…` | [20261207T182512Z.html](captures/ga-richmond-rla-notice/20261207T182512Z.html) |
 
 ## GA: ga-sos-audit-information
 
@@ -598,7 +599,7 @@ https://sos.ga.gov/news/historic-number-risk-limiting-audits-confirm-election-ou
 
 SOS release: RLAs confirm outcomes
 
-Watched since 2026-11-20T02:47:56Z. The site has turned away every automatic fetch (HTTP 403, "Forbidden"), so copies have to be saved by a person in a web browser; see [Pages that turn away automatic capture](access.md).
+Watched since 2026-11-20T02:47:56Z. The site has turned away every automatic fetch (HTTP 403, "Forbidden", curl: (6) Could not resolve host: sos.ga.gov), so copies have to be saved by a person in a web browser; see [Pages that turn away automatic capture](access.md).
 
 ## KS: ks-audit-dates-xlsx
 
@@ -643,7 +644,7 @@ https://www.aacounty.org/elections/meeting-calendar/2026-general-election-risk-l
 
 Anne Arundel County RLA notice, Dec 1; batches and counts to be posted
 
-Watched since 2026-11-30T20:28:58Z; fetched successfully until 2026-12-06T12:37:39Z, turned away since (HTTP curl: (7) Failed to connect to www.aacounty.org port 443 after 5044 ms: No route to host); see [Pages that turn away automatic capture](access.md).
+Watched since 2026-11-30T20:28:58Z.
 
 | Changed at (UTC) | sha256 | Copy |
 |---|---|---|
@@ -663,6 +664,7 @@ Watched since 2026-11-10T15:19:29Z.
 | 2026-11-10T15:50:39Z | `a53fbacfb6d3571d…` | [20261110T155039Z.html](captures/md-ballot-audit-plan/20261110T155039Z.html) |
 | 2026-11-17T18:50:49Z | `83400ec8810d111c…` | [20261117T185049Z.html](captures/md-ballot-audit-plan/20261117T185049Z.html) |
 | 2026-11-17T19:21:57Z | `9858b0ea8c07f733…` | [20261117T192157Z.html](captures/md-ballot-audit-plan/20261117T192157Z.html) |
+| 2026-12-08T22:59:52Z | `4eaebcc84fd86e02…` | [20261208T225952Z.html](captures/md-ballot-audit-plan/20261208T225952Z.html) |
 
 ## MD: md-rla-page
 
@@ -709,7 +711,7 @@ https://www.ncsbe.gov/press-release-terms/election-results
 
 Nov 4 sample selection release
 
-Watched since 2026-11-10T15:17:26Z; fetched successfully until 2026-12-06T12:37:29Z, turned away since (HTTP curl: (6) Could not resolve host: www.ncsbe.gov); see [Pages that turn away automatic capture](access.md).
+Watched since 2026-11-10T15:17:26Z.
 
 | Changed at (UTC) | sha256 | Copy |
 |---|---|---|
@@ -918,18 +920,6 @@ Watched since 2026-11-10T15:17:36Z.
 | 2026-12-04T12:23:27Z | `eab6a7290eb1bc4a…` | [20261204T122327Z.html](captures/sc-election-audits/20261204T122327Z.html) |
 | 2026-12-04T13:53:48Z | `213e1e367db615cc…` | [20261204T135348Z.html](captures/sc-election-audits/20261204T135348Z.html) |
 | 2026-12-07T05:56:51Z | `12b8563033e6efff…` | [20261207T055651Z.html](captures/sc-election-audits/20261207T055651Z.html) |
-| 2026-12-07T06:26:54Z | `78b97f77a3940854…` | [20261207T062654Z.html](captures/sc-election-audits/20261207T062654Z.html) |
-| 2026-12-07T06:57:01Z | `c646e7c44c53d0c5…` | [20261207T065701Z.html](captures/sc-election-audits/20261207T065701Z.html) |
-| 2026-12-07T07:27:05Z | `31985e49dd4d2a2d…` | [20261207T072705Z.html](captures/sc-election-audits/20261207T072705Z.html) |
-| 2026-12-07T07:57:09Z | `23371981375716e2…` | [20261207T075709Z.html](captures/sc-election-audits/20261207T075709Z.html) |
-| 2026-12-07T08:27:15Z | `2f150a5c3a6e1488…` | [20261207T082715Z.html](captures/sc-election-audits/20261207T082715Z.html) |
-| 2026-12-07T08:57:18Z | `e4819895dca89aec…` | [20261207T085718Z.html](captures/sc-election-audits/20261207T085718Z.html) |
-| 2026-12-07T09:27:22Z | `a5e9e1f4414ab114…` | [20261207T092722Z.html](captures/sc-election-audits/20261207T092722Z.html) |
-| 2026-12-07T09:57:26Z | `55570d611ad42052…` | [20261207T095726Z.html](captures/sc-election-audits/20261207T095726Z.html) |
-| 2026-12-07T10:28:09Z | `066d069dad8855f0…` | [20261207T102809Z.html](captures/sc-election-audits/20261207T102809Z.html) |
-| 2026-12-07T11:00:35Z | `5b3274f5dc05cdea…` | [20261207T110035Z.html](captures/sc-election-audits/20261207T110035Z.html) |
-| 2026-12-07T11:30:38Z | `a4944013e0f9eeaa…` | [20261207T113038Z.html](captures/sc-election-audits/20261207T113038Z.html) |
-| 2026-12-07T12:00:41Z | `1dcbc75a30633394…` | [20261207T120041Z.html](captures/sc-election-audits/20261207T120041Z.html) |
 
 ## SC: sc-hand-count-audit-2026
 
@@ -952,7 +942,7 @@ https://www.sos.texas.gov/elections/
 
 RLA seed event notice
 
-Watched since 2026-11-10T15:17:05Z; fetched successfully until 2026-12-06T12:37:26Z, turned away since (HTTP curl: (6) Could not resolve host: www.sos.texas.gov); see [Pages that turn away automatic capture](access.md).
+Watched since 2026-11-10T15:17:05Z.
 
 | Changed at (UTC) | sha256 | Copy |
 |---|---|---|

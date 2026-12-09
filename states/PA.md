@@ -41,6 +41,7 @@ Wanted: Arlo's list of batches for each county, and the manifests and results wh
 - **Nov 13**: DoS RLA dice roll, livestreamed (Governor); recording on PACast. · _official_. <https://pacast.com/m?p=30256>
 - **Nov 19**: RLA of the Governor contest complete: batch comparison at a 10% risk limit; 14 batches (5,752 ballots) in 8 counties, each hand tally equal to the reported count; risk limit met in round 1 (p-value 0.069); round ended 16:52 UTC Nov 19. · _official_. <https://www.pa.gov/content/dam/copapwp-pagov/en/vote/elections/risk-limiting-audit-reports/2026-general-election/audit-report-november-3-2026-general-election-2026-11-19t1653z.csv>
 - **Nov 23**: Counties certify results to the Department of State. · _official_. <https://www.pa.gov/agencies/dos/newsroom/risk-limiting-audit-2026-general-election>
+- **Tue Dec 8**: Secretary of the Commonwealth certifies the general election, after both audits: the 2% statistical recount in every county and the RLA of the Governor contest. · _official_. <https://www.pa.gov/agencies/dos/newsroom/secretary-certifies-2026-general-election-results->
 
 ## Watched pages
 
@@ -52,6 +53,11 @@ Wanted: Arlo's list of batches for each county, and the manifests and results wh
 
 Articles and posts from the site's [news log](../news.md), newest first. They are leads, not evidence: the dates above rest on official sources where we have them.
 
+- 2026-12-09 · Commonwealth of Pennsylvania: [Secretary of the Commonwealth Certifies 2026 General Election Results \| Department of State](https://www.pa.gov/agencies/dos/newsroom/secretary-certifies-2026-general-election-results-)
+- 2026-12-09 · FOX43: [Secretary of the Commonwealth certifies 2026 general election results \| fox43.com](https://www.fox43.com/article/news/politics/elections/secretary-of-the-commonwealth-certifies-2026-general-election-results/521-d70f1434-5141-44c5-9c6a-a7f6a1ff96a8)
+- 2026-12-09 · Yahoo: [Secretary of the Commonwealth certifies 2026 general election results - Yahoo](https://www.yahoo.com/news/politics/articles/secretary-commonwealth-certifies-2026-general-004409460.html)
+- 2026-12-09 · PennWatch: [Pennsylvania certifies 2026 general election results after two audits - PennWatch](https://pennwatch.org/pennsylvania-certifies-2026-general-election-results-after-two-audits/)
+- 2026-12-09 · Wisevoter: [Pennsylvania Certifies 2026 General Election Results - Wisevoter](https://wisevoter.com/world/us/pa/2026/12/08/pennsylvania-certifies-2026-general-election)
 - 2026-11-19 · Votebeat (via NewsBreak): [In a rarity, petitioners in every precinct of Pennsylvania's 41st House District have requested a recount](https://www.newsbreak.com/votebeat-1724509/5015716147824-in-a-rarity-petitioners-in-every-precinct-of-pennsylvania-s-41st-house-district-have-requested-a-recount)
 - 2026-11-17 · Pennsylvania Capital-Star: [State Department conducts risk-limiting audit of the election - Pennsylvania Capital-Star](https://penncapital-star.com/election-2026/state-department-conducts-risk-limiting-audit-of-the-election/)
 - 2026-11-16 · 90.5 WESA: [State creates random number for post-election audit - 90.5 WESA](https://www.wesanews.org/politics-government/2026-11-15/state-creates-random-number-post-election-audit)

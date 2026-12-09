@@ -48,7 +48,7 @@ _Not yet confirmed by an official source:_
 
 ## Watched pages
 
-- <https://www.sos.state.co.us/pubs/elections/auditCenter.html> (RLA files: target contests, manifests, CVR hash values, seed (seed Nov 16); [turns away automatic capture](../access.md); 8 saved copies)
+- <https://www.sos.state.co.us/pubs/elections/auditCenter.html> (RLA files: target contests, manifests, CVR hash values, seed (seed Nov 16); fetched regularly; 8 saved copies)
 - <https://www.sos.state.co.us/pubs/elections/RLA/2026/general/riskLimit.html> (risk-limit notice (3%); fetched regularly; 2 saved copies)
 - <https://www.sos.state.co.us/pubs/elections/RLA/2026/general/files/2026GeneralRLAContestList.xlsx> (target contests; fetched regularly; 1 saved copy)
 - <https://www.sos.state.co.us/pubs/elections/RLA/2026/general/countyManifest.html> (county ballot manifests; fetched regularly; 1 saved copy)
@@ -74,13 +74,16 @@ _Not yet confirmed by an official source:_
 - <https://www.sos.state.co.us/pubs/elections/RLA/2026/general/files/round2/resultsReport.xlsx> (audit results report, round 2; fetched regularly; 1 saved copy)
 - <https://www.sos.state.co.us/pubs/elections/RLA/2026/general/files/round2/stateGeneral.xlsx> (state audit report, round 2; fetched regularly; 1 saved copy)
 - <https://content.govdelivery.com/accounts/COSOS/bulletins/431cb69> (release: statewide RLA complete Nov 19; fetched regularly; 1 saved copy)
-- <https://content.govdelivery.com/accounts/COSOS/bulletins/431cd09> (Colorado statewide certification release, Nov 27; [turns away automatic capture](../access.md); 1 saved copy)
-- <https://content.govdelivery.com/accounts/COBOULDER/bulletins/43407ee> (Boulder County results after RLA, Nov 24; [turns away automatic capture](../access.md); 1 saved copy)
+- <https://content.govdelivery.com/accounts/COSOS/bulletins/431cd09> (Colorado statewide certification release, Nov 27; fetched regularly; 1 saved copy)
+- <https://content.govdelivery.com/accounts/COBOULDER/bulletins/43407ee> (Boulder County results after RLA, Nov 24; fetched regularly; 1 saved copy)
 
 ## In the news
 
 Articles and posts from the site's [news log](../news.md), newest first. They are leads, not evidence: the dates above rest on official sources where we have them.
 
+- 2026-12-09 · Rocky Mountain Voice: [County clerks once could order a hand count. SB22-153 took that away](https://rockymountainvoice.com/2026/12/08/colorado-hand-count-2005/)
+- 2026-12-05 · Rocky Mountain Voice: ["Magic RLA dust": What Philip Stark warns against, and what the state does](https://rockymountainvoice.com/2026/12/04/philip-stark-colorado-rla/)
+- 2026-12-04 · Rocky Mountain Voice: [Colorado risk-limiting audit: The ballots it never checks - Rocky Mountain Voice](https://rockymountainvoice.com/2026/12/03/colorado-risk-limiting-audit/)
 - 2026-11-30 · Rocky Mountain Voice: [Colorado election audits: Hand count denied after 2022 law - Rocky Mountain Voice](https://rockymountainvoice.com/2026/11/27/chaffee-audits-hand-count/)
 - 2026-11-05 · Jefferson County, CO: [Commissioner Zenzinger: Making Your Voice Heard This Election Season](https://www.jeffco.us/m/NewsFlash/Home/Detail/2664)
 

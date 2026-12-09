@@ -53,5 +53,5 @@ printouts match what voters chose.
 ## Watched pages
 
 - <https://scvotes.gov/hand-count-audit-for-the-2026-statewide-general-election/> (selected precincts and contests; fetched regularly; 4 saved copies)
-- <https://scvotes.gov/elections-statistics/election-audits/> (ballot-image audit; fetched regularly; 102 saved copies)
+- <https://scvotes.gov/elections-statistics/election-audits/> (ballot-image audit; fetched regularly; 90 saved copies)
 

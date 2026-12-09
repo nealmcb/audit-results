@@ -44,7 +44,7 @@ and 7 votes were blamed on distractions during the hand count. See
 
 ## Watched pages
 
-- <https://www.ncsbe.gov/press-release-terms/election-results> (Nov 4 sample selection release; [turns away automatic capture](../access.md); 6 saved copies)
+- <https://www.ncsbe.gov/press-release-terms/election-results> (Nov 4 sample selection release; fetched regularly; 6 saved copies)
 
 ## In the news
 

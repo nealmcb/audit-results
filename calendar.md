@@ -65,12 +65,9 @@ seed, or evidence published before a seed.
 
 - **NM**: Auditor's public random precinct selection. · _computed (NMSA 1-14-13.2)_. Primary draw was at the State Land Office, Santa Fe
 
-### about Nov 15–16
-
-- **NJ**: County public draws of audit units; audits begin about Nov 16. · _precedent; computed_. 2025: Hudson drew Nov 17, 2 pm
-
 ### Mon Nov 16
 
+- **NJ**: County post-election audits (several reports give Nov 16 as the audit date): each county hand-counts at least 2% of the election districts for U.S. Senate, U.S. House and its top county and municipal contests. All 21 county reports are posted; per the [New Jersey Globe](https://newjerseyglobe.com/campaigns/new-jersey-election-audits-find-small-vote-discrepancies-no-changed-winners/) (Dec 7), none found a discrepancy that changed a result; see the [New Jersey page](states/NJ.md). · _official (county reports, linked from the state's 2026 election page; copies in the evidence folder)_. <https://nj.gov/state/elections/election-information-2026.shtml>
 - **CO**: Public random seed meeting, 10 am MT (17:00 UTC): at least 20 digits from sequential rolls of a 10-sided die, by members of the public or staff; SOS, 1700 Broadway, Denver, 5th floor Red Rocks Conference Room, and on Zoom; seed posted on the Audit Center right after. Seed rolled: 38589646444703560910. · _official ([SOS notice, Nov 9](https://content.govdelivery.com/accounts/COSOS/bulletins/431eddd); seed from the [SOS release, Nov 16](https://content.govdelivery.com/accounts/COSOS/bulletins/431c9c8) and the Audit Center's [notice of random seed](https://www.sos.state.co.us/pubs/elections/RLA/2026/general/seedNotice.html), which also names CORLA version 3.0.14 and links the [meeting recording](https://us02web.zoom.us/rec/share/cPeB8ex_RpMhjLwDxqB0NmaW1VlyakVIC9Ym9X-58xOjXrSmpAX62QDNynKlOvVT.MiSL_mNyV59qGhqH); the Audit Center linked both in our 17:49 UTC Nov 17 capture, not in the one at 05:36 UTC)_. Citizen observers timestamp the pre-seed data and verify the audit as it happens: a model of what can be achieved ([Citizen Election Verification](https://sites.google.com/view/auditenhancement)); RLA must finish by Tue Nov 24
 
 ### Tue Nov 17
@@ -187,7 +184,7 @@ seed, or evidence published before a seed.
 | Nov 13 | VA | Local canvass and certification | computed | [brennancenter.org](https://www.brennancenter.org/media/16358/download/2026-virginia-certification-guide_final.pdf?inline=1) |
 | Nov 13 | MS | County certification | news | [mississippifreepress.org](https://www.mississippifreepress.org/rolling-cov-entry/mississippi-counties-have-a-hard-deadline-to-certify-election-results/?rc_source=364555) |
 | by Nov 15 | NM | Auditor's public random precinct selection | computed | [law.justia.com](https://law.justia.com/codes/new-mexico/chapter-1/article-14/section-1-14-13-2) |
-| about Nov 15–16 | NJ | County draws of audit units; audits begin | precedent | [nj.gov](https://www.nj.gov/state/assets/pdf/proposed-rules-changes/2026-nj-election-audit-procedure.pdf) |
+| Mon Nov 16 | NJ | County post-election audits (several reports give Nov 16 as the audit date): each county hand-counts at least 2% of the election districts for U.S. Senate, U.S. House and its top county and municipal contests. All 21 county reports are posted; per the [New Jersey Globe](https://newjerseyglobe.com/campaigns/new-jersey-election-audits-find-small-vote-discrepancies-no-changed-winners/) (Dec 7), none found a discrepancy that changed a result; see the [New Jersey page](states/NJ.md) | official (county reports, linked from the state's 2026 election page; copies in the evidence folder) | [nj.gov](https://nj.gov/state/elections/election-information-2026.shtml) |
 | Nov 16 | CO | Public random seed meeting, 10 am MT (17:00 UTC), Denver and Zoom | official | [content.govdelivery.com](https://content.govdelivery.com/accounts/COSOS/bulletins/431eddd) |
 | Nov 16 | ND | County canvassing boards (audit reports presented) | official | [sos.nd.gov](https://www.sos.nd.gov/sites/www/files/documents/elections/election-candidate-filing-info.pdf) |
 | Nov 16 | FL | County returns due, noon ET; Marion County audit, 1:30 pm ET (18:30 UTC) | computed; official (snippet) | [votemarion.gov](https://www.votemarion.gov/DocumentCenter/View/579/20261103-General-Election-Canvassing-Ad---Combined-PDF) |
@@ -257,6 +254,7 @@ seed, or evidence published before a seed.
 | Dec 7 | VA | State Board certification (RLA must finish first; may extend to Dec 10) | computed | [law.lis.virginia.gov](https://law.lis.virginia.gov/vacode/24.2-671.2/) |
 | Dec 8 | OR | Hand count complete | computed | [oregon.public.law](https://oregon.public.law/statutes/ors_254.529) |
 | Dec 8 | CO | Recounts complete | computed | [brennancenter.org](https://www.brennancenter.org/media/16355/download/2026-colorado-certification-guide_final.pdf?inline=1) |
+| Tue Dec 8 | PA | Secretary of the Commonwealth certifies the general election, after both audits: the 2% statistical recount in every county and the RLA of the Governor contest | official | [pa.gov](https://www.pa.gov/agencies/dos/newsroom/secretary-certifies-2026-general-election-results-) |
 | Dec 10 | OR | State certification (ballot challenges resolved by Nov 24) | official | [oregoncapitalchronicle.com](https://oregoncapitalchronicle.com/category/election-2026/page/9/) |
 | Dec 11 | CA | SOS certification | official | [sos.ca.gov](https://www.sos.ca.gov/administration/news-releases-and-advisories/2026-news-releases-and-advisories/office-california-secretary-state-issues-unprocessed-ballot-report) |
 | about Dec 11 | AR | Board draws audit counties (2024 draw was at its Dec 11 meeting) | precedent | [arkansasadvocate.com](https://arkansasadvocate.com/2024/12/11/arkansas-election-officials-approve-complaints-for-7-counties-choose-audit-locations/) |
