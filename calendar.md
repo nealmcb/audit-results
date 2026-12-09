@@ -172,6 +172,7 @@ seed, or evidence published before a seed.
 | Nov 12 | UT | Sevier County audit | official (search snippet) | [utah.gov](https://www.utah.gov/pmn/) |
 | Nov 12 | MD | Provisional canvass, 10 am ET (15:00 UTC) | official | [elections.maryland.gov](https://elections.maryland.gov/elections/2026/2026_Election_Calendar.pdf) |
 | Nov 12–17 | MN | Post-election reviews of U.S. Senator, U.S. Representative and Governor: each county's date, time and place, and the 223 precincts drawn, are in the Secretary of State's spreadsheets | official (copies in the site's evidence folder) | [sos.mn.gov](https://www.sos.mn.gov/elections-voting/how-elections-work/post-election-reviews/) |
+| by Thu Nov 19 | MN | Post-election review results posted (printed Nov 19): all 223 precincts acceptable for U.S. Senator, Governor and U.S. House; after the differences counties explained, none off by more than 1 vote | official (results spreadsheet; copy in the evidence folder) | [sos.mn.gov](https://www.sos.mn.gov/media/adyjt5ea/2026-post-election-review-results.xlsx) |
 | Nov 13 | GA | County hand counts begin; deadline Nov 17, 5 pm ET (22:00 UTC) | official | [fultoncountyga.gov](https://www.fultoncountyga.gov/-/media/November-3-Election-notices/Notice-of-Risk-Limiting-Audit--1132026.pdf) |
 | Nov 13 | PA | DoS RLA dice roll, livestreamed (Governor); recording on PACast | official | [pacast.com](https://pacast.com/m?p=30256) |
 | Nov 13 | RI | Target contests published (deadline) | computed | [rules.sos.ri.gov](https://rules.sos.ri.gov/Regulations/part/410-20-00-28) |
@@ -209,6 +210,7 @@ seed, or evidence published before a seed.
 | Nov 19–20 | TX | Risk-limiting audit (first under SB 827) | official | [sos.texas.gov](https://www.sos.texas.gov/elections/forms/seminar/2026/planning-risk-limiting-audits.pdf) |
 | by Nov 20 | RI | Ballot manifests posted: the statewide manifest (730 batches) and Westerly's | official (copies in the site's evidence folder; posting time unknown) | [elections.ri.gov](https://elections.ri.gov/elections/risk-limiting-audit-center) |
 | Nov 20 | RI | Batches selected for the RLA of State Question 1: 14 batches in Bristol, Cranston, East Providence, Newport, North Smithfield, Providence, Smithfield, Warren and Warwick (including two mail-ballot batches) | official (PDF created 9:15 am MT Nov 20; copy in the site's evidence folder) | [elections.ri.gov](https://elections.ri.gov/sites/g/files/xkgbur756/files/2026-11/ballots%20needed%20as%20pdf.pdf) |
+| Fri Nov 20 | RI | Dice roll for the seed of both RLAs (video on the Audit Center; the seed number is not given in its text) | official (Board of Elections, seen via a browser capture Dec 9) | [elections.ri.gov](https://elections.ri.gov/elections/risk-limiting-audit-center) |
 | Nov 20 | FL | Collier County manual audit, 9:00 am ET (14:00 UTC) | official | [colliervotes.gov](https://www.colliervotes.gov/DocumentCenter/View/1973/2026-General-Canvassing-Board-Calendar-PDF) |
 | Nov 20 | ND | State Canvassing Board (deadline) | official | [sos.nd.gov](https://www.sos.nd.gov/sites/www/files/documents/elections/election-candidate-filing-info.pdf) |
 | about Nov 20 | GA | State certification | unverified | — |
@@ -220,6 +222,7 @@ seed, or evidence published before a seed.
 | Nov 23 | IA | County audit reports due to SOS | computed | [rules.iowa.gov](https://rules.iowa.gov/Notice/Details/4017C) |
 | Nov 23 | TN | County certification (scanner re-count audits before it) | computed | [law.justia.com](https://law.justia.com/codes/tennessee/2019/title-2/chapter-8/section-2-8-101/) |
 | Nov 23 | UT | State canvass | computed | — |
+| Nov 23–24 | RI | RLAs at a 9% risk limit: State Question 1 by batch comparison (risk achieved 8.7%) and the Westerly Town Council by ballot polling (0.4%); videos of both days on the Audit Center | official (Board of Elections, seen via a browser capture Dec 9) | [elections.ri.gov](https://elections.ri.gov/elections/risk-limiting-audit-center) |
 | Nov 24 | CO | Last day for the RLA | official | [clerkandrecorder.elpasoco.com](https://clerkandrecorder.elpasoco.com/elections/election-information/) |
 | Nov 24 | ID | State canvass | official | [voteidaho.gov](https://voteidaho.gov/event/state-canvass-2/) |
 | Nov 24 | NC | State Board canvass meeting, 11 am ET (16:00 UTC), in person at the State Board office | official (NCSBE release, Nov 20; G.S. 163-182.5(c)) | [ncsbe.gov](https://www.ncsbe.gov/news/press-releases/2026/11/20/state-board-meeting-nov-24-2026) |
@@ -255,6 +258,7 @@ seed, or evidence published before a seed.
 | Dec 8 | OR | Hand count complete | computed | [oregon.public.law](https://oregon.public.law/statutes/ors_254.529) |
 | Dec 8 | CO | Recounts complete | computed | [brennancenter.org](https://www.brennancenter.org/media/16355/download/2026-colorado-certification-guide_final.pdf?inline=1) |
 | Tue Dec 8 | PA | Secretary of the Commonwealth certifies the general election, after both audits: the 2% statistical recount in every county and the RLA of the Governor contest | official | [pa.gov](https://www.pa.gov/agencies/dos/newsroom/secretary-certifies-2026-general-election-results-) |
+| Dec 10–15 | OH | Lucas County post-election audit, from Thu Dec 10 (training 8:30 am ET (13:30 UTC), audit right after), tentatively through Tue Dec 15, 3737 W. Sylvania Ave., Entrance C, Toledo: U.S. Senator, Ohio Attorney General, U.S. Congress District 9 | official (board notice, seen via a browser capture Dec 9) | [lucascountyohiovotes.gov](https://www.lucascountyohiovotes.gov/public_notices/index.php) |
 | Dec 10 | OR | State certification (ballot challenges resolved by Nov 24) | official | [oregoncapitalchronicle.com](https://oregoncapitalchronicle.com/category/election-2026/page/9/) |
 | Dec 11 | CA | SOS certification | official | [sos.ca.gov](https://www.sos.ca.gov/administration/news-releases-and-advisories/2026-news-releases-and-advisories/office-california-secretary-state-issues-unprocessed-ballot-report) |
 | about Dec 11 | AR | Board draws audit counties (2024 draw was at its Dec 11 meeting) | precedent | [arkansasadvocate.com](https://arkansasadvocate.com/2024/12/11/arkansas-election-officials-approve-complaints-for-7-counties-choose-audit-locations/) |

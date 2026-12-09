@@ -42,7 +42,7 @@ These are the elements of [evidence-based elections](https://www.stat.berkeley.e
 | <a href="#new-hampshire">New Hampshire</a> | 9 | device audit |  |  | 1 device |
 | <a href="#north-carolina">North Carolina</a> | 1 | hand count |  |  | 200 precincts, early-voting sites and absentee groups |
 | <a href="#pennsylvania">Pennsylvania</a> | 1 | batch comparison | 10% | 6.9% | 14 batches |
-| <a href="#rhode-island">Rhode Island</a> | 2 | risk-limiting audit | 9% |  | 14 batches |
+| <a href="#rhode-island">Rhode Island</a> | 2 | ballot polling; batch comparison | 9% | 8.7% | 14 batches |
 | <a href="#south-carolina">South Carolina</a> | 170 | hand count |  |  | 1–2 early-voting centers; precincts; precincts and early-voting centers; wards |
 | <a href="#texas">Texas</a> | 2 | ballot polling; hand count (sample) | 10% | 0.48% | 1,200 ballots |
 | <a href="#virginia">Virginia</a> | 1 | batch comparison | 10% |  |   |
@@ -324,24 +324,34 @@ Sources: <https://elections.maryland.gov/voting_system/documents/gp26%20reports/
 
 | Contest | Where | How chosen | Margin (votes) | Diluted margin | Sample | Outcome |
 |---|---|---|---|---|---|---|
-| U.S. Senator | statewide (87 counties) | random draw<sup><a href="#mn-1">1</a></sup> |  |  | 223 precincts | not found |
-| Governor | statewide (87 counties) | random draw<sup><a href="#mn-1">1</a></sup> |  |  | 223 precincts | not found |
-| U.S. Representative District 1 | Congressional District 1 | random draw<sup><a href="#mn-1">1</a></sup> |  |  | 46 precincts | not found |
-| U.S. Representative District 2 | Congressional District 2 | random draw<sup><a href="#mn-1">1</a></sup> |  |  | 14 precincts | not found |
-| U.S. Representative District 3 | Congressional District 3 | random draw<sup><a href="#mn-1">1</a></sup> |  |  | 7 precincts | not found |
-| U.S. Representative District 4 | Congressional District 4 | random draw<sup><a href="#mn-1">1</a></sup> |  |  | 8 precincts | not found |
-| U.S. Representative District 5 | Congressional District 5 | random draw<sup><a href="#mn-1">1</a></sup> |  |  | 6 precincts | not found |
-| U.S. Representative District 6 | Congressional District 6 | random draw<sup><a href="#mn-1">1</a></sup> |  |  | 19 precincts | not found |
-| U.S. Representative District 7 | Congressional District 7 | random draw<sup><a href="#mn-1">1</a></sup> |  |  | 79 precincts | not found |
-| U.S. Representative District 8 | Congressional District 8 | random draw<sup><a href="#mn-1">1</a></sup> |  |  | 44 precincts | not found |
+| U.S. Senator | statewide (87 counties) | random draw<sup><a href="#mn-1">1</a></sup> |  |  | 223 precincts | all 223 precincts acceptable<sup><a href="#mn-2">2</a></sup> |
+| Governor | statewide (87 counties) | random draw<sup><a href="#mn-1">1</a></sup> |  |  | 223 precincts | all 223 precincts acceptable<sup><a href="#mn-3">3</a></sup> |
+| U.S. Representative District 1 | Congressional District 1 | random draw<sup><a href="#mn-1">1</a></sup> |  |  | 46 precincts | all 46 precincts acceptable<sup><a href="#mn-4">4</a></sup> |
+| U.S. Representative District 2 | Congressional District 2 | random draw<sup><a href="#mn-1">1</a></sup> |  |  | 14 precincts | all 14 precincts acceptable<sup><a href="#mn-5">5</a></sup> |
+| U.S. Representative District 3 | Congressional District 3 | random draw<sup><a href="#mn-1">1</a></sup> |  |  | 7 precincts | all 7 precincts acceptable<sup><a href="#mn-6">6</a></sup> |
+| U.S. Representative District 4 | Congressional District 4 | random draw<sup><a href="#mn-1">1</a></sup> |  |  | 8 precincts | all 8 precincts acceptable<sup><a href="#mn-7">7</a></sup> |
+| U.S. Representative District 5 | Congressional District 5 | random draw<sup><a href="#mn-1">1</a></sup> |  |  | 6 precincts | all 6 precincts acceptable<sup><a href="#mn-8">8</a></sup> |
+| U.S. Representative District 6 | Congressional District 6 | random draw<sup><a href="#mn-1">1</a></sup> |  |  | 19 precincts | all 19 precincts acceptable<sup><a href="#mn-9">9</a></sup> |
+| U.S. Representative District 7 | Congressional District 7 | random draw<sup><a href="#mn-1">1</a></sup> |  |  | 79 precincts | all 79 precincts acceptable<sup><a href="#mn-10">10</a></sup> |
+| U.S. Representative District 8 | Congressional District 8 | random draw<sup><a href="#mn-1">1</a></sup> |  |  | 44 precincts | all 44 precincts acceptable<sup><a href="#mn-11">11</a></sup> |
 
 </div>
 
 <div class="table-notes">
 <p id="mn-1"><sup>1</sup> random draw (by lot at each county canvass)</p>
+<p id="mn-2"><sup>2</sup> all 223 precincts acceptable; 66 had differences, none over 1 vote after explained differences</p>
+<p id="mn-3"><sup>3</sup> all 223 precincts acceptable; 54 had differences, none over 1 vote after explained differences</p>
+<p id="mn-4"><sup>4</sup> all 46 precincts acceptable; 11 had differences, none over 0 votes after explained differences</p>
+<p id="mn-5"><sup>5</sup> all 14 precincts acceptable; 2 had differences, none over 0 votes after explained differences</p>
+<p id="mn-6"><sup>6</sup> all 7 precincts acceptable; 6 had differences, none over 0 votes after explained differences</p>
+<p id="mn-7"><sup>7</sup> all 8 precincts acceptable; 2 had differences, none over 0 votes after explained differences</p>
+<p id="mn-8"><sup>8</sup> all 6 precincts acceptable; 4 had differences, none over 0 votes after explained differences</p>
+<p id="mn-9"><sup>9</sup> all 19 precincts acceptable; 11 had differences, none over 1 vote after explained differences</p>
+<p id="mn-10"><sup>10</sup> all 79 precincts acceptable; 20 had differences, none over 1 vote after explained differences</p>
+<p id="mn-11"><sup>11</sup> all 44 precincts acceptable; 7 had differences, none over 0 votes after explained differences</p>
 </div>
 
-Sources: <https://www.sos.mn.gov/elections-voting/how-elections-work/post-election-reviews/>
+Sources: <https://www.sos.mn.gov/media/adyjt5ea/2026-post-election-review-results.xlsx>
 
 ## New Hampshire
 
@@ -411,15 +421,16 @@ transcriptions of the sheets are linked from the **[Rhode Island page](../states
 
 <div class="table-scroll contests" markdown="1">
 
-| Contest | Where | How chosen | Margin (votes) | Diluted margin | Sample | Outcome |
-|---|---|---|---|---|---|---|
-| State Question 1 | statewide |  |  |  | 14 batches (13,490 ballots) | tallies posted<sup><a href="#ri-1">1</a></sup> |
-| Westerly Town Council | Westerly |  |  |  |  | tallies posted<sup><a href="#ri-1">1</a></sup> |
+| Contest | Where | How chosen | Margin (votes) | Diluted margin | Sample | Risk limit | Measured risk | Outcome |
+|---|---|---|---|---|---|---|---|---|
+| State Question 1 | statewide |  |  |  | 14 batches (13,490 ballots) | 9% | 8.7% | risk limit met<sup><a href="#ri-1">1</a></sup> |
+| Westerly Town Council | Westerly |  |  |  |  | 9% | 0.40% | risk limit met<sup><a href="#ri-2">2</a></sup> |
 
 </div>
 
 <div class="table-notes">
-<p id="ri-1"><sup>1</sup> hand tallies posted (scanned tally sheets, Nov 30–Dec 1); no audit report yet</p>
+<p id="ri-1"><sup>1</sup> risk limit met (achieved 8.7%, per the Board of Elections)</p>
+<p id="ri-2"><sup>2</sup> risk limit met (achieved 0.4%, per the Board of Elections)</p>
 </div>
 
 Sources: <https://elections.ri.gov/elections/risk-limiting-audit-center>, <https://elections.ri.gov/sites/g/files/xkgbur756/files/2026-11/ballots%20needed%20as%20pdf.pdf>

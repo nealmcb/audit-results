@@ -107,6 +107,7 @@ Wanted: Lucas County's complete cast vote record, and its audit notice and resul
 - **Dec 1**: Lucas County amends and recertifies its results, adding 2,567 early in-person ballots left out of the certified count; Ohio House District 44's winner changes (see the [Ohio page](OH.md)). · _official_. <https://www.13abc.com/2026/12/02/lucas-county-board-elections-apologizes-after-2567-early-voting-ballots-omitted-then-amended/>
 - **Dec 2**: Ottawa County recounts its part of House District 44: no change. · _official_. <https://boe.ottawa.oh.gov/wp-content/uploads/2026/12/44th-District-Recount-results-for-Nov.-3-2026-election.pdf>
 - **Dec 3**: Lucas County recounts House District 44 and Sylvania Issue 14, from 8:30 am ET (13:30 UTC), Early Vote Center, 3737 W. Sylvania Ave., Toledo; its audit follows once the recounts are certified. · _official_. <https://www.lucascountyohiovotes.gov/public_notices/index.php>
+- **Dec 10–15**: Lucas County post-election audit, from Thu Dec 10 (training 8:30 am ET (13:30 UTC), audit right after), tentatively through Tue Dec 15, 3737 W. Sylvania Ave., Entrance C, Toledo: U.S. Senator, Ohio Attorney General, U.S. Congress District 9. · _official (board notice, seen via a browser capture Dec 9)_. <https://www.lucascountyohiovotes.gov/public_notices/index.php>
 - **Dec 15**: Audit complete (if results declared Nov 24). · _computed_. <https://codes.ohio.gov/ohio-revised-code/section-3505.331>
 
 _Not yet confirmed by an official source:_

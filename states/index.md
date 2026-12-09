@@ -31,7 +31,7 @@ title: States
 | [Maryland](MD.md) | 10 | 4 |
 | [Massachusetts](MA.md) | 1 | 0 |
 | [Michigan](MI.md) | 4 | 0 |
-| [Minnesota](MN.md) | 4 | 1 |
+| [Minnesota](MN.md) | 5 | 1 |
 | [Mississippi](MS.md) | 1 | 0 |
 | [Missouri](MO.md) | 1 | 0 |
 | [Montana](MT.md) | 3 | 1 |
@@ -43,11 +43,11 @@ title: States
 | [New York](NY.md) | 3 | 0 |
 | [North Carolina](NC.md) | 4 | 1 |
 | [North Dakota](ND.md) | 5 | 1 |
-| [Ohio](OH.md) | 7 | 0 |
+| [Ohio](OH.md) | 8 | 0 |
 | [Oklahoma](OK.md) | 0 | 0 |
 | [Oregon](OR.md) | 4 | 1 |
 | [Pennsylvania](PA.md) | 5 | 3 |
-| [Rhode Island](RI.md) | 5 | 1 |
+| [Rhode Island](RI.md) | 7 | 1 |
 | [South Carolina](SC.md) | 2 | 2 |
 | [South Dakota](SD.md) | 0 | 0 |
 | [Tennessee](TN.md) | 1 | 0 |
