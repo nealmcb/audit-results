@@ -45,7 +45,7 @@ _Not yet confirmed by an official source:_
 - **Nov 24**: Last day for the RLA. · _official_. <https://clerkandrecorder.elpasoco.com/elections/election-information/>
 - **Nov 25**: County canvass deadline. · _official_. <https://clerkandrecorder.elpasoco.com/elections/election-information/>
 - **Dec 8**: Recounts complete. · _computed_. <https://www.brennancenter.org/media/16355/download/2026-colorado-certification-guide_final.pdf?inline=1>
-- **Wed Dec 9**: RLA discrepancy report posted: 109 discrepancies found by audit boards in 27 counties, each with the Department of State's most probable reason (audit board error 52, wrong ballot retrieved 41, adjudication error 8, voter error 4, voting system limitation 3, duplication error 1). · _official (cover page and spreadsheet on the Audit Center)_. <https://www.coloradosos.gov/pubs/elections/RLA/2026/general/files/2026GEDiscrepancyReport.xlsx>
+- **Wed Dec 9**: RLA discrepancy report posted: 109 discrepancies found by audit boards in 27 counties, each with the Department of State's most probable reason (audit board error 52, wrong ballot retrieved 41, adjudication error 8, voter error 4, voting system limitation 3, duplication error 1). · _official (cover page and spreadsheet; copies in the evidence folder)_. <https://www.coloradosos.gov/pubs/elections/RLA/2026/general/files/2026GEDiscrepancyReport.xlsx>
 
 ## Watched pages
 
