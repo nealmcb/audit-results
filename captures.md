@@ -59,6 +59,7 @@ Watched since 2026-11-13T20:01:55Z.
 | 2026-11-18T22:24:01Z | `e7c6d05b343f2a5d…` | [20261118T222401Z.html](captures/co-audit-center/20261118T222401Z.html) |
 | 2026-11-19T18:40:11Z | `1fb721b42867d61f…` | [20261119T184011Z.html](captures/co-audit-center/20261119T184011Z.html) |
 | 2026-12-02T08:38:04Z | `16c6613f8cf53cf3…` | [20261202T083804Z.html](captures/co-audit-center/20261202T083804Z.html) |
+| 2026-12-10T09:08:02Z | `afdc045d423d5c82…` | [20261210T090802Z.html](captures/co-audit-center/20261210T090802Z.html) |
 
 ## CO: co-boulder-results-release
 
@@ -379,7 +380,7 @@ https://www.dcboe.org/getContentAsset/13a662ac-2a85-4d4a-9540-2de88e176abc/5ebbd
 
 audit Nov 21
 
-Watched since 2026-11-10T15:17:44Z; fetched successfully until 2026-12-08T22:59:45Z, turned away since (HTTP 500); see [Pages that turn away automatic capture](access.md).
+Watched since 2026-11-10T15:17:44Z.
 
 | Changed at (UTC) | sha256 | Copy |
 |---|---|---|
@@ -631,7 +632,7 @@ https://elections.maryland.gov/elections/2026/2026_Election_Calendar.pdf
 
 RLA contest selection Nov 23, due Dec 2
 
-Watched since 2026-11-10T15:17:07Z.
+Watched since 2026-11-10T15:17:07Z; fetched successfully until 2026-12-09T11:02:51Z, turned away since (HTTP 403, "Forbidden"); see [Pages that turn away automatic capture](access.md).
 
 | Changed at (UTC) | sha256 | Copy |
 |---|---|---|
@@ -672,7 +673,7 @@ https://elections.maryland.gov/voting_system/ballot_audit_plan_manual.html
 
 RLA results and ceremony posting
 
-Watched since 2026-11-10T15:19:26Z.
+Watched since 2026-11-10T15:19:26Z; fetched successfully until 2026-12-09T21:04:38Z, turned away since (HTTP 403, "Forbidden"); see [Pages that turn away automatic capture](access.md).
 
 | Changed at (UTC) | sha256 | Copy |
 |---|---|---|
@@ -745,6 +746,7 @@ Watched since 2026-11-10T15:17:49Z.
 | Changed at (UTC) | sha256 | Copy |
 |---|---|---|
 | 2026-11-10T15:17:49Z | `6669d7a41791658a…` | [20261110T151749Z.html](captures/nm-elections/20261110T151749Z.html) |
+| 2026-12-10T11:09:58Z | `9a4519fca7cec933…` | [20261210T110958Z.html](captures/nm-elections/20261210T110958Z.html) |
 
 ## NV: nv-rla
 
@@ -1024,6 +1026,7 @@ Watched since 2026-11-18T17:10:19Z.
 | 2026-11-30T20:27:52Z | `9a7864006bf5a2c3…` | [20261130T202752Z.html](captures/wa-king-observing/20261130T202752Z.html) |
 | 2026-12-04T00:20:23Z | `e15a9738861005fc…` | [20261204T002023Z.html](captures/wa-king-observing/20261204T002023Z.html) |
 | 2026-12-04T15:54:03Z | `d9089c9aef5fd0b7…` | [20261204T155403Z.html](captures/wa-king-observing/20261204T155403Z.html) |
+| 2026-12-10T09:08:09Z | `40245b62e5ae51c7…` | [20261210T090809Z.html](captures/wa-king-observing/20261210T090809Z.html) |
 
 ## WA: wa-post-election-audits
 

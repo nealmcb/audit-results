@@ -160,6 +160,7 @@ _Not yet confirmed by an official source:_
 
 Articles and posts from the site's [news log](../news.md), newest first. They are leads, not evidence: the dates above rest on official sources where we have them.
 
+- 2026-12-10 · Georgia Secretary of State: [University of Georgia Poll Finds Smooth Voting Experience for 99% of Georgians; Voters ...](https://sos.ga.gov/news/university-georgia-poll-finds-smooth-voting-experience-99-georgians-voters-praise-election)
 - 2026-12-05 · Metro Atlanta CEO: [Raffensperger Releases Additional Statewide Audit Confirming Every Election Outcome](https://metroatlantaceo.com/news/2026/12/raffensperger-releases-additional-statewide-audit-confirming-every-election-outcome/)
 - 2026-12-05 · WRDW: [State audit confirms results from Georgia general election - WRDW](https://www.wrdw.com/2026/12/04/state-audit-confirms-results-georgia-general-election/)
 - 2026-12-04 · Georgia Secretary of State: [Raffensperger Releases Additional Statewide Audit Confirming Every Election Outcome](https://sos.ga.gov/news/raffensperger-releases-additional-statewide-audit-confirming-every-election-outcome)
