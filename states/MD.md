@@ -8,6 +8,27 @@ title: Maryland
 
 [← All states](index.md) · [Calendar](../calendar.md) · [Captures](../captures.md)
 
+## Certification and a recount
+
+- **The RLA** of the Comptroller contest met its 10% risk limit in round 1 (p = 0.058). The
+  State Board's [Arlo audit report](../../evidence/MD/audit-report-November-3-2026-Gubernatorial-General-Election-2026-12-02T2145Z.csv)
+  lists the 9 batches drawn at random, which matched exactly, and 136 more batches the counties
+  also hand-counted, three of which differed by one vote.
+- **Cecil County's Board of Education recount.** On November 25 the Cecil County Board of
+  Canvassers sent the Board of State Canvassers a
+  [written statement](../../evidence/MD/Cecil%20Letter%20to%20State%20Board%20of%20Canvassers.pdf)
+  under Election Law § 11-308(c)(1) declaring the recount's proceeding "irregular". The hand
+  recount was not recorded by precinct; it found 24 fewer votes than the 36,038 originally
+  counted, which the board says did not change the outcome; and duplicated ballots were attached
+  to their originals but not given unique identifying numbers. The board says it has adopted
+  measures to prevent these problems. The county's own review found them, and its public
+  statement is the kind of accountability a canvass is meant to produce.
+- **Certification.** The Board of State Canvassers certified the federal and statewide results on
+  December 3 ([agenda](../../evidence/MD/Dec%203%202026%20Cert%20Agenda.docx.pdf);
+  [press release](https://elections.maryland.gov/press_room/documents/2026/GG2026-Board_of_State_Canvassers_Certifies_Results.pdf)).
+  The meeting materials, including the results by county and voting method, are in the State
+  Board's [Board of Canvassers folder](https://mdsbe.app.box.com/s/ly67mqf875239kr4otek9phuueqzxw3r/folder/442950718821).
+
 ## 2026 audit dates
 
 ### Main audit period (Nov 10–24)
@@ -25,14 +46,15 @@ title: Maryland
 - **Nov 13**: Second mail-in canvass; non-RLA verification due; local certification begins. · _official_. <https://elections.maryland.gov/elections/2026/2026_Election_Calendar.pdf>
 - **Nov 23**: RLA dice roll ceremony, 10 am ET (15:00 UTC) (Comptroller, drawn Nov 12); seed 85125893834391917815, 10% risk limit. · _official (recording)_. <https://elections.maryland.gov/voting_system/ballot_audit_plan_manual.html>
 - **from Nov 24**: County RLAs may start (county notices expected). · _official (calendar)_. <https://elections.maryland.gov/elections/2026/2026_Election_Calendar.pdf>
+- **Wed Nov 25**: Cecil County Board of Canvassers' written statement that its Board of Education recount was irregular: not recorded by precinct, 24 fewer votes than the 36,038 originally counted (outcome unchanged, per the board), duplicated ballots not numbered. · _official (statement; copy in the evidence folder)_. <https://mdsbe.app.box.com/s/ly67mqf875239kr4otek9phuueqzxw3r/folder/442950718821>
 - **Dec 1**: Anne Arundel County RLA, 9 am ET (14:00 UTC), Glen Burnie. · _official_. <https://www.aacounty.org/elections/meeting-calendar/2026-general-election-risk-limiting-audit>
 - **Dec 2**: RLA completed: Comptroller confirmed in round 1, risk limit met (p = 0.058 against a 10% risk limit). 9 batches (16,282 ballots) drawn at random matched the machine counts exactly; counties also hand-counted other batches (85,198 ballots in all), where hand and machine differed by one vote in three batches. Audit report posted Dec 3. · _official ([audit report](https://elections.maryland.gov/voting_system/documents/gp26%20reports/2026-Gubernatorial-General-Election-Audit_Report.pdf); copy in the evidence folder)_. <https://elections.maryland.gov/voting_system/ballot_audit_plan_manual.html>
 - **Dec 3**: State Board of Canvassers certifies. · _official_. <https://elections.maryland.gov/elections/2026/2026_Election_Calendar.pdf>
 
 ## Watched pages
 
-- <https://elections.maryland.gov/elections/2026/2026_Election_Calendar.pdf> (RLA contest selection Nov 23, due Dec 2; [turns away automatic capture](../access.md); 2 saved copies)
-- <https://elections.maryland.gov/voting_system/ballot_audit_plan_manual.html> (RLA results and ceremony posting; [turns away automatic capture](../access.md); 4 saved copies)
+- <https://elections.maryland.gov/elections/2026/2026_Election_Calendar.pdf> (RLA contest selection Nov 23, due Dec 2; fetched regularly; 2 saved copies)
+- <https://elections.maryland.gov/voting_system/ballot_audit_plan_manual.html> (RLA results and ceremony posting; fetched regularly; 4 saved copies)
 - <https://elections.maryland.gov/voting_system/ballot_audit_plan.html> (2026 audit plan; fetched regularly; 5 saved copies)
 - <https://www.aacounty.org/elections/meeting-calendar/2026-general-election-risk-limiting-audit> (Anne Arundel County RLA notice, Dec 1; batches and counts to be posted; fetched regularly; 1 saved copy)
 
