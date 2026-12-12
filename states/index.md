@@ -54,7 +54,7 @@ title: States
 | [Texas](TX.md) | 7 | 4 |
 | [Utah](UT.md) | 4 | 0 |
 | [Vermont](VT.md) | 2 | 0 |
-| [Virginia](VA.md) | 4 | 1 |
+| [Virginia](VA.md) | 5 | 1 |
 | [Washington](WA.md) | 5 | 2 |
 | [West Virginia](WV.md) | 1 | 0 |
 | [Wisconsin](WI.md) | 3 | 2 |

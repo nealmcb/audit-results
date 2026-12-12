@@ -433,6 +433,7 @@ Watched since 2026-11-10T15:16:52Z.
 | 2026-11-17T19:21:39Z | `c5e5125089c9fbab…` | [20261117T192139Z.html](captures/ga-crawford-rla-notice/20261117T192139Z.html) |
 | 2026-11-17T19:52:33Z | `59c70325e74decf5…` | [20261117T195233Z.html](captures/ga-crawford-rla-notice/20261117T195233Z.html) |
 | 2026-11-20T00:56:54Z | `b354b00b3a134ab8…` | [20261120T005654Z.html](captures/ga-crawford-rla-notice/20261120T005654Z.html) |
+| 2026-12-11T23:20:10Z | `c2f6299f9a34a3fa…` | [20261211T232010Z.html](captures/ga-crawford-rla-notice/20261211T232010Z.html) |
 
 ## GA: ga-crawford-rla-results
 
@@ -445,6 +446,8 @@ Watched since 2026-11-20T02:47:53Z.
 | Changed at (UTC) | sha256 | Copy |
 |---|---|---|
 | 2026-11-20T02:47:53Z | `287382753720bfe3…` | [20261120T024753Z.html](captures/ga-crawford-rla-results/20261120T024753Z.html) |
+| 2026-12-11T21:19:25Z | `30bbcb036fe93702…` | [20261211T211925Z.html](captures/ga-crawford-rla-results/20261211T211925Z.html) |
+| 2026-12-11T21:49:43Z | `f8682484e22122a9…` | [20261211T214943Z.html](captures/ga-crawford-rla-results/20261211T214943Z.html) |
 
 ## GA: ga-forsyth-elections
 
@@ -632,7 +635,7 @@ https://elections.maryland.gov/elections/2026/2026_Election_Calendar.pdf
 
 RLA contest selection Nov 23, due Dec 2
 
-Watched since 2026-11-10T15:17:07Z; fetched successfully until 2026-12-09T11:02:51Z, turned away since (HTTP 403, "Forbidden"); see [Pages that turn away automatic capture](access.md).
+Watched since 2026-11-10T15:17:07Z.
 
 | Changed at (UTC) | sha256 | Copy |
 |---|---|---|
@@ -673,7 +676,7 @@ https://elections.maryland.gov/voting_system/ballot_audit_plan_manual.html
 
 RLA results and ceremony posting
 
-Watched since 2026-11-10T15:19:26Z; fetched successfully until 2026-12-09T21:04:38Z, turned away since (HTTP 403, "Forbidden"); see [Pages that turn away automatic capture](access.md).
+Watched since 2026-11-10T15:19:26Z.
 
 | Changed at (UTC) | sha256 | Copy |
 |---|---|---|
@@ -747,6 +750,7 @@ Watched since 2026-11-10T15:17:49Z.
 |---|---|---|
 | 2026-11-10T15:17:49Z | `6669d7a41791658a…` | [20261110T151749Z.html](captures/nm-elections/20261110T151749Z.html) |
 | 2026-12-10T11:09:58Z | `9a4519fca7cec933…` | [20261210T110958Z.html](captures/nm-elections/20261210T110958Z.html) |
+| 2026-12-10T18:41:25Z | `91e98597f31ef942…` | [20261210T184125Z.html](captures/nm-elections/20261210T184125Z.html) |
 
 ## NV: nv-rla
 
@@ -770,6 +774,8 @@ Watched since 2026-11-10T15:17:41Z.
 | 2026-11-10T15:19:17Z | `25a7c134a84187b8…` | [20261110T151917Z.html](captures/or-current-election/20261110T151917Z.html) |
 | 2026-11-10T15:50:27Z | `e260342109130b16…` | [20261110T155027Z.html](captures/or-current-election/20261110T155027Z.html) |
 | 2026-11-24T08:14:32Z | `66b00285fdbce8ee…` | [20261124T081432Z.html](captures/or-current-election/20261124T081432Z.html) |
+| 2026-12-10T21:11:45Z | `271a6224eb5eb8a5…` | [20261210T211145Z.html](captures/or-current-election/20261210T211145Z.html) |
+| 2026-12-10T22:42:56Z | `5a40c3d784157bd0…` | [20261210T224256Z.html](captures/or-current-election/20261210T224256Z.html) |
 
 ## PA: pa-dos-newsroom
 
@@ -1027,6 +1033,7 @@ Watched since 2026-11-18T17:10:19Z.
 | 2026-12-04T00:20:23Z | `e15a9738861005fc…` | [20261204T002023Z.html](captures/wa-king-observing/20261204T002023Z.html) |
 | 2026-12-04T15:54:03Z | `d9089c9aef5fd0b7…` | [20261204T155403Z.html](captures/wa-king-observing/20261204T155403Z.html) |
 | 2026-12-10T09:08:09Z | `40245b62e5ae51c7…` | [20261210T090809Z.html](captures/wa-king-observing/20261210T090809Z.html) |
+| 2026-12-10T16:41:16Z | `909279b318876584…` | [20261210T164116Z.html](captures/wa-king-observing/20261210T164116Z.html) |
 
 ## WA: wa-post-election-audits
 

@@ -53,6 +53,7 @@ Wanted: Arlo's list of batches for each county, and the manifests and results wh
 
 Articles and posts from the site's [news log](../news.md), newest first. They are leads, not evidence: the dates above rest on official sources where we have them.
 
+- 2026-12-11 · Times Observer: [Secretary of the Commonwealth certifies election results - Times Observer](https://www.timesobserver.com/news/local-news/2026/12/secretary-of-the-commonwealth-certifies-election-results/)
 - 2026-12-09 · Commonwealth of Pennsylvania: [Secretary of the Commonwealth Certifies 2026 General Election Results \| Department of State](https://www.pa.gov/agencies/dos/newsroom/secretary-certifies-2026-general-election-results-)
 - 2026-12-09 · FOX43: [Secretary of the Commonwealth certifies 2026 general election results \| fox43.com](https://www.fox43.com/article/news/politics/elections/secretary-of-the-commonwealth-certifies-2026-general-election-results/521-d70f1434-5141-44c5-9c6a-a7f6a1ff96a8)
 - 2026-12-09 · Yahoo: [Secretary of the Commonwealth certifies 2026 general election results - Yahoo](https://www.yahoo.com/news/politics/articles/secretary-commonwealth-certifies-2026-general-004409460.html)

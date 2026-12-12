@@ -141,7 +141,7 @@ _Not yet confirmed by an official source:_
 - <https://sos.ga.gov/page/elections-audit-information> (RLA artifacts, hashes; kickoff expected Nov 12; [turns away automatic capture](../access.md); 1 saved copy)
 - <https://sos.ga.gov/news> (RLA kickoff media advisory and results release; [turns away automatic capture](../access.md); 1 saved copy)
 - <https://www.fultoncountyga.gov/-/media/November-3-Election-notices/Notice-of-Risk-Limiting-Audit--1132026.pdf> (county count Nov 13-17; fetched regularly; 1 saved copy)
-- <https://www.crawfordcountyga.org/notice-risk-limiting-audit-4/> (county count Nov 13; fetched regularly; 5 saved copies)
+- <https://www.crawfordcountyga.org/notice-risk-limiting-audit-4/> (county count Nov 13; fetched regularly; 6 saved copies)
 - <https://www.gwinnettcounty.com/documents/d/gwinnett-county/notice-november-3-general-special-election-risk-limiting-ballot-image-audit?download=true> (county RLA notice: starts Nov 12, 12 pm; fetched regularly; 1 saved copy)
 - <https://forsythco.b-cdn.net/app/uploads/2026/11/Public-Notice-of-RLA-11-03-26-General-General-Election-Special-Elections-UA-1.pdf> (county RLA notice: starts Nov 12, 1 pm; fetched regularly; 1 saved copy)
 - <https://www.forsythco.com/government/departments/voter-registrations-elections/current-upcoming-elections/> (RLA results to be posted here; fetched regularly; 5 saved copies)
@@ -153,7 +153,7 @@ _Not yet confirmed by an official source:_
 - <https://www.forsythco.com/app/uploads/2026/11/11-03-26-RLA.-SOS-selected-Batches-Tally-Sheets.pdf> (audit board tally sheets, SOS-selected batches; fetched regularly; 1 saved copy)
 - <https://www.forsythco.com/app/uploads/2026/11/11-03-26-RLA-BRE-selected-Batch-Tally-Sheet-1.pdf> (audit board tally sheet, batch chosen by the county board; fetched regularly; 1 saved copy)
 - <https://www.cobbcounty.gov/news/cobb-county-post-election-audits-verify-november-3-election-results> (Cobb County release: RLA and ballot image audit results; fetched regularly; 1 saved copy)
-- <https://www.crawfordcountyga.org/notice-risk-limiting-audit-results/> (Crawford County notice: RLAs complete Nov 19; fetched regularly; 1 saved copy)
+- <https://www.crawfordcountyga.org/notice-risk-limiting-audit-results/> (Crawford County notice: RLAs complete Nov 19; fetched regularly; 3 saved copies)
 - <https://sos.ga.gov/news/historic-number-risk-limiting-audits-confirm-election-outcomes> (SOS release: RLAs confirm outcomes; [turns away automatic capture](../access.md); 0 saved copies)
 
 ## In the news

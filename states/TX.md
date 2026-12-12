@@ -160,6 +160,7 @@ _Not yet confirmed by an official source:_
 
 Articles and posts from the site's [news log](../news.md), newest first. They are leads, not evidence: the dates above rest on official sources where we have them.
 
+- 2026-12-11 · Newsweek: [Talarico and Hinojosa Midterm Margins: What Texas Audit, Final Count Reveal - Newsweek](https://www.newsweek.com/talarico-and-hinojosa-midterm-margins-what-texas-audit-final-count-reveal-12814008)
 - 2026-11-30 · Texas Public Radio: [Democrats now hold slim majority on Texas State Board of Education after Audrey Young concedes](https://www.tpr.org/education/2026-11-23/democrats-now-hold-slim-majority-on-texas-state-board-of-education-after-audrey-young-concedes)
 - 2026-11-30 · Texas Scorecard: [Texas' First 'Risk-Limiting Audit' Supports Talarico Win](https://texasscorecard.com/state/texas-first-risk-limiting-audit-supports-talarico-win/)
 - 2026-11-22 · YouTube: [Cameron County Elections Department to review three races as part of first statewide audit](https://www.youtube.com/watch?v=7zGFkbmSd18)

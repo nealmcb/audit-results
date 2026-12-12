@@ -44,7 +44,7 @@ wrong outcome goes uncaught.
 - **Nov 25**: Secretary of State's Directive 2026-11 orders a hand count in all 36 counties and lists each county's randomly selected precincts or ballot batches (3% of them, 10% in Clackamas, Jackson, Marion, Polk, Wasco and Yamhill) and two contests to count (a top-of-ticket contest such as Governor or a U.S. House race, plus U.S. Senator or Governor); see the [Oregon page](OR.md). · _official (directive PDF, posted by Multnomah County; copy in the evidence folder)_. <https://multco.us/file/2026-11_hand_count_directive_november_2026/download>
 - **Nov 30**: Hand count must begin; county certification. · _computed_. <https://oregon.public.law/statutes/ors_254.529>
 - **Dec 8**: Hand count complete. · _computed_. <https://oregon.public.law/statutes/ors_254.529>
-- **Dec 10**: State certification (ballot challenges resolved by Nov 24). · _official_. <https://oregoncapitalchronicle.com/category/election-2026/page/9/>
+- **Thu Dec 10**: State results certified, after every county's post-election hand count (ORS 254.529); the hand count results are not yet posted. · _official (Secretary of State's page, captured Dec 10)_. <https://sos.oregon.gov/elections/pages/current-election.aspx>
 
 ## Watched pages
 

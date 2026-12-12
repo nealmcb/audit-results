@@ -45,20 +45,20 @@ Most useful: people who can save a page from their own browser at a set time, su
 
 | State | Page | What the site sent | Service | Turned away | First turned away | Saved by hand |
 |---|---|---|---|---|---|---|
-| [AZ](states/AZ.md) | [azsos.gov](https://azsos.gov/node/876): hand count before canvass | 403 "Forbidden" | Cloudflare | 163 of 164 fetches | Nov 10 |  |
-| [CO](states/CO.md) | [arapahoeco.gov](https://www.arapahoeco.gov/_assets_/plugins/revizeCalendar/calendar_data_handler.php?webspace=arapahoe&relative_revize_url=//cms2.revize.com&protocol=https:): county calendar event data: RLA Wed Nov 18, canvass Fri Nov 20 (events 351, 352) | 403 "Forbidden" | not identified | 14 of 200 fetches | Dec 3 |  |
-| [GA](states/GA.md) | [claytoncountyga.gov](https://www.claytoncountyga.gov/news/risk-limiting-audit-november-3-2026-general-election/): county RLA notice: starts Nov 12, 12 pm | endless redirects (HTTP 307) | Sucuri | 90 of 91 fetches | Nov 12 |  |
+| [AZ](states/AZ.md) | [azsos.gov](https://azsos.gov/node/876): hand count before canvass | 403 "Forbidden" | Cloudflare | 165 of 166 fetches | Nov 10 |  |
+| [CO](states/CO.md) | [arapahoeco.gov](https://www.arapahoeco.gov/_assets_/plugins/revizeCalendar/calendar_data_handler.php?webspace=arapahoe&relative_revize_url=//cms2.revize.com&protocol=https:): county calendar event data: RLA Wed Nov 18, canvass Fri Nov 20 (events 351, 352) | 403 "Forbidden" | not identified | 17 of 203 fetches | Dec 3 |  |
+| [GA](states/GA.md) | [claytoncountyga.gov](https://www.claytoncountyga.gov/news/risk-limiting-audit-november-3-2026-general-election/): county RLA notice: starts Nov 12, 12 pm | endless redirects (HTTP 307) | Sucuri | 92 of 93 fetches | Nov 12 |  |
 | [GA](states/GA.md) | [sos.ga.gov](https://sos.ga.gov/page/elections-audit-information): RLA artifacts, hashes; kickoff expected Nov 12 | 403 "Forbidden" | Cloudflare | every fetch | Nov 10 | 1 |
 | [GA](states/GA.md) | [sos.ga.gov](https://sos.ga.gov/news): RLA kickoff media advisory and results release | 403 "Forbidden" | Cloudflare | every fetch | Nov 10 | 1 |
-| [GA](states/GA.md) | [sos.ga.gov](https://sos.ga.gov/news/historic-number-risk-limiting-audits-confirm-election-outcomes): SOS release: RLAs confirm outcomes | 403 "Forbidden" | Cloudflare | 14 of 15 fetches | Nov 20 |  |
-| [MD](states/MD.md) | [elections.maryland.gov](https://elections.maryland.gov/elections/2026/2026_Election_Calendar.pdf): RLA contest selection Nov 23, due Dec 2 | 403 "Forbidden" | not identified | 2 of 187 fetches | Dec 9 |  |
-| [MD](states/MD.md) | [elections.maryland.gov](https://elections.maryland.gov/voting_system/ballot_audit_plan.html): 2026 audit plan | 403 "Forbidden" | not identified | 1 of 190 fetches | Dec 10 |  |
-| [MD](states/MD.md) | [elections.maryland.gov](https://elections.maryland.gov/voting_system/ballot_audit_plan_manual.html): RLA results and ceremony posting | 403 "Forbidden" | not identified | 1 of 189 fetches | Dec 10 |  |
-| [MN](states/MN.md) | [sos.mn.gov](https://www.sos.mn.gov/elections-voting/how-elections-work/post-election-reviews/): selected precincts | "verify you are human" page | not identified | 69 of 187 fetches | Nov 13 |  |
+| [GA](states/GA.md) | [sos.ga.gov](https://sos.ga.gov/news/historic-number-risk-limiting-audits-confirm-election-outcomes): SOS release: RLAs confirm outcomes | 403 "Forbidden" | Cloudflare | 16 of 17 fetches | Nov 20 |  |
+| [MD](states/MD.md) | [elections.maryland.gov](https://elections.maryland.gov/elections/2026/2026_Election_Calendar.pdf): RLA contest selection Nov 23, due Dec 2 | 403 "Forbidden" | not identified | 2 of 190 fetches | Dec 9 |  |
+| [MD](states/MD.md) | [elections.maryland.gov](https://elections.maryland.gov/voting_system/ballot_audit_plan.html): 2026 audit plan | 403 "Forbidden" | not identified | 1 of 193 fetches | Dec 10 |  |
+| [MD](states/MD.md) | [elections.maryland.gov](https://elections.maryland.gov/voting_system/ballot_audit_plan_manual.html): RLA results and ceremony posting | 403 "Forbidden" | not identified | 1 of 192 fetches | Dec 10 |  |
+| [MN](states/MN.md) | [sos.mn.gov](https://www.sos.mn.gov/elections-voting/how-elections-work/post-election-reviews/): selected precincts | "verify you are human" page | not identified | 72 of 190 fetches | Nov 13 |  |
 | [MT](states/MT.md) | [sosmt.gov](https://sosmt.gov/elections/): State Board dice draw Nov 10-12 | 403 "Forbidden" | Cloudflare | every fetch | Nov 10 | 1 |
-| [NV](states/NV.md) | [nvsos.gov](https://www.nvsos.gov/elections/election-information/2026-election-information): 2026 election information page, which links each election's RLA certificate (the old RLA page is gone) | "verify you are human" page | Imperva | 67 of 184 fetches | Nov 13 |  |
+| [NV](states/NV.md) | [nvsos.gov](https://www.nvsos.gov/elections/election-information/2026-election-information): 2026 election information page, which links each election's RLA certificate (the old RLA page is gone) | "verify you are human" page | Imperva | 70 of 187 fetches | Nov 13 |  |
 | [RI](states/RI.md) | [elections.ri.gov](https://elections.ri.gov/elections/risk-limiting-audit-center): targets by Nov 13; seed ceremony | 403 "Forbidden" | Cloudflare | every fetch | Nov 10 | 1 |
-| [TX](states/TX.md) | [sos.texas.gov](https://www.sos.texas.gov/elections/): RLA seed event notice | 403 "Forbidden" | Cloudflare | 157 of 176 fetches | Nov 10 |  |
+| [TX](states/TX.md) | [sos.texas.gov](https://www.sos.texas.gov/elections/): RLA seed event notice | 403 "Forbidden" | Cloudflare | 157 of 179 fetches | Nov 10 |  |
 | [WI](states/WI.md) | [elections.wi.gov](https://elections.wi.gov/node/11791): WEC random selection | 403 "Forbidden" | Cloudflare | every fetch | Nov 10 | 1 |
 
 </div>

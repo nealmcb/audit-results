@@ -17,8 +17,9 @@ title: Virginia
 ### Full calendar, Nov 10 – Jan 2027
 
 - **Nov 13**: Local canvass and certification. · _computed_. <https://www.brennancenter.org/media/16358/download/2026-virginia-certification-guide_final.pdf?inline=1>
+- **Mon Nov 16**: State Board of Elections draws U.S. House District 3 at random for the RLA; staff roll a ten-sided die for the seed, 75028332100883798115. · _official (minutes in the Dec 7 working papers; copy in the evidence folder)_. <https://townhall.virginia.gov/L/ViewMeeting.cfm?MeetingID=44023>
 - **Nov 19**: RLA of Congressional District 3 (5 cities), 10 am ET (15:00 UTC), batch comparison. · _official_. <https://www.elections.virginia.gov/resultsreports/election-security/rla>
-- **Dec 7**: State Board certification (RLA must finish first; may extend to Dec 10). · _computed_. <https://law.lis.virginia.gov/vacode/24.2-671.2/>
+- **Mon Dec 7**: State Board certification meeting (the RLA must finish first). Its working papers do not report the RLA's result. · _official (working papers; copy in the evidence folder)_. <https://townhall.virginia.gov/L/ViewMeeting.cfm?MeetingID=44023>
 
 ## Watched pages
 

@@ -648,12 +648,13 @@ Sources: <https://content.govdelivery.com/attachments/TXSOS/2026/11/20/file_atta
 
 | Contest | Where | How chosen | Margin (votes) | Diluted margin | Sample | Outcome |
 |---|---|---|---|---|---|---|
-| U.S. Congressional District 3 | Chesapeake, Hampton, Newport News, Norfolk, Portsmouth |  |  |  |  | pending<sup><a href="#va-1">1</a></sup> |
+| U.S. Congressional District 3 | Chesapeake, Hampton, Newport News, Norfolk, Portsmouth | random draw<sup><a href="#va-1">1</a></sup> |  |  |  | pending<sup><a href="#va-2">2</a></sup> |
 
 </div>
 
 <div class="table-notes">
-<p id="va-1"><sup>1</sup> pending (audit Nov 19; no results on hand)</p>
+<p id="va-1"><sup>1</sup> random draw (by lot, State Board of Elections, Nov 16)</p>
+<p id="va-2"><sup>2</sup> pending (audit Nov 19; no result posted as of Dec 11; seed 75028332100883798115)</p>
 </div>
 
 Sources: <https://www.elections.virginia.gov/resultsreports/election-security/rla>
