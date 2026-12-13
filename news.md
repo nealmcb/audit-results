@@ -8,6 +8,21 @@ title: News
 
 Articles and official posts about post-election audits of the November 3, 2026 general election, newest first, from Google Alerts and our own searches. State tags link to the state pages.
 
+## 2026-12-13
+
+- **[Dan Cox questions Maryland election results a month after loss to Wes Moore](https://www.baltimoresun.com/2026/12/11/dan-cox-questions-election-results/)**, Baltimore Sun. Risk-limiting audits use samples of paper ballots to assess whether the reported election outcome is correct. This is not the first time Cox has ... _Published 2026-12-11 23:59 UTC; copy kept 2026-12-13 20:48 UTC._ [MD](states/MD.md)
+
+## 2026-12-11
+
+- **[Talarico and Hinojosa Midterm Margins: What Texas Audit, Final Count Reveal - Newsweek](https://www.newsweek.com/talarico-and-hinojosa-midterm-margins-what-texas-audit-final-count-reveal-12814008)**, Newsweek. Unlike a full recount, a risk-limiting audit examines a statistical sample of ballots to test the accuracy of a reported election outcome. The process ... _Published 2026-12-11 00:38 (no time zone); copy kept 2026-12-11 16:05 UTC._ [TX](states/TX.md)
+- **[Secretary of the Commonwealth certifies election results - Times Observer](https://www.timesobserver.com/news/local-news/2026/12/secretary-of-the-commonwealth-certifies-election-results/)**, Times Observer. After counties confirmed the accuracy of reported results through two pre-certification audits ... The other is a statistically based risk-limiting ... _copy kept 2026-12-11 16:05 UTC._ [PA](states/PA.md)
+
+## 2026-12-10
+
+- **[University of Georgia Poll Finds Smooth Voting Experience for 99% of Georgians; Voters ...](https://sos.ga.gov/news/university-georgia-poll-finds-smooth-voting-experience-99-georgians-voters-praise-election)**, Georgia Secretary of State. Historic Number of Risk-Limiting Audits Confirm Election Outcomes Historic Number of Risk-Limiting Audits Confirm Election Outcomes · Raffensperger ... [GA](states/GA.md)
+- **[Maryland Canvassers Certify 2026 General Election Results - SoMD Chronicle](https://southernmarylandchronicle.com/2026/12/10/maryland-board-of-state-canvassers-certifies-2026-general-election-results/)**, SoMD Chronicle. Maryland Canvassers Certify 2026 General Election Results. Two post-election audits, including the first statewide risk-limiting audit of a general ... _Published 2026-12-10 10:00 UTC; copy kept 2026-12-10 15:30 UTC._ [MD](states/MD.md)
+- **[Wired Maryland: Kristie Snedeker, - by J. Barry O'Connell](https://www.themarylandwire.com/p/wired-maryland-kristie-snedeker)**, The Maryland Wire. Expect heightened DoIT security audits and ... Maryland Canvassers Certify 2026 General Election Following First Statewide Risk-Limiting Audit ... _Published 2026-12-10 12:11 UTC; copy kept 2026-12-10 15:30 UTC._ [MD](states/MD.md)
+
 ## 2026-12-09
 
 - **[Secretary of the Commonwealth Certifies 2026 General Election Results \| Department of State](https://www.pa.gov/agencies/dos/newsroom/secretary-certifies-2026-general-election-results-)**, Commonwealth of Pennsylvania. ... audits, Secretary of the Commonwealth Al Schmidt certified the ... The other is a statistically based risk-limiting audit, known as an RLA. _copy kept 2026-12-09 21:52 UTC._ [PA](states/PA.md)
