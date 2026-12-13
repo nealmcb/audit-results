@@ -26,10 +26,17 @@ On December 1, 2026 the Lucas County Board of Elections amended and recertified 
 the November 3 general election, adding 2,567 ballots cast in the first two days of in-person
 early voting. Those ballots had been left out of both the unofficial and the certified results:
 per the board, their results were saved to separate removable storage and never imported into the
-rebuilt election database. Staff found the gap while preparing the mandatory recount of Ohio House
-District 44, when the paper ballots outnumbered the reported total
+rebuilt election database. News reports said staff found the gap while preparing the mandatory
+recount of Ohio House District 44, when the paper ballots outnumbered the reported total
 ([13ABC, Dec 1](https://www.13abc.com/2026/12/01/lucas-county-boe-finds-uncounted-votes-that-would-change-status-ohio-house-race/);
 [13ABC, Dec 2](https://www.13abc.com/2026/12/02/lucas-county-board-elections-apologizes-after-2567-early-voting-ballots-omitted-then-amended/)).
+A member of the public had also found it: Sarah Fournier, the Democratic candidate's wife, compared
+the Secretary of State's early-voting figures with the county's certified results, found them 2,000
+to 3,000 votes apart, and sent her findings to all four board members on November 30. The board's
+statement does not say how the error was found
+([Signal Ohio, Dec 3](https://signalohio.org/ohio-candidates-wife-plays-detective-to-find-uncounted-ballots-ahead-of-election-reversal/)).
+Reconciling independent public records like this is itself an audit, and one that any member of
+the public can do when the records are published.
 
 The 2,567 ballots are 1.6% of the county's 160,547 ballots and 6.4% of its 40,421 early in-person
 ballots, per the amended canvass. Two contests were within Ohio's 0.5% automatic recount margin:

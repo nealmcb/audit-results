@@ -53,6 +53,10 @@ Articles and official posts about post-election audits of the November 3, 2026 g
 - **[Raffensperger releases Additional Statewide Audit confirming Every Election Outcome](https://wnegradio.com/raffensperger-releases-additional-statewide-audit-confirming-every-election-outcome/)**, WNEG. Georgia's election administration framework provides multiple layers of verification, including paper ballots, risk-limiting audits, and ... _Published 2026-12-03 22:40 UTC; copy kept 2026-12-09 21:52 UTC._ [GA](states/GA.md)
 - **[Counted Later, Decided Later: How Mail Ballots Reversed Five Maryland Seats While Israel ...](https://t.co/NaKuXZDVa1)**, t.co / X. The risk-limiting audit report, exported Dec. 2, shows what that hand count tested: One race. The state picks one statewide contest at random. This ... _copy kept 2026-12-09 21:52 UTC._ [MD](states/MD.md)
 
+## 2026-12-03
+
+- **[Ohio candidate's wife plays detective to discover uncounted ballots](https://signalohio.org/ohio-candidates-wife-plays-detective-to-find-uncounted-ballots-ahead-of-election-reversal/)**, Signal Ohio. _Published 2026-12-03 12:31 UTC; copy kept 2026-12-13 22:53 UTC._ [OH](states/OH.md)
+
 ## 2026-12-02
 
 - **[As GOP prepares to lose Michigan House majority, lawmakers seek federal voting machine audit](https://michiganadvance.com/2026/12/01/as-gop-prepares-to-lose-michigan-house-majority-lawmakers-seek-federal-voting-machine-audit/)**, Michigan Advance. So why a physical audit? Because no other check answers the question. Logic and accuracy tests, recounts, and risk-limiting audits all work from the ... [MI](states/MI.md)
