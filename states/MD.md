@@ -62,6 +62,7 @@ title: Maryland
 
 Articles and posts from the site's [news log](../news.md), newest first. They are leads, not evidence: the dates above rest on official sources where we have them.
 
+- 2026-12-13 · Baltimore Sun: [Dan Cox questions Maryland election results a month after loss to Wes Moore](https://www.baltimoresun.com/2026/12/11/dan-cox-questions-election-results/)
 - 2026-12-10 · SoMD Chronicle: [Maryland Canvassers Certify 2026 General Election Results - SoMD Chronicle](https://southernmarylandchronicle.com/2026/12/10/maryland-board-of-state-canvassers-certifies-2026-general-election-results/)
 - 2026-12-10 · The Maryland Wire: [Wired Maryland: Kristie Snedeker, - by J. Barry O'Connell](https://www.themarylandwire.com/p/wired-maryland-kristie-snedeker)
 - 2026-12-07 · The Maryland Wire: [Wired Maryland: Claire Ernst - by J. Barry O'Connell](https://www.themarylandwire.com/p/wired-maryland-claire-ernst)

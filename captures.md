@@ -1034,6 +1034,7 @@ Watched since 2026-11-18T17:10:19Z.
 | 2026-12-04T15:54:03Z | `d9089c9aef5fd0b7…` | [20261204T155403Z.html](captures/wa-king-observing/20261204T155403Z.html) |
 | 2026-12-10T09:08:09Z | `40245b62e5ae51c7…` | [20261210T090809Z.html](captures/wa-king-observing/20261210T090809Z.html) |
 | 2026-12-10T16:41:16Z | `909279b318876584…` | [20261210T164116Z.html](captures/wa-king-observing/20261210T164116Z.html) |
+| 2026-12-12T08:22:21Z | `b9eeb4852b784e32…` | [20261212T082221Z.html](captures/wa-king-observing/20261212T082221Z.html) |
 
 ## WA: wa-post-election-audits
 
