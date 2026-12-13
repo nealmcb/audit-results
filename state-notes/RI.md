@@ -9,8 +9,10 @@ handwritten tally sheets as scans on its
 [Westerly Town Council](https://elections.ri.gov/sites/g/files/xkgbur756/files/2026-12/Tally%20Sheets%20-%20Westerly%20Town%20Council%20-%20RLA-%20General%202026.pdf),
 45 pages). Its Audit Center says the audits took place on November 23 and 24 at a 9% risk limit:
 State Question 1 by batch comparison, which achieved a risk of 8.7%, and the Westerly Town
-Council by ballot polling, which achieved 0.4%. The seed was rolled with dice on November 20 (on
-video). No audit report or Arlo export is posted yet.
+Council by ballot polling, which achieved 0.4%. The seed, 49836039684514936992, was rolled with
+dice on November 20; it is given only in the
+[video](https://www.youtube.com/watch?v=S5Zo1xJFbeU), where it is typed into Arlo. No audit
+report or Arlo export is posted yet.
 
 We have transcribed the sheets. **These transcriptions are raw and unreviewed**: they record what
 we read on each sheet, including crossed-out values, unclear digits and margin notes, and may

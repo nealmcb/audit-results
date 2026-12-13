@@ -30,6 +30,10 @@ check it.
   sample size, from the states' audit reports.
 - **[Captures](captures.md)**: timestamped, hashed copies of state audit pages, taken every 30
   minutes, so anyone can see what was public before each random draw.
+- **[What the audits found, so far](summary.md)**: highlights and what would make audits more
+  checkable.
+- **[Risk-limiting audit methods](methods.md)**: how each state's RLA worked, and what was public
+  before its random seed was drawn.
 - **[Pages that turn away automatic capture](access.md)**: the state and county sites whose
   security services refuse our capture script, why, and how people can help save those pages.
 - **[News](news.md)**: articles and official posts about the 2026 audits, tagged by state.
