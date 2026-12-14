@@ -248,8 +248,9 @@ def access_md(watch, by):
            "pages from bot checks, or by posting audit files where archiving is allowed, such as a "
            "public file repository.\n",
            "## Help wanted\n",
-           "Most useful: people who can save a page from their own browser at a set time, such as "
-           "the hour before a random draw, and send us the file. See [Help wanted](help-wanted.md).\n",
+           "Most useful: people who can save a page from their own browser when it changes, such "
+           "as the day results are expected to be posted, and send us the file. See "
+           "[Help wanted](help-wanted.md).\n",
            "## Watched pages that have turned the script away\n"]
     lines = ["| State | Page | What the site sent | Service | Turned away | First turned away | Saved by hand |",
              "|---|---|---|---|---|---|---|"]

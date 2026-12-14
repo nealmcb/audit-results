@@ -37,7 +37,7 @@ Election offices could make all of this easier by exempting their audit and resu
 
 ## Help wanted
 
-Most useful: people who can save a page from their own browser at a set time, such as the hour before a random draw, and send us the file. See [Help wanted](help-wanted.md).
+Most useful: people who can save a page from their own browser when it changes, such as the day results are expected to be posted, and send us the file. See [Help wanted](help-wanted.md).
 
 ## Watched pages that have turned the script away
 

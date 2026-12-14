@@ -60,7 +60,11 @@ What worked:
   screen as it was rolled, drew the sample in view, and posted the audit teams' tally sheets.
 - **Georgia, Maryland, Pennsylvania and Texas** posted Arlo's full audit reports, which list every
   sampled batch or ballot with its machine and hand counts.
-- **Cecil County, Maryland, and Colorado** reported their own problems in writing.
+- **Cecil County, Maryland** reported in writing that its Board of Education recount had been
+  irregular, and what it is changing as a result.
+- **Colorado** published every discrepancy its audit boards recorded, with the most likely cause of
+  each: the small human errors expected in any large hand count, documented for quality
+  improvement.
 
 What would help, at little cost:
 
