@@ -751,6 +751,8 @@ Watched since 2026-11-10T15:17:49Z.
 | 2026-11-10T15:17:49Z | `6669d7a41791658a…` | [20261110T151749Z.html](captures/nm-elections/20261110T151749Z.html) |
 | 2026-12-10T11:09:58Z | `9a4519fca7cec933…` | [20261210T110958Z.html](captures/nm-elections/20261210T110958Z.html) |
 | 2026-12-10T18:41:25Z | `91e98597f31ef942…` | [20261210T184125Z.html](captures/nm-elections/20261210T184125Z.html) |
+| 2026-12-14T10:40:49Z | `7a170ea0546a5294…` | [20261214T104049Z.html](captures/nm-elections/20261214T104049Z.html) |
+| 2026-12-14T18:13:04Z | `a3809b1c440a930a…` | [20261214T181304Z.html](captures/nm-elections/20261214T181304Z.html) |
 
 ## NV: nv-rla
 

@@ -133,6 +133,7 @@ Articles and official posts about post-election audits of the November 3, 2026 g
 
 - **[Pennsylvania kicks off 2026 general election audit with live dice roll](https://www.wgal.com/article/pennsylvania-general-election-audit-live-dice-roll/74423259)**, WGAL. The audit was scheduled for noon on Friday, Nov. 13, and will feature Secretary of the Commonwealth Al Schmidt. Department staff rolled 10-sided dice to generate a 20-digit seed number. _Published 2026-11-13 16:57 UTC; copy kept 2026-11-17 01:32 UTC._ [PA](states/PA.md)
 - **[Department of State Kick Off Risk-Limiting Audit of 2026 General Election with Livestreamed Dice Roll](https://www.facebook.com/PADepartmentofState/videos/2172973120761958)**, Pennsylvania Department of State (Facebook video). Recording of the Nov 13 dice roll; the seed shown on screen is 48828428706800623218. _copy kept 2026-11-17 01:32 UTC._ [PA](states/PA.md)
+- **[No changes to county's election results](https://www.thecoosacountynews.com/2026/11/13/no-changes-to-countys-election-results/)**, The Coosa County News. _copy kept 2026-12-14 21:37 UTC._ [AL](states/AL.md)
 
 ## 2026-11-12
 
@@ -183,4 +184,8 @@ Articles and official posts about post-election audits of the November 3, 2026 g
 ## 2026-10-26
 
 - **[Anthropic AI Agent Accessed Publicly Available Information, Georgia Elections Remain Secure](https://sos.ga.gov/news/anthropic-ai-agent-accessed-publicly-available-information-georgia-elections-remain-secure)**, Georgia Secretary of State. The Secretary of State's office says an Anthropic AI agent accessed only information available through the state's public Data Hub, did not access the voter list or bypass a paywall, and that Georgia's election systems remain secure. [GA](states/GA.md)
+
+## 2026-04-10
+
+- **[Mandatory post-election audits to start in November](https://www.decaturdaily.com/news/elections/mandatory-post-election-audits-to-start-in-november/article_9267f610-68ce-4f81-af7d-b35319a88ddd.html)**, The Decatur Daily. _Published 2026-04-10 05:15 UTC; copy kept 2026-12-14 21:37 UTC._ [AL](states/AL.md)
 
