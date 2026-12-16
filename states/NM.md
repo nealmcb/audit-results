@@ -20,5 +20,5 @@ title: New Mexico
 
 ## Watched pages
 
-- <https://www.sos.nm.gov/voting-and-elections/> (auditor precinct selection by Nov 15; fetched regularly; 5 saved copies)
+- <https://www.sos.nm.gov/voting-and-elections/> (auditor precinct selection by Nov 15; fetched regularly; 6 saved copies)
 
