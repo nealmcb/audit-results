@@ -187,6 +187,7 @@ seed, or evidence published before a seed.
 | Dec 11 | CA | SOS certification | official | https://www.sos.ca.gov/administration/news-releases-and-advisories/2026-news-releases-and-advisories/office-california-secretary-state-issues-unprocessed-ballot-report |
 | about Dec 11 | AR | Board draws audit counties (2024 draw was at its Dec 11 meeting) | precedent | https://arkansasadvocate.com/2024/12/11/arkansas-election-officials-approve-complaints-for-7-counties-choose-audit-locations/ |
 | Dec 12 | LA | Runoff election (no post-election audit; paperless machines) | news | https://www.kplctv.com/2026/05/14/date-set-louisianas-2026-us-house-races/ |
+| Tue Dec 15 | MD | Narrative RLA report posted (prepared by VotingWorks): audited risk 5.82%; besides the 9 RLA batches, local boards tallied 124 batches from precincts whose check-ins and ballots differed by 5 or more, and 12 random batches; 4 vote differences in 83,013 votes | official (report; copy in the evidence folder) | https://elections.maryland.gov/voting_system/documents/gg26%20reports/GG26-RLA_Report.pdf |
 | Dec 15 | OH | Audit complete (if results declared Nov 24) | computed | https://codes.ohio.gov/ohio-revised-code/section-3505.331 |
 | Dec 15 | NY | State Board of Canvassers | unverified | — |
 | about Dec 17 | MI | Procedural audits complete | computed | https://www.michigan.gov/documents/sos/Post_Election_Audit_Manual_418482_7.pdf |

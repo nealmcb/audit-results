@@ -28,5 +28,6 @@ None yet. Suggestions welcome.
 
 Articles and posts from the site's [news log](../news.md), newest first. They are leads, not evidence: the dates above rest on official sources where we have them.
 
+- 2026-12-18 · American Greatness: [Negative Votes: The Unexplained Arithmetic of Election Night, Part Two › American Greatness](https://amgreatness.com/2026/12/18/negative-votes-the-unexplained-arithmetic-of-election-night-part-two/)
 - 2026-12-02 · Michigan Advance: [As GOP prepares to lose Michigan House majority, lawmakers seek federal voting machine audit](https://michiganadvance.com/2026/12/01/as-gop-prepares-to-lose-michigan-house-majority-lawmakers-seek-federal-voting-machine-audit/)
 

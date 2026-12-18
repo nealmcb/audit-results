@@ -13,7 +13,13 @@ title: Maryland
 - **The RLA** of the Comptroller contest met its 10% risk limit in round 1 (p = 0.058). The
   State Board's [Arlo audit report](../../evidence/MD/audit-report-November-3-2026-Gubernatorial-General-Election-2026-12-02T2145Z.csv)
   lists the 9 batches drawn at random, which matched exactly, and 136 more batches the counties
-  also hand-counted, three of which differed by one vote.
+  also hand-counted, three of which differed by one vote. The State Board's
+  [narrative report](../../evidence/MD/GG26-RLA_Report.pdf), prepared by VotingWorks and posted
+  December 15, explains those 136: state rules add every precinct whose check-ins and ballots cast
+  differ by five or more (124 batches), and one random batch in each jurisdiction that would
+  otherwise have none (12). Across all 145 batches, hand and machine differed by 4 of 83,013 votes.
+  About 8,200 ballots not yet counted when the audit began were treated as votes for the runner-up,
+  making the audit more cautious.
 - **Cecil County's Board of Education recount.** On November 25 the Cecil County Board of
   Canvassers sent the Board of State Canvassers a
   [written statement](../../evidence/MD/Cecil%20Letter%20to%20State%20Board%20of%20Canvassers.pdf)
@@ -50,11 +56,12 @@ title: Maryland
 - **Dec 1**: Anne Arundel County RLA, 9 am ET (14:00 UTC), Glen Burnie. · _official_. <https://www.aacounty.org/elections/meeting-calendar/2026-general-election-risk-limiting-audit>
 - **Dec 2**: RLA completed: Comptroller confirmed in round 1, risk limit met (p = 0.058 against a 10% risk limit). 9 batches (16,282 ballots) drawn at random matched the machine counts exactly; counties also hand-counted other batches (85,198 ballots in all), where hand and machine differed by one vote in three batches. Audit report posted Dec 3. · _official ([audit report](https://elections.maryland.gov/voting_system/documents/gp26%20reports/2026-Gubernatorial-General-Election-Audit_Report.pdf); copy in the evidence folder)_. <https://elections.maryland.gov/voting_system/ballot_audit_plan_manual.html>
 - **Dec 3**: State Board of Canvassers certifies. · _official_. <https://elections.maryland.gov/elections/2026/2026_Election_Calendar.pdf>
+- **Tue Dec 15**: Narrative RLA report posted (prepared by VotingWorks): audited risk 5.82%; besides the 9 RLA batches, local boards tallied 124 batches from precincts whose check-ins and ballots differed by 5 or more, and 12 random batches; 4 vote differences in 83,013 votes. · _official (report; copy in the evidence folder)_. <https://elections.maryland.gov/voting_system/documents/gg26%20reports/GG26-RLA_Report.pdf>
 
 ## Watched pages
 
 - <https://elections.maryland.gov/elections/2026/2026_Election_Calendar.pdf> (RLA contest selection Nov 23, due Dec 2; fetched regularly; 2 saved copies)
-- <https://elections.maryland.gov/voting_system/ballot_audit_plan_manual.html> (RLA results and ceremony posting; fetched regularly; 4 saved copies)
+- <https://elections.maryland.gov/voting_system/ballot_audit_plan_manual.html> (RLA results and ceremony posting; fetched regularly; 5 saved copies)
 - <https://elections.maryland.gov/voting_system/ballot_audit_plan.html> (2026 audit plan; fetched regularly; 5 saved copies)
 - <https://www.aacounty.org/elections/meeting-calendar/2026-general-election-risk-limiting-audit> (Anne Arundel County RLA notice, Dec 1; batches and counts to be posted; fetched regularly; 1 saved copy)
 

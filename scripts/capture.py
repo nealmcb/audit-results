@@ -123,8 +123,9 @@ NOISE = [
 REMOVE = [
     # a spam-trap form field (Gravity Forms "honeypot") whose label rotates between loads and which
     # sits at a different place in the form each time: "CAPTCHA Comments" on South Carolina's audit
-    # page in November 2026, plain "Phone", "LinkedIn", "Company", "Instagram" from December 7
-    re.compile(r"(?:CAPTCHA )?[\w-]+ This field is for validation purposes and should be left unchanged\."),
+    # page in November 2026, plain "Phone", "LinkedIn", "Company", "Instagram", "X/Twitter" from
+    # December 7
+    re.compile(r"(?:CAPTCHA )?[\w/-]+ This field is for validation purposes and should be left unchanged\."),
 ]
 
 

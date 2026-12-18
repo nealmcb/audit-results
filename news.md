@@ -8,6 +8,10 @@ title: News
 
 Articles and official posts about post-election audits of the November 3, 2026 general election, newest first, from Google Alerts and our own searches. State tags link to the state pages.
 
+## 2026-12-18
+
+- **[Negative Votes: The Unexplained Arithmetic of Election Night, Part Two › American Greatness](https://amgreatness.com/2026/12/18/negative-votes-the-unexplained-arithmetic-of-election-night-part-two/)**, American Greatness. States should adopt routine risk-limiting audits of paper ballots, which test the tabulation itself rather than the reporting of it. Michigan's ... _Published 2026-12-18 07:00 UTC; copy kept 2026-12-18 17:18 UTC._ [MI](states/MI.md)
+
 ## 2026-12-13
 
 - **[Dan Cox questions Maryland election results a month after loss to Wes Moore](https://www.baltimoresun.com/2026/12/11/dan-cox-questions-election-results/)**, Baltimore Sun. Risk-limiting audits use samples of paper ballots to assess whether the reported election outcome is correct. This is not the first time Cox has ... _Published 2026-12-11 23:59 UTC; copy kept 2026-12-13 20:48 UTC._ [MD](states/MD.md)

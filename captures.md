@@ -22,7 +22,7 @@ https://www.sos.ca.gov/elections/post-election-audits/1percent-manual-tally
 
 SOS index of county 1% manual tally reports; the 2026 general section is expected with certification (counties by Dec 3, SOS Dec 11)
 
-Watched since 2026-12-01T17:51:11Z.
+Watched since 2026-12-01T17:51:11Z; fetched successfully until 2026-12-17T22:06:00Z, turned away since (HTTP 200); see [Pages that turn away automatic capture](access.md).
 
 | Changed at (UTC) | sha256 | Copy |
 |---|---|---|
@@ -434,6 +434,7 @@ Watched since 2026-11-10T15:16:52Z.
 | 2026-11-17T19:52:33Z | `59c70325e74decf5…` | [20261117T195233Z.html](captures/ga-crawford-rla-notice/20261117T195233Z.html) |
 | 2026-11-20T00:56:54Z | `b354b00b3a134ab8…` | [20261120T005654Z.html](captures/ga-crawford-rla-notice/20261120T005654Z.html) |
 | 2026-12-11T23:20:10Z | `c2f6299f9a34a3fa…` | [20261211T232010Z.html](captures/ga-crawford-rla-notice/20261211T232010Z.html) |
+| 2026-12-16T15:27:39Z | `030ff774189434b1…` | [20261216T152739Z.html](captures/ga-crawford-rla-notice/20261216T152739Z.html) |
 
 ## GA: ga-crawford-rla-results
 
@@ -448,6 +449,7 @@ Watched since 2026-11-20T02:47:53Z.
 | 2026-11-20T02:47:53Z | `287382753720bfe3…` | [20261120T024753Z.html](captures/ga-crawford-rla-results/20261120T024753Z.html) |
 | 2026-12-11T21:19:25Z | `30bbcb036fe93702…` | [20261211T211925Z.html](captures/ga-crawford-rla-results/20261211T211925Z.html) |
 | 2026-12-11T21:49:43Z | `f8682484e22122a9…` | [20261211T214943Z.html](captures/ga-crawford-rla-results/20261211T214943Z.html) |
+| 2026-12-16T13:57:28Z | `78823060686b0ea2…` | [20261216T135728Z.html](captures/ga-crawford-rla-results/20261216T135728Z.html) |
 
 ## GA: ga-forsyth-elections
 
@@ -573,6 +575,7 @@ Watched since 2026-11-12T05:24:58Z.
 | 2026-12-05T11:00:25Z | `53356d04f7ba7080…` | [20261205T110025Z.html](captures/ga-richmond-rla-notice/20261205T110025Z.html) |
 | 2026-12-06T14:37:49Z | `eba0aee92159d656…` | [20261206T143749Z.html](captures/ga-richmond-rla-notice/20261206T143749Z.html) |
 | 2026-12-07T18:25:12Z | `58b365e8572bafa7…` | [20261207T182512Z.html](captures/ga-richmond-rla-notice/20261207T182512Z.html) |
+| 2026-12-16T11:56:13Z | `eba0aee92159d656…` | [20261216T115613Z.html](captures/ga-richmond-rla-notice/20261216T115613Z.html) |
 
 ## GA: ga-sos-audit-information
 
@@ -685,6 +688,7 @@ Watched since 2026-11-10T15:19:26Z.
 | 2026-11-10T15:50:37Z | `8f71ce59a6ef2ec7…` | [20261110T155037Z.html](captures/md-rla-page/20261110T155037Z.html) |
 | 2026-11-30T20:26:44Z | `e0606d8e7e95b92d…` | [20261130T202644Z.html](captures/md-rla-page/20261130T202644Z.html) |
 | 2026-12-04T00:20:13Z | `0df03a4ef11e4d61…` | [20261204T002013Z.html](captures/md-rla-page/20261204T002013Z.html) |
+| 2026-12-15T21:50:30Z | `35031c52c0810fcd…` | [20261215T215030Z.html](captures/md-rla-page/20261215T215030Z.html) |
 
 ## MN: mn-post-election-reviews
 
@@ -807,6 +811,8 @@ Watched since 2026-11-10T15:16:55Z.
 | 2026-11-10T15:49:43Z | `925987592c687b0b…` | [20261110T154943Z.html](captures/pa-post-election-audits/20261110T154943Z.html) |
 | 2026-11-13T18:57:07Z | `45e60eab24cbfe4c…` | [20261113T185707Z.html](captures/pa-post-election-audits/20261113T185707Z.html) |
 | 2026-11-20T15:13:53Z | `c054cd31ab8e8295…` | [20261120T151353Z.html](captures/pa-post-election-audits/20261120T151353Z.html) |
+| 2026-12-15T23:51:36Z | `88fa979d976f3647…` | [20261215T235136Z.html](captures/pa-post-election-audits/20261215T235136Z.html) |
+| 2026-12-16T00:23:29Z | `03c458916ab8aef4…` | [20261216T002329Z.html](captures/pa-post-election-audits/20261216T002329Z.html) |
 
 ## PA: pa-rla-2026-general-report
 
