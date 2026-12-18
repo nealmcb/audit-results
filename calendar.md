@@ -269,6 +269,7 @@ seed, or evidence published before a seed.
 | Tue Dec 15 | MD | Narrative RLA report posted (prepared by VotingWorks): audited risk 5.82%; besides the 9 RLA batches, local boards tallied 124 batches from precincts whose check-ins and ballots differed by 5 or more, and 12 random batches; 4 vote differences in 83,013 votes | official (report; copy in the evidence folder) | [elections.maryland.gov](https://elections.maryland.gov/voting_system/documents/gg26%20reports/GG26-RLA_Report.pdf) |
 | Dec 15 | OH | Audit complete (if results declared Nov 24) | computed | [codes.ohio.gov](https://codes.ohio.gov/ohio-revised-code/section-3505.331) |
 | Dec 15 | NY | State Board of Canvassers | unverified | — |
+| Tue Dec 15 | RI | Partial Arlo exports posted for both RLAs: State Question 1's 14 sampled batches with reported and audited counts (Approve 8,678 reported, 8,686 audited; Reject 4,465 both), and the Westerly Town Council's 861 sampled ballots without audited votes; contest totals, settings and measured risk not included | official | [elections.ri.gov](https://elections.ri.gov/sites/g/files/xkgbur756/files/2026-12/audit-report-RIBOE-November-3-2026-General-Election-Audit-Statewide-Question-1-2026-12-14T1414Z.csv) |
 | about Dec 17 | MI | Procedural audits complete | computed | [michigan.gov](https://www.michigan.gov/documents/sos/Post_Election_Audit_Manual_418482_7.pdf) |
 | about Jan 2–4, 2027 | ND, DE, AL | ND statewide audit report; DE phase 2 district audits; AL audits finish | computed | — |
 

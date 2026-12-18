@@ -1,0 +1,17 @@
+######## SAMPLED BATCHES ########
+Jurisdiction Name,Batch Name,Ballots in Batch,Ticket Numbers: State Question 1,Audited?,Reported Results: State Question 1,Audit Results: State Question 1,Change in Results: State Question 1,Change in Margin: State Question 1,Last Edited By,Combined Batch
+RIBOE,Bristol 0208 - 1,577,Round 1: 0.838776029366159857,Yes,Approve: 316; Reject: 244,Approve: 315; Reject: 246,Approve: +1; Reject: -2,3,johanna.l.petrarca@elections.ri.gov,
+RIBOE,Cranston 0724 - 1,878,Round 1: 0.9609911807103539960,Yes,Approve: 527; Reject: 315,Approve: 526; Reject: 315,Approve: +1,1,johanna.l.petrarca@elections.ri.gov,
+RIBOE,Cranston EV 0700 - 1,2673,Round 1: 0.227064389652968533,Yes,Approve: 1559; Reject: 1006,Approve: 1560; Reject: 1004,Approve: -1; Reject: +2,-3,johanna.l.petrarca@elections.ri.gov,
+RIBOE,East Providence 1008 - 1,645,Round 1: 0.015272534884773684,Yes,Approve: 342; Reject: 268,Approve: 343; Reject: 267,Approve: -1; Reject: +1,-2,johanna.l.petrarca@elections.ri.gov,
+RIBOE,MB East Providence 1,800,Round 1: 0.579255244313134171,Yes,Approve: 509; Reject: 225,Approve: 515; Reject: 227,Approve: -6; Reject: -2,-4,johanna.l.petrarca@elections.ri.gov,
+RIBOE,MB Providence 2,961,Round 1: 0.9428829775911324929,Yes,Approve: 709; Reject: 193,Approve: 710; Reject: 191,Approve: -1; Reject: +2,-3,johanna.l.petrarca@elections.ri.gov,
+RIBOE,Newport 2108 - 1,631,Round 1: 0.458376420742662582,Yes,Approve: 360; Reject: 239,Approve: 361; Reject: 239,Approve: -1,-1,johanna.l.petrarca@elections.ri.gov,
+RIBOE,North Smithfield 2502 - 2,377,Round 1: 0.854503276502846045,Yes,Approve: 173; Reject: 189,Approve: 173; Reject: 188,Reject: +1,-1,johanna.l.petrarca@elections.ri.gov,
+RIBOE,Providence 2822 - 1,599,Round 1: 0.231012547013741711,Yes,Approve: 464; Reject: 94,Approve: 464; Reject: 94,,,johanna.l.petrarca@elections.ri.gov,
+RIBOE,Providence EV 2800 - 3,2902,Round 1: 0.473446155863841125,Yes,Approve: 2306; Reject: 441,Approve: 2304; Reject: 442,Approve: +2; Reject: -1,3,johanna.l.petrarca@elections.ri.gov,
+RIBOE,Smithfield 3105 - 1,388,Round 1: 0.9113054395415980825,Yes,Approve: 184; Reject: 188,Approve: 184; Reject: 189,Reject: -1,1,johanna.l.petrarca@elections.ri.gov,
+RIBOE,Smithfield 3106 (combined),679,Round 1: 0.822461780384456546 (Smithfield 3106 - 1),Yes,Approve: 329; Reject: 328,Approve: 329; Reject: 328,,,johanna.l.petrarca@elections.ri.gov,"Combines Smithfield 3106 - 1, Smithfield 3106 - 2"
+RIBOE,Warren 3404 - 1,649,Round 1: 0.676942797896358195,Yes,Approve: 360; Reject: 270,Approve: 360; Reject: 272,Reject: -2,2,johanna.l.petrarca@elections.ri.gov,
+RIBOE,Warwick 3521 - 1,1026,Round 1: 0.509022626208306094,Yes,Approve: 540; Reject: 465,Approve: 542; Reject: 463,Approve: -2; Reject: +2,-4,johanna.l.petrarca@elections.ri.gov,
+Totals,,13785,,,Approve: 8678; Reject: 4465,Approve: 8686; Reject: 4465,,

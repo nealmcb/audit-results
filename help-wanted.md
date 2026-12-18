@@ -17,7 +17,7 @@ or a copy obtained from the election office, would fill the gap. Last checked De
 
 | State | What's missing | Where to ask or look |
 |---|---|---|
-| RI | Arlo audit report exports for State Question 1 and the Westerly Town Council (the per-batch and per-ballot audited counts, the seed and the statistical test) | Board of Elections; asked informally December 11 |
+| RI | The full Arlo audit reports for State Question 1 and the Westerly Town Council: the posted exports (December 15) give State Question 1's batch counts and Westerly's sample list, but not Westerly's audited votes, the contest totals, the audit settings or each round's measured risk | Board of Elections; asked informally December 11 |
 | VA | Result of the November 19 risk-limiting audit of U.S. House District 3 | Department of Elections; State Board of Elections |
 | NV | Certificate of Completion for the general election's risk-limiting audit, with its seed | Secretary of State |
 | WA | Results of the November 19 county risk-limiting audits, and any statewide report | Secretary of State; the audited counties (King, Snohomish, Kitsap, Spokane, Thurston, Whatcom) |

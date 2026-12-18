@@ -21,8 +21,17 @@ handwritten tally sheets as scans on its
 State Question 1 by batch comparison, which achieved a risk of 8.7%, and the Westerly Town
 Council by ballot polling, which achieved 0.4%. The seed, 49836039684514936992, was rolled with
 dice on November 20; it is given only in the
-[video](https://www.youtube.com/watch?v=S5Zo1xJFbeU), where it is typed into Arlo. No audit
-report or Arlo export is posted yet.
+[video](https://www.youtube.com/watch?v=S5Zo1xJFbeU), where it is typed into Arlo.
+
+On December 15 the Board posted two Arlo exports, generated December 14. For
+[State Question 1](https://elections.ri.gov/sites/g/files/xkgbur756/files/2026-12/audit-report-RIBOE-November-3-2026-General-Election-Audit-Statewide-Question-1-2026-12-14T1414Z.csv)
+it lists the 14 sampled batches (13,785 ballots) with each batch's reported and audited counts:
+Approve 8,678 and Reject 4,465 reported, Approve 8,686 and Reject 4,465 audited. Eleven batches
+differ, by 1 to 6 votes each. For the
+[Westerly Town Council](https://elections.ri.gov/sites/g/files/xkgbur756/files/2026-12/audit-report-RIBOE-November-3-2026-General-Election-Westerly-Town-Council-2026-12-14T1407Z.csv)
+it lists the 861 sampled ballots with their 900 ticket numbers, but not the audited votes. Neither
+file includes the sections of a full Arlo report that give the contest totals, the audit settings
+and each round's measured risk.
 
 We have transcribed the sheets. **These transcriptions are raw and unreviewed**: they record what
 we read on each sheet, including crossed-out values, unclear digits and margin notes, and may
@@ -49,6 +58,7 @@ contain reading errors. Corrections are welcome.
 - **Fri Nov 20**: Dice roll for the RLA seed, 49836039684514936992: 20 ten-sided dice rolled one at a time by staff and audience volunteers, each digit typed into Arlo and written on a numbered sheet, then 14 batches drawn for State Question 1. The seed is given only in the video (Arlo's entry box, about 14:23–15:11), not in the Audit Center's text. · _official (Board of Elections, seen via a browser capture Dec 9)_. <https://elections.ri.gov/elections/risk-limiting-audit-center>
 - **Nov 23–24**: RLAs at a 9% risk limit: State Question 1 by batch comparison (risk achieved 8.7%) and the Westerly Town Council by ballot polling (0.4%); videos of both days on the Audit Center. · _official (Board of Elections, seen via a browser capture Dec 9)_. <https://elections.ri.gov/elections/risk-limiting-audit-center>
 - **Nov 30–Dec 1**: Hand-count tally sheets posted for the RLAs of State Question 1 (152 scanned pages; scan dated Dec 1) and the Westerly Town Council (45 pages; Nov 30): each pile of up to 100 ballots tallied Approve, Reject and no valid vote, signed by its audit team. No audit report or outcome posted yet. · _official (scans kept in the site's gitignored large-file folder, hashes in the capture log)_. <https://elections.ri.gov/elections/risk-limiting-audit-center>
+- **Tue Dec 15**: Partial Arlo exports posted for both RLAs: State Question 1's 14 sampled batches with reported and audited counts (Approve 8,678 reported, 8,686 audited; Reject 4,465 both), and the Westerly Town Council's 861 sampled ballots without audited votes; contest totals, settings and measured risk not included. · _official_. <https://elections.ri.gov/sites/g/files/xkgbur756/files/2026-12/audit-report-RIBOE-November-3-2026-General-Election-Audit-Statewide-Question-1-2026-12-14T1414Z.csv>
 
 ## Watched pages
 

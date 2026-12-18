@@ -47,7 +47,7 @@ title: States
 | [Oklahoma](OK.md) | 0 | 0 |
 | [Oregon](OR.md) | 4 | 1 |
 | [Pennsylvania](PA.md) | 5 | 3 |
-| [Rhode Island](RI.md) | 7 | 1 |
+| [Rhode Island](RI.md) | 8 | 1 |
 | [South Carolina](SC.md) | 2 | 2 |
 | [South Dakota](SD.md) | 0 | 0 |
 | [Tennessee](TN.md) | 1 | 0 |
