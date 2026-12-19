@@ -11,6 +11,17 @@ Articles and official posts about post-election audits of the November 3, 2026 g
 ## 2026-12-18
 
 - **[Negative Votes: The Unexplained Arithmetic of Election Night, Part Two › American Greatness](https://amgreatness.com/2026/12/18/negative-votes-the-unexplained-arithmetic-of-election-night-part-two/)**, American Greatness. States should adopt routine risk-limiting audits of paper ballots, which test the tabulation itself rather than the reporting of it. Michigan's ... _Published 2026-12-18 07:00 UTC; copy kept 2026-12-18 17:18 UTC._ [MI](states/MI.md)
+- **[2 more Lucas County elections board members resign](https://www.toledoblade.com/local/politics/2026/12/18/lucas-county-elections-board-members-resign/stories/20261218093)**, Toledo Blade. _Published 2026-12-18 15:11 (no time zone); copy kept 2026-12-19 16:28 UTC._ [OH](states/OH.md)
+- **[Remaining three Lucas County Board of Elections members submit resignations](https://www.yahoo.com/news/politics/articles/remaining-three-lucas-county-board-205114981.html)**, Yahoo News. _Published 2026-12-18 20:51 UTC; copy kept 2026-12-19 16:28 UTC._ [OH](states/OH.md)
+
+## 2026-12-17
+
+- **[LaRose fires member of Lucas County elections board who refused to resign](https://www.toledoblade.com/local/politics/2026/12/17/larose-fires-lucas-county-elections-board-resign/stories/20261217091)**, Toledo Blade. _Published 2026-12-17 17:57 (no time zone); copy kept 2026-12-19 16:28 UTC._ [OH](states/OH.md)
+
+## 2026-12-16
+
+- **[Ohio secretary of state demands local election board resign after missing votes in legislative race](https://www.wsbtv.com/news/national/ohio-secretary-state/A3UXFKWVCY3T5OBEHJQBJUWAOM/)**, Associated Press (via WSB-TV). _Published 2026-12-16 18:28 UTC; copy kept 2026-12-19 16:27 UTC._ [OH](states/OH.md)
+- **[Ohio secretary of state demands local election board resign after missing votes](https://spectrumnews1.com/oh/columbus/news/2026/12/16/ohio-secretary-of-state-demands-local-election-board-resign-after-missing-votes)**, Spectrum News 1. _Published 2026-12-16 19:54 UTC; copy kept 2026-12-19 16:27 UTC._ [OH](states/OH.md)
 
 ## 2026-12-13
 
@@ -20,6 +31,7 @@ Articles and official posts about post-election audits of the November 3, 2026 g
 
 - **[Talarico and Hinojosa Midterm Margins: What Texas Audit, Final Count Reveal - Newsweek](https://www.newsweek.com/talarico-and-hinojosa-midterm-margins-what-texas-audit-final-count-reveal-12814008)**, Newsweek. Unlike a full recount, a risk-limiting audit examines a statistical sample of ballots to test the accuracy of a reported election outcome. The process ... _Published 2026-12-11 00:38 (no time zone); copy kept 2026-12-11 16:05 UTC._ [TX](states/TX.md)
 - **[Secretary of the Commonwealth certifies election results - Times Observer](https://www.timesobserver.com/news/local-news/2026/12/secretary-of-the-commonwealth-certifies-election-results/)**, Times Observer. After counties confirmed the accuracy of reported results through two pre-certification audits ... The other is a statistically based risk-limiting ... _copy kept 2026-12-11 16:05 UTC._ [PA](states/PA.md)
+- **[Everything we know about Lucas County election issues](https://www.cleveland19.com/2026/12/11/everything-we-know-about-lucas-county-election-issues/)**, Cleveland 19. _Published 2026-12-02 17:43 UTC; copy kept 2026-12-19 16:27 UTC._ [OH](states/OH.md)
 
 ## 2026-12-10
 

@@ -45,7 +45,7 @@ Wanted: Arlo's list of batches for each county, and the manifests and results wh
 
 ## Watched pages
 
-- <https://www.pa.gov/en/agencies/vote/elections/post-election-audits.html> (RLA dice roll Nov 13 (Governor); fetched regularly; 6 saved copies)
+- <https://www.pa.gov/en/agencies/vote/elections/post-election-audits.html> (RLA dice roll Nov 13 (Governor); [turns away automatic capture](../access.md); 6 saved copies)
 - <https://www.pa.gov/agencies/dos/newsroom> (day-of RLA dice-roll release (Nov 13), with seed and livestream; fetched regularly; 1 saved copy)
 - <https://www.pa.gov/content/dam/copapwp-pagov/en/vote/elections/risk-limiting-audit-reports/2026-general-election/audit-report-november-3-2026-general-election-2026-11-19t1653z.csv> (Arlo audit report, 2026 general RLA (generated 2026-11-19 16:53 UTC); fetched regularly; 1 saved copy)
 

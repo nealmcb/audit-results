@@ -442,7 +442,7 @@ https://www.crawfordcountyga.org/notice-risk-limiting-audit-results/
 
 Crawford County notice: RLAs complete Nov 19
 
-Watched since 2026-11-20T02:47:53Z.
+Watched since 2026-11-20T02:47:53Z; fetched successfully until 2026-12-18T17:53:09Z, turned away since (HTTP curl: (6) Could not resolve host: www.crawfordcountyga.org); see [Pages that turn away automatic capture](access.md).
 
 | Changed at (UTC) | sha256 | Copy |
 |---|---|---|
@@ -803,7 +803,7 @@ https://www.pa.gov/en/agencies/vote/elections/post-election-audits.html
 
 RLA dice roll Nov 13 (Governor)
 
-Watched since 2026-11-10T15:16:55Z.
+Watched since 2026-11-10T15:16:55Z; fetched successfully until 2026-12-18T16:11:34Z, turned away since (HTTP curl: (6) Could not resolve host: www.pa.gov); see [Pages that turn away automatic capture](access.md).
 
 | Changed at (UTC) | sha256 | Copy |
 |---|---|---|
@@ -844,7 +844,7 @@ https://scvotes.gov/elections-statistics/election-audits/
 
 ballot-image audit
 
-Watched since 2026-11-10T15:17:36Z.
+Watched since 2026-11-10T15:17:36Z; fetched successfully until 2026-12-18T18:23:12Z, turned away since (HTTP curl: (6) Could not resolve host: scvotes.gov); see [Pages that turn away automatic capture](access.md).
 
 | Changed at (UTC) | sha256 | Copy |
 |---|---|---|

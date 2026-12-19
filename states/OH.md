@@ -64,6 +64,48 @@ sent a bipartisan team from his office to Lucas County, and news reports say he 
 of the recount counted by hand from 5% to 10% of the votes
 ([NBC News](https://www.nbcnews.com/politics/2026-election/ohio-county-ballots-state-house-seat-david-fournier-edward-schimmel-rcna612274)).
 
+### The Secretary of State's investigation
+
+On December 16 Secretary of State Frank LaRose released a 15-page
+[report of investigation](../../evidence/OH/oh-sos-lucas-investigation-2026-12-16.pdf) into the
+Lucas County board and, in a [letter](../../evidence/OH/oh-sos-larose-letter-lucas-2026-12-16.pdf)
+the same day, asked every board member to resign by 5 p.m. on December 18 or be removed under
+[R.C. 3501.16](https://codes.ohio.gov/ohio-revised-code/section-3501.16). The director and deputy
+director had already resigned. LaRose removed one member, Kurt Young, on December 17 after he
+refused to resign; the other three resigned on December 18, one of them under protest. LaRose has
+asked both county parties to recommend new members, to be seated January 4, 2027
+([Toledo Blade, Dec 17](https://www.toledoblade.com/local/politics/2026/12/17/larose-fires-lucas-county-elections-board-resign/stories/20261217091);
+[Yahoo News, Dec 18](https://www.yahoo.com/news/politics/articles/remaining-three-lucas-county-board-205114981.html)).
+The report's main findings:
+
+- **Cause.** A ballot layout error involving the Swanton Library District led to a rebuild of the
+  election database after early voting began on October 6. Results from the first two days could
+  not be loaded into the rebuilt database, so those paper ballots had to be rescanned; they were
+  not, and they had not been kept apart from later ballots.
+- **Reconciliation.** The omission should have shown up as a mismatch between voter check-ins in
+  the Triad registration system and ballots in Electionware. Ohio's manual requires such a mismatch
+  to be resolved with the Secretary of State's office before certification.
+- **More ballots found after the recount.** During a further reconciliation the board found 437
+  ballots from the Highland recount location that were not in the tabulated results of either
+  earlier recount effort, and 8 more that had to be remade. Early in-person check-ins then exceeded
+  ballots by 53 (40,877 to 40,824), which the investigators recorded as unresolved: the board kept
+  no reliable record of voters who checked in and left without voting. The report does not say
+  whether the results were amended again.
+- **Records.** Scanner USB drives from the first two days were reused, and the State Highway
+  Patrol's forensic lab could recover nothing from the backups. Security video was at first said to
+  be past its 30-day retention, and was later believed to exist.
+- **Intent.** Investigators found negligence and process failures, and no evidence of criminal
+  misconduct.
+- **The post-election audit**, finished December 15, hand-counted ballots making up 5% of those
+  cast in three contests (Attorney General, U.S. Senator and the 9th Congressional District) and
+  reported 99.97% accuracy, with single-ballot differences in several precincts attributed to
+  sorting errors. As the report notes, the audit checks tabulation and doesn't explain the 53-ballot
+  difference.
+
+The report also says the error was flagged by the Secretary of State's own pre-certification
+checks of early-voting records, and that board staff told investigators they found it while
+preparing the recount.
+
 ## What Ohio's rules check
 
 The Secretary of State's [Directive 2026-48](../../evidence/OH/oh-sos-directive-2026-48.pdf) sets
@@ -103,7 +145,8 @@ its site stops at 99,999 of the 160,547 ballots. Its records give each ballot's 
 style and choices; like most published cast vote records, they leave out details such as the
 voting method, which could single out a few voters' ballots.
 
-Wanted: Lucas County's complete cast vote record, and its audit notice and results.
+Wanted: Lucas County's complete cast vote record, its audit's sample and precinct-level results,
+and whether its certified results changed after the 437 ballots were found.
 
 ## 2026 audit dates
 
@@ -116,10 +159,13 @@ Wanted: Lucas County's complete cast vote record, and its audit notice and resul
 - **Dec 3**: Lucas County recounts House District 44 and Sylvania Issue 14, from 8:30 am ET (13:30 UTC), Early Vote Center, 3737 W. Sylvania Ave., Toledo; its audit follows once the recounts are certified. · _official_. <https://www.lucascountyohiovotes.gov/public_notices/index.php>
 - **Dec 10–15**: Lucas County post-election audit, from Thu Dec 10 (training 8:30 am ET (13:30 UTC), audit right after), tentatively through Tue Dec 15, 3737 W. Sylvania Ave., Entrance C, Toledo: U.S. Senator, Ohio Attorney General, U.S. Congress District 9. · _official (board notice, seen via a browser capture Dec 9)_. <https://www.lucascountyohiovotes.gov/public_notices/index.php>
 - **Dec 15**: Audit complete (if results declared Nov 24). · _computed_. <https://codes.ohio.gov/ohio-revised-code/section-3505.331>
+- **Tue Dec 15**: Lucas County completes its post-election audit: 5% of ballots hand-counted in three contests (Attorney General, U.S. Senator, 9th Congressional District), 99.97% accuracy reported, per the Secretary of State's report. · _official_. <https://github.com/nealmcb/audit-results/blob/main/evidence/OH/oh-sos-lucas-investigation-2026-12-16.pdf>
+- **Wed Dec 16**: Secretary of State's report of investigation of the Lucas County board, and letter asking all board members to resign by 5 pm ET (22:00 UTC) Dec 18 or be removed (R.C. 3501.16); the report also records 437 more ballots found after the recount and a 53-ballot check-in difference left unresolved. · _official_. <https://github.com/nealmcb/audit-results/blob/main/evidence/OH/oh-sos-lucas-investigation-2026-12-16.pdf>
 
 _Not yet confirmed by an official source:_
 
 - Fri Dec 4: Lucas County certifies its recounts of House District 44 and Sylvania Issue 14, confirming the corrected outcomes (Fournier wins District 44; Issue 14 passes); some ballots were hand-counted because they had become too worn to run through a scanner. Its post-election audit, monitored by the state, is expected to begin the next week. · _news (WTOL)_. <https://www.wtol.com/article/news/politics/elections/recount-confirms-flipped-outcomes-in-district-44-race-sylvania-issue-14-ohio-lucas-county/512-fd6d8d12-2a94-429e-a8f4-cb6ab0cbb3dc>
+- Dec 17–18: Lucas County board: LaRose removes Kurt Young (Dec 17); the other three members resign (Dec 18); new board to be seated Jan 4, 2027. · _news_. <https://www.yahoo.com/news/politics/articles/remaining-three-lucas-county-board-205114981.html>
 
 ## Watched pages
 
@@ -129,5 +175,11 @@ None yet. Suggestions welcome.
 
 Articles and posts from the site's [news log](../news.md), newest first. They are leads, not evidence: the dates above rest on official sources where we have them.
 
+- 2026-12-18 · Toledo Blade: [2 more Lucas County elections board members resign](https://www.toledoblade.com/local/politics/2026/12/18/lucas-county-elections-board-members-resign/stories/20261218093)
+- 2026-12-18 · Yahoo News: [Remaining three Lucas County Board of Elections members submit resignations](https://www.yahoo.com/news/politics/articles/remaining-three-lucas-county-board-205114981.html)
+- 2026-12-17 · Toledo Blade: [LaRose fires member of Lucas County elections board who refused to resign](https://www.toledoblade.com/local/politics/2026/12/17/larose-fires-lucas-county-elections-board-resign/stories/20261217091)
+- 2026-12-16 · Associated Press (via WSB-TV): [Ohio secretary of state demands local election board resign after missing votes in legislative race](https://www.wsbtv.com/news/national/ohio-secretary-state/A3UXFKWVCY3T5OBEHJQBJUWAOM/)
+- 2026-12-16 · Spectrum News 1: [Ohio secretary of state demands local election board resign after missing votes](https://spectrumnews1.com/oh/columbus/news/2026/12/16/ohio-secretary-of-state-demands-local-election-board-resign-after-missing-votes)
+- 2026-12-11 · Cleveland 19: [Everything we know about Lucas County election issues](https://www.cleveland19.com/2026/12/11/everything-we-know-about-lucas-county-election-issues/)
 - 2026-12-03 · Signal Ohio: [Ohio candidate's wife plays detective to discover uncounted ballots](https://signalohio.org/ohio-candidates-wife-plays-detective-to-find-uncounted-ballots-ahead-of-election-reversal/)
 

@@ -153,7 +153,7 @@ _Not yet confirmed by an official source:_
 - <https://www.forsythco.com/app/uploads/2026/11/11-03-26-RLA.-SOS-selected-Batches-Tally-Sheets.pdf> (audit board tally sheets, SOS-selected batches; fetched regularly; 1 saved copy)
 - <https://www.forsythco.com/app/uploads/2026/11/11-03-26-RLA-BRE-selected-Batch-Tally-Sheet-1.pdf> (audit board tally sheet, batch chosen by the county board; fetched regularly; 1 saved copy)
 - <https://www.cobbcounty.gov/news/cobb-county-post-election-audits-verify-november-3-election-results> (Cobb County release: RLA and ballot image audit results; fetched regularly; 1 saved copy)
-- <https://www.crawfordcountyga.org/notice-risk-limiting-audit-results/> (Crawford County notice: RLAs complete Nov 19; fetched regularly; 4 saved copies)
+- <https://www.crawfordcountyga.org/notice-risk-limiting-audit-results/> (Crawford County notice: RLAs complete Nov 19; [turns away automatic capture](../access.md); 4 saved copies)
 - <https://sos.ga.gov/news/historic-number-risk-limiting-audits-confirm-election-outcomes> (SOS release: RLAs confirm outcomes; [turns away automatic capture](../access.md); 0 saved copies)
 
 ## In the news

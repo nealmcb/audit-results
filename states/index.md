@@ -43,7 +43,7 @@ title: States
 | [New York](NY.md) | 3 | 0 |
 | [North Carolina](NC.md) | 4 | 1 |
 | [North Dakota](ND.md) | 5 | 1 |
-| [Ohio](OH.md) | 8 | 0 |
+| [Ohio](OH.md) | 11 | 0 |
 | [Oklahoma](OK.md) | 0 | 0 |
 | [Oregon](OR.md) | 4 | 1 |
 | [Pennsylvania](PA.md) | 5 | 3 |

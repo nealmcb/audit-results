@@ -54,6 +54,48 @@ sent a bipartisan team from his office to Lucas County, and news reports say he 
 of the recount counted by hand from 5% to 10% of the votes
 ([NBC News](https://www.nbcnews.com/politics/2026-election/ohio-county-ballots-state-house-seat-david-fournier-edward-schimmel-rcna612274)).
 
+### The Secretary of State's investigation
+
+On December 16 Secretary of State Frank LaRose released a 15-page
+[report of investigation](../../evidence/OH/oh-sos-lucas-investigation-2026-12-16.pdf) into the
+Lucas County board and, in a [letter](../../evidence/OH/oh-sos-larose-letter-lucas-2026-12-16.pdf)
+the same day, asked every board member to resign by 5 p.m. on December 18 or be removed under
+[R.C. 3501.16](https://codes.ohio.gov/ohio-revised-code/section-3501.16). The director and deputy
+director had already resigned. LaRose removed one member, Kurt Young, on December 17 after he
+refused to resign; the other three resigned on December 18, one of them under protest. LaRose has
+asked both county parties to recommend new members, to be seated January 4, 2027
+([Toledo Blade, Dec 17](https://www.toledoblade.com/local/politics/2026/12/17/larose-fires-lucas-county-elections-board-resign/stories/20261217091);
+[Yahoo News, Dec 18](https://www.yahoo.com/news/politics/articles/remaining-three-lucas-county-board-205114981.html)).
+The report's main findings:
+
+- **Cause.** A ballot layout error involving the Swanton Library District led to a rebuild of the
+  election database after early voting began on October 6. Results from the first two days could
+  not be loaded into the rebuilt database, so those paper ballots had to be rescanned; they were
+  not, and they had not been kept apart from later ballots.
+- **Reconciliation.** The omission should have shown up as a mismatch between voter check-ins in
+  the Triad registration system and ballots in Electionware. Ohio's manual requires such a mismatch
+  to be resolved with the Secretary of State's office before certification.
+- **More ballots found after the recount.** During a further reconciliation the board found 437
+  ballots from the Highland recount location that were not in the tabulated results of either
+  earlier recount effort, and 8 more that had to be remade. Early in-person check-ins then exceeded
+  ballots by 53 (40,877 to 40,824), which the investigators recorded as unresolved: the board kept
+  no reliable record of voters who checked in and left without voting. The report does not say
+  whether the results were amended again.
+- **Records.** Scanner USB drives from the first two days were reused, and the State Highway
+  Patrol's forensic lab could recover nothing from the backups. Security video was at first said to
+  be past its 30-day retention, and was later believed to exist.
+- **Intent.** Investigators found negligence and process failures, and no evidence of criminal
+  misconduct.
+- **The post-election audit**, finished December 15, hand-counted ballots making up 5% of those
+  cast in three contests (Attorney General, U.S. Senator and the 9th Congressional District) and
+  reported 99.97% accuracy, with single-ballot differences in several precincts attributed to
+  sorting errors. As the report notes, the audit checks tabulation and doesn't explain the 53-ballot
+  difference.
+
+The report also says the error was flagged by the Secretary of State's own pre-certification
+checks of early-voting records, and that board staff told investigators they found it while
+preparing the recount.
+
 ## What Ohio's rules check
 
 The Secretary of State's [Directive 2026-48](../../evidence/OH/oh-sos-directive-2026-48.pdf) sets
@@ -93,4 +135,5 @@ its site stops at 99,999 of the 160,547 ballots. Its records give each ballot's 
 style and choices; like most published cast vote records, they leave out details such as the
 voting method, which could single out a few voters' ballots.
 
-Wanted: Lucas County's complete cast vote record, and its audit notice and results.
+Wanted: Lucas County's complete cast vote record, its audit's sample and precinct-level results,
+and whether its certified results changed after the 437 ballots were found.
