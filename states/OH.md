@@ -90,7 +90,8 @@ The report's main findings:
   earlier recount effort, and 8 more that had to be remade. Early in-person check-ins then exceeded
   ballots by 53 (40,877 to 40,824), which the investigators recorded as unresolved: the board kept
   no reliable record of voters who checked in and left without voting. The report does not say
-  whether the results were amended again.
+  whether the results were amended again, and as of December 19 the county's website showed no
+  notice, minutes or results posted after December 8.
 - **Records.** Scanner USB drives from the first two days were reused, and the State Highway
   Patrol's forensic lab could recover nothing from the backups. Security video was at first said to
   be past its 30-day retention, and was later believed to exist.

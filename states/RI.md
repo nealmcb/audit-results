@@ -62,5 +62,5 @@ contain reading errors. Corrections are welcome.
 
 ## Watched pages
 
-- <https://elections.ri.gov/elections/risk-limiting-audit-center> (targets by Nov 13; seed ceremony; [turns away automatic capture](../access.md); 1 saved copy)
+- <https://elections.ri.gov/elections/risk-limiting-audit-center> (targets by Nov 13; seed ceremony; fetched regularly; 2 saved copies)
 

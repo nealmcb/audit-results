@@ -442,7 +442,7 @@ https://www.crawfordcountyga.org/notice-risk-limiting-audit-results/
 
 Crawford County notice: RLAs complete Nov 19
 
-Watched since 2026-11-20T02:47:53Z; fetched successfully until 2026-12-18T17:53:09Z, turned away since (HTTP curl: (6) Could not resolve host: www.crawfordcountyga.org); see [Pages that turn away automatic capture](access.md).
+Watched since 2026-11-20T02:47:53Z.
 
 | Changed at (UTC) | sha256 | Copy |
 |---|---|---|
@@ -803,7 +803,7 @@ https://www.pa.gov/en/agencies/vote/elections/post-election-audits.html
 
 RLA dice roll Nov 13 (Governor)
 
-Watched since 2026-11-10T15:16:55Z; fetched successfully until 2026-12-18T16:11:34Z, turned away since (HTTP curl: (6) Could not resolve host: www.pa.gov); see [Pages that turn away automatic capture](access.md).
+Watched since 2026-11-10T15:16:55Z.
 
 | Changed at (UTC) | sha256 | Copy |
 |---|---|---|
@@ -832,11 +832,12 @@ https://elections.ri.gov/elections/risk-limiting-audit-center
 
 targets by Nov 13; seed ceremony
 
-Watched since 2026-11-10T15:17:12Z; fetched successfully until 2026-12-04T17:30:00Z, turned away since (HTTP 403, "Forbidden"); see [Pages that turn away automatic capture](access.md).
+Watched since 2026-11-10T15:17:12Z.
 
 | Changed at (UTC) | sha256 | Copy |
 |---|---|---|
 | 2026-12-04T17:30:00Z | `4871112d46e6c2b8…` | [20261204T173000Z-browser.txt](captures/ri-rla-center/20261204T173000Z-browser.txt) |
+| 2026-12-19T20:29:00Z | `2e323201596d13f7…` | [20261219T202900Z-browser.txt](captures/ri-rla-center/20261219T202900Z-browser.txt) |
 
 ## SC: sc-election-audits
 
@@ -844,7 +845,7 @@ https://scvotes.gov/elections-statistics/election-audits/
 
 ballot-image audit
 
-Watched since 2026-11-10T15:17:36Z; fetched successfully until 2026-12-18T18:23:12Z, turned away since (HTTP curl: (6) Could not resolve host: scvotes.gov); see [Pages that turn away automatic capture](access.md).
+Watched since 2026-11-10T15:17:36Z.
 
 | Changed at (UTC) | sha256 | Copy |
 |---|---|---|

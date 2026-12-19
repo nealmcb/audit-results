@@ -1,0 +1,37 @@
+Cowork browser capture, 2026-12-19 20:29 UTC, of https://elections.ri.gov/elections/risk-limiting-audit-center (pasted by Neal; page text and file links as reported by Cowork; footer: "This page last updated on December 15th, 2026.")
+
+LINKS:
+Dice Roll 11-20-26 | https://www.youtube.com/watch?v=S5Zo1xJFbeU
+RLA Day 1 - Nov-23-26 | https://www.youtube.com/watch?v=SE53-Rn5ImY&t=14096s
+RLA Day 2 - Nov-24-26 | https://www.youtube.com/watch?v=zFfZly8eTms
+Audit Report State Question #1 - 11/3/26 | https://elections.ri.gov/sites/g/files/xkgbur756/files/2026-12/audit-report-RIBOE-November-3-2026-General-Election-Audit-Statewide-Question-1-2026-12-14T1414Z.csv
+Audit Report Westerly Town Council - 11/3/26 | https://elections.ri.gov/sites/g/files/xkgbur756/files/2026-12/audit-report-RIBOE-November-3-2026-General-Election-Westerly-Town-Council-2026-12-14T1407Z.csv
+2026 General Election Ballot Manifest - Final | https://elections.ri.gov/sites/g/files/xkgbur756/files/2026-11/RI%202026%20General%20Election%20ballot%20manifest%20final.csv
+2026 Westerly Town Council Ballot Manifest - Final | https://elections.ri.gov/sites/g/files/xkgbur756/files/2026-11/RI%20Westerly%20ballot%20manifest%20final.csv
+Tally Sheets - General 2026 - Westerly Town Council (PDF, about 17 MB) | https://elections.ri.gov/sites/g/files/xkgbur756/files/2026-12/Tally%20Sheets%20-%20Westerly%20Town%20Council%20-%20RLA-%20General%202026.pdf
+Tally Sheets - General 2026 - State Question 1 (PDF, about 21 MB) | https://elections.ri.gov/sites/g/files/xkgbur756/files/2026-12/Tally%20Sheets%20-%20State%20Question%20%231%20-RLA-%20General%202026.pdf
+Ballots Randomly Selected for RLA State Question #1 (PDF) | https://elections.ri.gov/sites/g/files/xkgbur756/files/2026-11/ballots%20needed%20as%20pdf.pdf
+TEXT:
+Risk Limiting Audit Center
+Welcome to the Audit Center. Past and upcoming audit information will be posted here.
+2026 General Election
+2026 - Audit of the November 3, 2026 General Election
+The audit of the November 3, 2026 General Election took place on November 23 and 24, 2026.
+The contests audited were: State Question #1 and Westerly Town Council.
+The risk limit for these audits was set at 9%.
+The State Question 1 Audit was conducted using the batch comparison method and achieved a limit of 8.7%.
+The Westerly Town Council Audit was conducted using the ballot polling method and achieved a level of 0.4%.
+Dice Roll 11-20-26
+RLA Day 1 - Nov-23-26
+RLA Day 2 - Nov-24-26
+Audit Reports and Briefs
+Audit Report State Question #1 - 11/3/26 (Excel file, less than 1mb)
+Audit Report Westerly Town Council - 11/3/26 (Excel file, less than 1mb)
+Ballot Manifest
+2026 General Election Ballot Manifest - Final (Excel file, less than 1mb)
+2026 Westerly Town Council Ballot Manifest - Final (Excel file, less than 1mb)
+2026 General Election Ballot Manifests
+Audit Batches
+Tally Sheets - General 2026 - Westerly Town Council (PDF file, about 17mb)
+Tally Sheets - General 2026 - State Question 1 (PDF file, about 21mb)
+Ballots Randomly Selected for RLA State Question #1 (PDF file, less than 1mb)
