@@ -90,8 +90,10 @@ The report's main findings:
 - **The post-election audit**, finished December 15, hand-counted ballots making up 5% of those
   cast in three contests (Attorney General, U.S. Senator and the 9th Congressional District) and
   reported 99.97% accuracy, with single-ballot differences in several precincts attributed to
-  sorting errors. As the report notes, the audit checks tabulation and doesn't explain the 53-ballot
-  difference.
+  sorting errors. In Lucas County's amended canvass the leaders' margins in those contests were
+  wide: Kaptur over Merrin by 46,862 votes (29.7%), Brown over Husted by 42,133 (26.7%) and
+  Kulewicz over Faber by 39,230 (25.1%). As the report notes, the audit checks tabulation and
+  doesn't explain the 53-ballot difference.
 
 The report also says the error was flagged by the Secretary of State's own pre-certification
 checks of early-voting records, and that board staff told investigators they found it while

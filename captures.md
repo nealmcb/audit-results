@@ -832,7 +832,7 @@ https://elections.ri.gov/elections/risk-limiting-audit-center
 
 targets by Nov 13; seed ceremony
 
-Watched since 2026-11-10T15:17:12Z.
+Watched since 2026-11-10T15:17:12Z; fetched successfully until 2026-12-19T20:29:00Z, turned away since (HTTP 403, "Forbidden"); see [Pages that turn away automatic capture](access.md).
 
 | Changed at (UTC) | sha256 | Copy |
 |---|---|---|

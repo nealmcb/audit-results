@@ -19,7 +19,12 @@ handwritten tally sheets as scans on its
 [Westerly Town Council](https://elections.ri.gov/sites/g/files/xkgbur756/files/2026-12/Tally%20Sheets%20-%20Westerly%20Town%20Council%20-%20RLA-%20General%202026.pdf),
 45 pages). Its Audit Center says the audits took place on November 23 and 24 at a 9% risk limit:
 State Question 1 by batch comparison, which achieved a risk of 8.7%, and the Westerly Town
-Council by ballot polling, which achieved 0.4%. The seed, 49836039684514936992, was rolled with
+Council by ballot polling, which achieved 0.4%. In the
+[official results](https://electionresults.ri.gov/results/public/RhodeIsland/elections/2026StatewideGeneralElection),
+Question 1 (the $275 million higher education bond) passed by 69,807 votes, 20.0% (Approve
+209,110, Reject 139,303); in the Westerly Town Council race for three seats, the third winner,
+Anne M. Pearce, led the fourth, Caswell Cooke, Jr., by 878 votes (4,466 to 3,588), 9.7% of the
+town's 9,038 ballots. The seed, 49836039684514936992, was rolled with
 dice on November 20; it is given only in the
 [video](https://www.youtube.com/watch?v=S5Zo1xJFbeU), where it is typed into Arlo.
 
@@ -62,5 +67,5 @@ contain reading errors. Corrections are welcome.
 
 ## Watched pages
 
-- <https://elections.ri.gov/elections/risk-limiting-audit-center> (targets by Nov 13; seed ceremony; fetched regularly; 2 saved copies)
+- <https://elections.ri.gov/elections/risk-limiting-audit-center> (targets by Nov 13; seed ceremony; [turns away automatic capture](../access.md); 2 saved copies)
 
