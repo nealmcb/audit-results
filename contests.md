@@ -41,8 +41,9 @@ These are the elements of [evidence-based elections](https://www.stat.berkeley.e
 | <a href="#minnesota">Minnesota</a> | 10 | hand count |  |  | 6–223 precincts |
 | <a href="#new-hampshire">New Hampshire</a> | 9 | device audit |  |  | 1 device |
 | <a href="#north-carolina">North Carolina</a> | 1 | hand count |  |  | 200 precincts, early-voting sites and absentee groups |
+| <a href="#ohio">Ohio</a> | 3 | hand count (sample of 5% of ballots) |  |  |   |
 | <a href="#pennsylvania">Pennsylvania</a> | 1 | batch comparison | 10% | 6.9% | 14 batches |
-| <a href="#rhode-island">Rhode Island</a> | 2 | ballot polling; batch comparison | 9% | 8.7% | 14 batches |
+| <a href="#rhode-island">Rhode Island</a> | 2 | ballot polling; batch comparison | 9% | 8.7% | 14–900 batches; draws |
 | <a href="#south-carolina">South Carolina</a> | 170 | hand count |  |  | 1–2 early-voting centers; precincts; precincts and early-voting centers; wards |
 | <a href="#texas">Texas</a> | 2 | ballot polling; hand count (sample) | 10% | 0.48% | 1,200 ballots |
 | <a href="#virginia">Virginia</a> | 1 | batch comparison | 10% |  |   |
@@ -398,6 +399,25 @@ Sources: <https://www.sos.nh.gov/sites/g/files/ehbemt561/files/media/media_docum
 
 Sources: <https://s3.amazonaws.com/dl.ncsbe.gov/State_Board_Meeting_Docs/2026-11-24/Canvass/Post-Election_Audit_Report_November_2026.pdf>
 
+## Ohio
+
+<div class="table-scroll contests" markdown="1">
+
+| Contest | Where | How chosen | Margin (votes) | Diluted margin | Sample | Outcome |
+|---|---|---|---|---|---|---|
+| Attorney General | Lucas County | chosen by the Secretary of State<sup><a href="#oh-1">1</a></sup> | 39,230 | 24.4% |  | completed Dec 15<sup><a href="#oh-2">2</a></sup> |
+| Representative to Congress District 9 | Lucas County | chosen by the Secretary of State<sup><a href="#oh-1">1</a></sup> | 46,862 | 29.2% |  | completed Dec 15<sup><a href="#oh-2">2</a></sup> |
+| U.S. Senator | Lucas County | chosen by the Secretary of State<sup><a href="#oh-1">1</a></sup> | 42,133 | 26.2% |  | completed Dec 15<sup><a href="#oh-2">2</a></sup> |
+
+</div>
+
+<div class="table-notes">
+<p id="oh-1"><sup>1</sup> chosen by the Secretary of State (Directive 2026-48: three contests per county)</p>
+<p id="oh-2"><sup>2</sup> completed Dec 15; 99.97% accuracy reported, with single-ballot differences in several precincts attributed to sorting</p>
+</div>
+
+Sources: <https://github.com/nealmcb/audit-results/blob/main/evidence/OH/oh-sos-lucas-investigation-2026-12-16.pdf>
+
 ## Pennsylvania
 
 <div class="table-scroll contests" markdown="1">
@@ -423,8 +443,8 @@ transcriptions of the sheets are linked from the **[Rhode Island page](../states
 
 | Contest | Where | How chosen | Margin (votes) | Diluted margin | Sample | Risk limit | Measured risk | Outcome |
 |---|---|---|---|---|---|---|---|---|
-| State Question 1 | statewide |  |  |  | 14 batches (13,490 ballots) | 9% | 8.7% | risk limit met<sup><a href="#ri-1">1</a></sup> |
-| Westerly Town Council | Westerly |  |  |  |  | 9% | 0.40% | risk limit met<sup><a href="#ri-2">2</a></sup> |
+| State Question 1 | statewide |  | 69,807 | 19.1% | 14 batches (13,490 ballots) | 9% | 8.7% | risk limit met<sup><a href="#ri-1">1</a></sup> |
+| Westerly Town Council | Westerly |  | 878 | 9.7% | 900 draws (861 ballots) | 9% | 0.40% | risk limit met<sup><a href="#ri-2">2</a></sup> |
 
 </div>
 

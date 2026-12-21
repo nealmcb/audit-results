@@ -12,8 +12,9 @@ title: Risk-limiting audit methods, 2026 general election
 
 Nine states ran or scheduled risk-limiting audits (RLAs) of this election. This page compares how
 they did it: what was compared with what, the statistical test, the software, the risk limit and
-the random seed, and what the public could see before the seed was drawn. Results for each contest
-are on the [audited contests](contests.md) page, and each state's page has the details and sources.
+the random seed, and what the public could see before the seed was drawn. Each contest's margin
+(in votes, and as a share of ballots cast), sample and result are on the
+[audited contests](contests.md) page, and each state's page has the details and sources.
 
 ## How each state audited
 
