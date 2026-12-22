@@ -749,6 +749,22 @@ Watched since 2026-11-10T15:17:28Z.
 |---|---|---|
 | 2026-11-10T15:17:28Z | `932faafad08f66f3…` | [20261110T151728Z.html](captures/nd-post-election-audits/20261110T151728Z.html) |
 
+## NE: ne-sos-elections
+
+https://sos.nebraska.gov/elections
+
+2026 election documents, including the canvass book
+
+Not fetched yet.
+
+## NE: ne-sos-news-releases
+
+https://sos.nebraska.gov/news-releases
+
+Secretary of State news releases: the statewide manual audit results (2022's came Dec 14)
+
+Not fetched yet.
+
 ## NM: nm-elections
 
 https://www.sos.nm.gov/voting-and-elections/
@@ -766,6 +782,7 @@ Watched since 2026-11-10T15:17:49Z.
 | 2026-12-14T18:13:04Z | `a3809b1c440a930a…` | [20261214T181304Z.html](captures/nm-elections/20261214T181304Z.html) |
 | 2026-12-15T09:47:11Z | `e768da9fb37ade15…` | [20261215T094711Z.html](captures/nm-elections/20261215T094711Z.html) |
 | 2026-12-22T14:34:43Z | `45000002916aad06…` | [20261222T143443Z.html](captures/nm-elections/20261222T143443Z.html) |
+| 2026-12-22T16:05:01Z | `5cdc7ecf75989ecd…` | [20261222T160501Z.html](captures/nm-elections/20261222T160501Z.html) |
 
 ## NV: nv-rla
 

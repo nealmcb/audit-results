@@ -39,6 +39,7 @@ These are the elements of [evidence-based elections](https://www.stat.berkeley.e
 | <a href="#georgia">Georgia</a> | 20 | batch comparison | 5% | 4.8% | 7–67 batches |
 | <a href="#maryland">Maryland</a> | 1 | batch comparison (Arlo) | 10% | 5.8% | 9 batches |
 | <a href="#minnesota">Minnesota</a> | 10 | hand count |  |  | 6–223 precincts |
+| <a href="#nebraska">Nebraska</a> | 3 | hand count (Mandatory Manual Audit) |  |  |  precincts |
 | <a href="#new-hampshire">New Hampshire</a> | 9 | device audit |  |  | 1 device |
 | <a href="#north-carolina">North Carolina</a> | 1 | hand count |  |  | 200 precincts, early-voting sites and absentee groups |
 | <a href="#ohio">Ohio</a> | 3 | hand count (sample of 5% of ballots) |  |  |   |
@@ -354,6 +355,25 @@ Sources: <https://elections.maryland.gov/voting_system/documents/gp26%20reports/
 </div>
 
 Sources: <https://www.sos.mn.gov/media/adyjt5ea/2026-post-election-review-results.xlsx>
+
+## Nebraska
+
+<div class="table-scroll contests" markdown="1">
+
+| Contest | Where | How chosen | Margin (votes) | Diluted margin | Sample | Outcome |
+|---|---|---|---|---|---|---|
+| U.S. Senator | statewide (about 10% of precincts, every county) | chosen by the Secretary of State; precincts drawn at random | 43,660 | 5.6% | precincts | pending<sup><a href="#ne-1">1</a></sup> |
+| Attorney General | statewide (about 10% of precincts, every county) | chosen by the Secretary of State; precincts drawn at random | 85,746 | 11.0% | precincts | pending<sup><a href="#ne-1">1</a></sup> |
+| one contest chosen by each county | each county | chosen by each county |  |  | precincts | pending<sup><a href="#ne-2">2</a></sup> |
+
+</div>
+
+<div class="table-notes">
+<p id="ne-1"><sup>1</sup> pending (statewide results not posted; Lancaster County matched)</p>
+<p id="ne-2"><sup>2</sup> pending (Lancaster County chose a legislative race; matched)</p>
+</div>
+
+Sources: <https://sos.nebraska.gov/sites/default/files/doc/elections/2026/2026_General_Canvass_Book.pdf>, <https://www.wowt.com/2026/11/20/mandatory-audit-lancaster-county-general-election-completed/>
 
 ## New Hampshire
 

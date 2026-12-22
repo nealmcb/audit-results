@@ -16,7 +16,7 @@ This site keeps timestamped copies of the official pages where states and counti
 
 ## What we have found
 
-Of the 76 pages we watch, **16 have turned the capture script away** at least once, and **5 turn it away every time**. Counting pages we tried during searches, sites in 14 states have done so: AZ, CA, CO, FL, GA, MD, MN, MT, NV, OH, OR, RI, TX, WI. Of the watched pages, Cloudflare answers for 8, Imperva answers for 1, Sucuri answers for 1, and for 6 we could not tell which service.
+Of the 78 pages we watch, **16 have turned the capture script away** at least once, and **5 turn it away every time**. Counting pages we tried during searches, sites in 14 states have done so: AZ, CA, CO, FL, GA, MD, MN, MT, NV, OH, OR, RI, TX, WI. Of the watched pages, Cloudflare answers for 8, Imperva answers for 1, Sucuri answers for 1, and for 6 we could not tell which service.
 
 Instead of the page, the site sends one of two things:
 
@@ -45,7 +45,7 @@ Most useful: people who can save a page from their own browser when it changes, 
 
 | State | Page | What the site sent | Service | Turned away | First turned away | Saved by hand |
 |---|---|---|---|---|---|---|
-| [AZ](states/AZ.md) | [azsos.gov](https://azsos.gov/node/876): hand count before canvass | 403 "Forbidden" | Cloudflare | 177 of 178 fetches | Nov 10 | 1 |
+| [AZ](states/AZ.md) | [azsos.gov](https://azsos.gov/node/876): hand count before canvass | 403 "Forbidden" | Cloudflare | 178 of 179 fetches | Nov 10 | 1 |
 | [CA](states/CA.md) | [sos.ca.gov](https://www.sos.ca.gov/elections/post-election-audits/1percent-manual-tally): SOS index of county 1% manual tally reports; the 2026 general section is expected with certification (counties by Dec 3, SOS Dec 11) | "verify you are human" page | not identified | 9 of 45 fetches | Dec 18 |  |
 | [CO](states/CO.md) | [arapahoeco.gov](https://www.arapahoeco.gov/_assets_/plugins/revizeCalendar/calendar_data_handler.php?webspace=arapahoe&relative_revize_url=//cms2.revize.com&protocol=https:): county calendar event data: RLA Wed Nov 18, canvass Fri Nov 20 (events 351, 352) | 403 "Forbidden" | not identified | 38 of 224 fetches | Dec 3 |  |
 | [GA](states/GA.md) | [claytoncountyga.gov](https://www.claytoncountyga.gov/news/risk-limiting-audit-november-3-2026-general-election/): county RLA notice: starts Nov 12, 12 pm | endless redirects (HTTP 307) | Sucuri | 102 of 103 fetches | Nov 12 |  |
@@ -53,7 +53,7 @@ Most useful: people who can save a page from their own browser when it changes, 
 | [GA](states/GA.md) | [sos.ga.gov](https://sos.ga.gov/news): RLA kickoff media advisory and results release | 403 "Forbidden" | Cloudflare | every fetch | Nov 10 | 2 |
 | [GA](states/GA.md) | [sos.ga.gov](https://sos.ga.gov/news/historic-number-risk-limiting-audits-confirm-election-outcomes): SOS release: RLAs confirm outcomes | 403 "Forbidden" | Cloudflare | 26 of 27 fetches | Nov 20 |  |
 | [MD](states/MD.md) | [elections.maryland.gov](https://elections.maryland.gov/elections/2026/2026_Election_Calendar.pdf): RLA contest selection Nov 23, due Dec 2 | 403 "Forbidden" | not identified | 2 of 211 fetches | Dec 9 |  |
-| [MD](states/MD.md) | [elections.maryland.gov](https://elections.maryland.gov/voting_system/ballot_audit_plan.html): 2026 audit plan | 403 "Forbidden" | not identified | 1 of 213 fetches | Dec 10 |  |
+| [MD](states/MD.md) | [elections.maryland.gov](https://elections.maryland.gov/voting_system/ballot_audit_plan.html): 2026 audit plan | 403 "Forbidden" | not identified | 1 of 214 fetches | Dec 10 |  |
 | [MD](states/MD.md) | [elections.maryland.gov](https://elections.maryland.gov/voting_system/ballot_audit_plan_manual.html): RLA results and ceremony posting | 403 "Forbidden" | not identified | 1 of 217 fetches | Dec 10 |  |
 | [MN](states/MN.md) | [sos.mn.gov](https://www.sos.mn.gov/elections-voting/how-elections-work/post-election-reviews/): selected precincts | "verify you are human" page | not identified | 93 of 211 fetches | Nov 13 |  |
 | [MT](states/MT.md) | [sosmt.gov](https://sosmt.gov/elections/): State Board dice draw Nov 10-12 | 403 "Forbidden" | Cloudflare | every fetch | Nov 10 | 1 |

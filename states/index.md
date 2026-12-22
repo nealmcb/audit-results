@@ -35,7 +35,7 @@ title: States
 | [Mississippi](MS.md) | 1 | 0 |
 | [Missouri](MO.md) | 1 | 0 |
 | [Montana](MT.md) | 3 | 1 |
-| [Nebraska](NE.md) | 0 | 0 |
+| [Nebraska](NE.md) | 3 | 2 |
 | [Nevada](NV.md) | 3 | 1 |
 | [New Hampshire](NH.md) | 3 | 0 |
 | [New Jersey](NJ.md) | 2 | 0 |

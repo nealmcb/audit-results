@@ -509,5 +509,17 @@
   "state": "CA",
   "url": "https://www.sos.ca.gov/elections/post-election-audits/1percent-manual-tally",
   "why": "SOS index of county 1% manual tally reports; the 2026 general section is expected with certification (counties by Dec 3, SOS Dec 11)"
+ },
+ {
+  "slug": "ne-sos-news-releases",
+  "state": "NE",
+  "url": "https://sos.nebraska.gov/news-releases",
+  "why": "Secretary of State news releases: the statewide manual audit results (2022's came Dec 14)"
+ },
+ {
+  "slug": "ne-sos-elections",
+  "state": "NE",
+  "url": "https://sos.nebraska.gov/elections",
+  "why": "2026 election documents, including the canvass book"
  }
 ]

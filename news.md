@@ -8,6 +8,10 @@ title: News
 
 Articles and official posts about post-election audits of the November 3, 2026 general election, newest first, from Google Alerts and our own searches. State tags link to the state pages.
 
+## 2026-12-22
+
+- **[Hand-counted election audit finds low error rate with Nebraska's voting machines](https://www.hartington.net/node/15697)**, Cedar County News. [NE](states/NE.md)
+
 ## 2026-12-18
 
 - **[Negative Votes: The Unexplained Arithmetic of Election Night, Part Two › American Greatness](https://amgreatness.com/2026/12/18/negative-votes-the-unexplained-arithmetic-of-election-night-part-two/)**, American Greatness. States should adopt routine risk-limiting audits of paper ballots, which test the tabulation itself rather than the reporting of it. Michigan's ... _Published 2026-12-18 07:00 UTC; copy kept 2026-12-18 17:18 UTC._ [MI](states/MI.md)
@@ -78,6 +82,10 @@ Articles and official posts about post-election audits of the November 3, 2026 g
 
 - **[As GOP prepares to lose Michigan House majority, lawmakers seek federal voting machine audit](https://michiganadvance.com/2026/12/01/as-gop-prepares-to-lose-michigan-house-majority-lawmakers-seek-federal-voting-machine-audit/)**, Michigan Advance. So why a physical audit? Because no other check answers the question. Logic and accuracy tests, recounts, and risk-limiting audits all work from the ... [MI](states/MI.md)
 
+## 2026-12-01
+
+- **[Nebraska officials certify 2026 general election in 4-1 vote](https://www.wowt.com/2026/12/01/nebraska-officials-certify-2026-general-election-4-1-vote/)**, WOWT. _Published 2026-12-01 17:00 UTC; copy kept 2026-12-22 17:15 UTC._ [NE](states/NE.md)
+
 ## 2026-11-30
 
 - **[Historic Number of Risk-Limiting Audits Confirm Election Outcomes - WNEG](https://wnegradio.com/historic-number-of-risk-limiting-audits-confirm-election-outcomes/)**, WNEG. Georgia county election officials have completed Risk-Limiting Audits (RLAs) of 6 statewide contests and all 14 Congressional contests from the ... _Published 2026-11-22 17:58 UTC; copy kept 2026-12-09 21:52 UTC._ [GA](states/GA.md)
@@ -106,6 +114,10 @@ Articles and official posts about post-election audits of the November 3, 2026 g
 - **[Georgia completes election audits \| James Magazine Online](https://jamesmagazinega.com/2026/11/20/georgia-completes-election-audits/)**, James Magazine. ... Risk-Limiting Audits (RLAs) in state history. The audit confirmed the contest outcomes in 20 races in an election in which 4,218,142 ballots were ... _copy kept 2026-12-09 21:52 UTC._ [GA](states/GA.md)
 - **[Texas Set to Hand-Count Ballots in Paxton-Talarico Race for First Statewide Audit](https://hoodline.com/2026/11/texas-set-to-hand-count-ballots-in-paxton-talarico-race-for-first-statewide-audit/)**, Hoodline. Texas is hand-counting sampled ballots from the Talarico-Paxton Senate race in its first full statewide risk-limiting audit. _Published 2026-11-19 18:08 UTC; copy kept 2026-12-09 21:52 UTC._ [TX](states/TX.md)
 
+## 2026-11-20
+
+- **[Mandatory audit of Lancaster County general election completed](https://www.wowt.com/2026/11/20/mandatory-audit-lancaster-county-general-election-completed/)**, WOWT. _Published 2026-11-20 04:11 UTC; copy kept 2026-12-22 17:15 UTC._ [NE](states/NE.md)
+
 ## 2026-11-19
 
 - **[Texas Secretary of State launches first-of-its-kind audit of U.S. Senate election, newly ...](https://www.houstonpublicmedia.org/articles/news/politics/2026/11/18/567502/texas-secretary-of-state-launches-audit-of-u-s-senate-election/)**, Houston Public Media. Secretary Robert Howden said the "risk-limiting" audit is required by a pair of state laws passed in 2021. Democrat James Talarico defeated ... _Published 2026-11-18 22:55 UTC; copy kept 2026-12-09 21:52 UTC._ [TX](states/TX.md)
@@ -128,6 +140,7 @@ Articles and official posts about post-election audits of the November 3, 2026 g
 
 - **[State Department conducts risk-limiting audit of the election - Pennsylvania Capital-Star](https://penncapital-star.com/election-2026/state-department-conducts-risk-limiting-audit-of-the-election/)**, Pennsylvania Capital-Star. That's where a random sample of 2% of all ballots, or 2,000 ballots — whichever number is fewer — is selected to audit. Risk-limiting audits must be ... [PA](states/PA.md)
 - **[Texas Secretary of State Initiates Two Audits of the Nov. 3 Election as Prescribed by Law](https://www.sos.state.tx.us/about/newsreleases/2026/111626.shtml)**, the Texas Secretary of State. This will be the first year for statewide, risk-limiting audits. November 16, 2026. Contact: Alicia Pierce. AUSTIN — As required by law, Texas ... _copy kept 2026-12-09 21:52 UTC._ [TX](states/TX.md)
+- **[Multiple ballots to be hand counted for the Mandatory Manual Audit](https://www.klkntv.com/multiple-ballots-to-be-hand-counted-for-the-mandatory-manual-audit/)**, KLKN. _Published 2026-11-17 21:46 UTC; copy kept 2026-12-22 17:30 UTC._ [NE](states/NE.md)
 
 ## 2026-11-16
 
