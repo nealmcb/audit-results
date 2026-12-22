@@ -1,14 +1,15 @@
 <footer class="site-footer">
   <div class="wrapper">
     {%- assign rev = site.github.build_revision | default: "" %}
-    <p>AI-assisted site: errors are likely. Version {{ site.data.version.version | default: site.version }},
-      built {{ site.time | date: "%Y-%m-%d %H:%M UTC" }} from
+    <p>AI-assisted site: errors are likely. Corrections and suggestions are welcome as
+      <a href="https://github.com/nealmcb/audit-results/issues">GitHub issues</a>.<br>
+      Version {{ site.data.version.version | default: site.version }},
+      built {{ site.time | date: "%Y-%m-%d %H:%M UTC" }}.
+      See raw data &amp; history via
       {% if rev != "" -%}
       <a href="https://github.com/nealmcb/audit-results/commit/{{ rev }}">commit <code>{{ rev | slice: 0, 7 }}</code> on GitHub</a>.
       {%- else -%}
       <a href="https://github.com/nealmcb/audit-results">the source on GitHub</a>.
-      {%- endif %}
-      Corrections and suggestions are welcome as
-      <a href="https://github.com/nealmcb/audit-results/issues">GitHub issues</a>.</p>
+      {%- endif %}</p>
   </div>
 </footer>
