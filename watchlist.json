@@ -551,5 +551,11 @@
   "state": "GA",
   "url": "https://sos.ga.gov/page/ballot-image-audit",
   "why": "Georgia's ballot image audit page (refuses scripts)"
+ },
+ {
+  "slug": "ca-1pct-2026-general",
+  "state": "CA",
+  "url": "https://www.sos.ca.gov/elections/post-election-audits/1percent-manual-tally/2026-november-general-election",
+  "why": "California's county 1% manual tally reports for the 2026 general (52 of 58 posted Dec 17)"
  }
 ]

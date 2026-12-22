@@ -631,6 +631,8 @@ def contests_md(rows):
         risks = [float(r["measured_risk"]) for r in rr if r.get("measured_risk")]
         top = risk_pct(max(risks)) if risks else ""
         count = str(len(rr))
+        if any(r["contest"].lower().startswith("every contest") for r in rr):
+            count = "every contest"  # e.g. California's 1% manual tally covers each contest somewhere
         if st == "CO":  # every contest on the sampled cards is compared, not just the targets
             opp = ROOT / "data" / "co-2026-opportunistic-contests.csv"
             if opp.exists():

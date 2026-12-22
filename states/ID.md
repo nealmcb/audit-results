@@ -52,7 +52,7 @@ Margins of the audited contests: not yet on hand.
 
 ## Watched pages
 
-- <https://voteidaho.gov/election-results/election-audits/> (Idaho's audit reports (2026 general report posted by Nov 30); not fetched yet; 0 saved copies)
+- <https://voteidaho.gov/election-results/election-audits/> (Idaho's audit reports (2026 general report posted by Nov 30); fetched regularly; 1 saved copy)
 
 ## In the news
 

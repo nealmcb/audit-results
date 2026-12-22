@@ -20,6 +20,14 @@ Watched since 2026-11-10T15:17:39Z; fetched successfully until 2026-12-22T05:08:
 |---|---|---|
 | 2026-12-22T05:08:00Z | `d3e8ba3c9aa78c0f…` | [20261222T050800Z-browser.txt](captures/az-sos-hand-count/20261222T050800Z-browser.txt) |
 
+## CA: ca-1pct-2026-general
+
+https://www.sos.ca.gov/elections/post-election-audits/1percent-manual-tally/2026-november-general-election
+
+California's county 1% manual tally reports for the 2026 general (52 of 58 posted Dec 17)
+
+Watched since 2026-12-22T18:05:48Z. The site has turned away every automatic fetch (HTTP 200), so copies have to be saved by a person in a web browser; see [Pages that turn away automatic capture](access.md).
+
 ## CA: ca-1pct-manual-tally
 
 https://www.sos.ca.gov/elections/post-election-audits/1percent-manual-tally
@@ -396,7 +404,7 @@ https://sos.ga.gov/page/ballot-image-audit
 
 Georgia's ballot image audit page (refuses scripts)
 
-Not fetched yet.
+Watched since 2026-12-22T18:05:46Z. The site has turned away every automatic fetch (HTTP 403, "Forbidden"), so copies have to be saved by a person in a web browser; see [Pages that turn away automatic capture](access.md).
 
 ## GA: ga-clayton-rla-notice
 
@@ -629,7 +637,11 @@ https://voteidaho.gov/election-results/election-audits/
 
 Idaho's audit reports (2026 general report posted by Nov 30)
 
-Not fetched yet.
+Watched since 2026-12-22T18:05:36Z.
+
+| Changed at (UTC) | sha256 | Copy |
+|---|---|---|
+| 2026-12-22T18:05:36Z | `3328b09c0ae7c778…` | [20261222T180536Z.html](captures/id-election-audits/20261222T180536Z.html) |
 
 ## IN: in-vstop-rla-reports
 
@@ -637,7 +649,11 @@ https://www.in.gov/sos/elections/vstop/vstop-post-election-risk-limiting-audit-r
 
 Indiana VSTOP post-election audit reports (2026 primary posted; general to come)
 
-Not fetched yet.
+Watched since 2026-12-22T18:05:39Z.
+
+| Changed at (UTC) | sha256 | Copy |
+|---|---|---|
+| 2026-12-22T18:05:39Z | `f6d3976545ce4e75…` | [20261222T180539Z.html](captures/in-vstop-rla-reports/20261222T180539Z.html) |
 
 ## KS: ks-audit-dates-xlsx
 
@@ -767,7 +783,11 @@ https://www.ncsbe.gov/about-elections/election-security/post-election-procedures
 
 NC State Board's post-election procedures and audits page
 
-Not fetched yet.
+Watched since 2026-12-22T18:05:41Z.
+
+| Changed at (UTC) | sha256 | Copy |
+|---|---|---|
+| 2026-12-22T18:05:41Z | `c82f24c9b98549b3…` | [20261222T180541Z.html](captures/nc-post-election-audits/20261222T180541Z.html) |
 
 ## ND: nd-post-election-audits
 
@@ -811,7 +831,11 @@ https://www.sos.nm.gov/voting-and-elections/election-audits/
 
 New Mexico's election audits page
 
-Not fetched yet.
+Watched since 2026-12-22T18:05:44Z.
+
+| Changed at (UTC) | sha256 | Copy |
+|---|---|---|
+| 2026-12-22T18:05:44Z | `f2a1001b9ab63a86…` | [20261222T180544Z.html](captures/nm-election-audits/20261222T180544Z.html) |
 
 ## NM: nm-elections
 

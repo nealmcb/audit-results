@@ -35,6 +35,7 @@ These are the elements of [evidence-based elections](https://www.stat.berkeley.e
 | State | Contests | Method | Risk limit | Highest measured risk | Sample per contest |
 |---|---|---|---|---|---|
 | <a href="#arizona">Arizona</a> | 66 | hand count; hand count (A.R.S. 16-663(B)) |  |  | 2–11 polling places and early-ballot batches; vote centers (of 211); vote centers and early-ballot batches |
+| <a href="#california">California</a> | every contest | hand count (1% manual tally) |  |  |  precincts and batches |
 | <a href="#colorado">Colorado</a> | 52 targeted, plus [863 compared](../colorado-opportunistic/) on the same ballot cards | ballot comparison | 3% | 2.9% | 23–273 ballot cards |
 | <a href="#georgia">Georgia</a> | 20 | batch comparison | 5% | 4.8% | 7–67 batches |
 | <a href="#idaho">Idaho</a> | 8 | hand count (Idaho Code 34-1203A) |  |  |  precincts |
@@ -150,6 +151,24 @@ These are the elements of [evidence-based elections](https://www.stat.berkeley.e
 </div>
 
 Sources: <https://apps.azsos.gov/election/2026/canvass/4-LD27-RECOUNT-HC-Audit-Report-NOV2026-FINAL.pdf>, <https://apps.azsos.gov/election/2026/handcount/2026_General_HandCount_Apache.pdf>, <https://apps.azsos.gov/election/2026/handcount/2026_General_HandCount_Cochise.pdf>, <https://apps.azsos.gov/election/2026/handcount/2026_General_HandCount_Gila.pdf>, <https://apps.azsos.gov/election/2026/handcount/2026_General_HandCount_Graham.pdf>, <https://apps.azsos.gov/election/2026/handcount/2026_General_HandCount_Greenlee.pdf>, <https://apps.azsos.gov/election/2026/handcount/2026_General_HandCount_LaPaz.pdf>, <https://apps.azsos.gov/election/2026/handcount/2026_General_HandCount_Maricopa.pdf>, <https://apps.azsos.gov/election/2026/handcount/2026_General_HandCount_Mohave.pdf>, <https://apps.azsos.gov/election/2026/handcount/2026_General_HandCount_Navajo.pdf>, <https://apps.azsos.gov/election/2026/handcount/2026_General_HandCount_Pima.pdf>, <https://apps.azsos.gov/election/2026/handcount/2026_General_HandCount_Pinal.pdf>, <https://apps.azsos.gov/election/2026/handcount/2026_General_HandCount_Santa_Cruz.pdf>, <https://apps.azsos.gov/election/2026/handcount/2026_General_HandCount_Yavapai.pdf>, <https://apps.azsos.gov/election/2026/handcount/2026_General_HandCount_Yuma.pdf>, <https://apps.azsos.gov/election/2026/handcount/Santa-Cruz-CountyAZ-Final-Hand-Count-Report-11062026-amended-11232026.pdf>, <https://apps.azsos.gov/election/2026/handcount/coconino-ge/Hand-Count-Audit-Report-Secretary-State-November-3-General-Election.pdf>
+
+## California
+
+<div class="table-scroll contests" markdown="1">
+
+| Contest | Where | How chosen | Margin (votes) | Diluted margin | Sample | Outcome |
+|---|---|---|---|---|---|---|
+| every contest on the ballot<sup><a href="#ca-1">1</a></sup> | statewide (52 of 58 counties reporting) | random draw of 1% of precincts<sup><a href="#ca-2">2</a></sup> |  |  | precincts and batches (325,945 ballots) | 28 counties reported no discrepancies<sup><a href="#ca-3">3</a></sup> |
+
+</div>
+
+<div class="table-notes">
+<p id="ca-1"><sup>1</sup> every contest on the ballot (178 state and federal contests in 1,692 county pieces, plus local contests)</p>
+<p id="ca-2"><sup>2</sup> random draw of 1% of precincts (and of vote-by-mail batches, in the two-part method), plus a precinct or batch for each contest not yet covered (Elections Code 15360)</p>
+<p id="ca-3"><sup>3</sup> 28 counties reported no discrepancies; 22 reported some (about 58 votes in all, mostly marking and adjudication); 2 unclear</p>
+</div>
+
+Sources: <https://www.sos.ca.gov/elections/post-election-audits/1percent-manual-tally/2026-november-general-election>
 
 ## Colorado
 

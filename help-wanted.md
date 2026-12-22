@@ -22,7 +22,7 @@ or a copy obtained from the election office, would fill the gap. Last checked De
 | NV | Certificate of Completion for the general election's risk-limiting audit, with its seed | Secretary of State |
 | WA | Results of the November 19 county risk-limiting audits, and any statewide report | Secretary of State; the audited counties (King, Snohomish, Kitsap, Spokane, Thurston, Whatcom) |
 | OR | The counties' hand count results (form SEL 798), due before the December 10 certification | Secretary of State; county elections offices |
-| CA | The counties' 1% manual tally reports | Secretary of State; county registrars |
+| CA | 1% manual tally reports from the six counties not yet posted: Mariposa, Modoc, Riverside, Santa Barbara, Shasta and Yolo | Secretary of State; those county registrars |
 | WI | Results of the voting equipment audit under Wis. Stat. 7.08(6) | Wisconsin Elections Commission |
 | AL | Any audits held under Act 2026-433, its first year | Secretary of State; county canvassing boards |
 | OH | Lucas County's post-election audit after its recounts (December 10–15), and its complete cast vote record | Lucas County Board of Elections |
