@@ -1072,15 +1072,16 @@ Watched since 2026-11-10T15:17:01Z.
 
 ## WI: wi-audit-selection
 
-https://elections.wi.gov/node/11791
+https://elections.wi.gov/2026-audit
 
-WEC random selection
+WEC 2026 post-election voting equipment audit: selection list, then results (node/11791 was the 2024 notice)
 
-Watched since 2026-11-10T15:17:21Z; fetched successfully until 2026-12-04T17:30:00Z, turned away since (HTTP 403, "Forbidden"); see [Pages that turn away automatic capture](access.md).
+Watched since 2026-11-10T15:17:21Z.
 
 | Changed at (UTC) | sha256 | Copy |
 |---|---|---|
 | 2026-12-04T17:30:00Z | `092269528a08326b…` | [20261204T173000Z-browser.txt](captures/wi-audit-selection/20261204T173000Z-browser.txt) |
+| 2026-12-22T13:27:00Z | `6cb59950372a214d…` | [20261222T132700Z-browser.txt](captures/wi-audit-selection/20261222T132700Z-browser.txt) |
 
 ## WI: wi-madison-audit-notice
 

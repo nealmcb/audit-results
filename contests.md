@@ -34,7 +34,7 @@ These are the elements of [evidence-based elections](https://www.stat.berkeley.e
 
 | State | Contests | Method | Risk limit | Highest measured risk | Sample per contest |
 |---|---|---|---|---|---|
-| <a href="#arizona">Arizona</a> | 65 | hand count |  |  | 2–6 polling places and early-ballot batches; vote centers and early-ballot batches |
+| <a href="#arizona">Arizona</a> | 66 | hand count; hand count (A.R.S. 16-663(B)) |  |  | 2–11 polling places and early-ballot batches; vote centers (of 211); vote centers and early-ballot batches |
 | <a href="#colorado">Colorado</a> | 52 | ballot comparison | 3% | 2.9% | 23–273 ballot cards |
 | <a href="#georgia">Georgia</a> | 20 | batch comparison | 5% | 4.8% | 7–67 batches |
 | <a href="#maryland">Maryland</a> | 1 | batch comparison (Arlo) | 10% | 5.8% | 9 batches |
@@ -48,7 +48,7 @@ These are the elements of [evidence-based elections](https://www.stat.berkeley.e
 | <a href="#texas">Texas</a> | 2 | ballot polling; hand count (sample) | 10% | 0.48% | 1,200 ballots |
 | <a href="#virginia">Virginia</a> | 1 | batch comparison | 10% |  |   |
 | <a href="#washington">Washington</a> | 6 | ballot comparison (Arlo) | 5% |  |   |
-| <a href="#wisconsin">Wisconsin</a> | 1 | voting equipment audit |  |  | 3 wards |
+| <a href="#wisconsin">Wisconsin</a> | 5 | voting equipment audit; voting equipment audit (hand count of the selected reporting units) |  |  | 3–375 reporting units; wards |
 
 </div>
 
@@ -93,6 +93,7 @@ These are the elements of [evidence-based elections](https://www.stat.berkeley.e
 | Corporation Commissioner | Maricopa County | random draw<sup><a href="#az-2">2</a></sup> |  |  | 6 sites<sup><a href="#az-1">1</a></sup> (11,938 ballots) | within margin<sup><a href="#az-7">7</a></sup> |
 | State Senator (all districts in county) | Maricopa County | random draw<sup><a href="#az-2">2</a></sup> |  |  | 6 sites<sup><a href="#az-1">1</a></sup> (11,938 ballots) | within margin<sup><a href="#az-8">8</a></sup> |
 | Proposition 316 | Maricopa County | random draw<sup><a href="#az-2">2</a></sup> |  |  | 6 sites<sup><a href="#az-1">1</a></sup> (11,938 ballots) | within margin<sup><a href="#az-9">9</a></sup> |
+| State Representative District 27 (recount hand count) | Maricopa County | automatic recount (margin within 0.5%); vote centers drawn by lot by the party county chairs, Nov 20 |  |  | 11 vote centers (of 211) (2,725 ballots) | no differences (2,725 votes) |
 | Superintendent of Public Instruction | Mohave County | random draw<sup><a href="#az-2">2</a></sup> |  |  | 2 sites<sup><a href="#az-3">3</a></sup> | no difference |
 | Proposition 316 | Mohave County | random draw<sup><a href="#az-2">2</a></sup> |  |  | 2 sites<sup><a href="#az-3">3</a></sup> | no difference |
 | State Representative District 30 | Mohave County | random draw<sup><a href="#az-2">2</a></sup> |  |  | 2 sites<sup><a href="#az-3">3</a></sup> | within margin<sup><a href="#az-10">10</a></sup> |
@@ -146,7 +147,7 @@ These are the elements of [evidence-based elections](https://www.stat.berkeley.e
 <p id="az-17"><sup>17</sup> 1-vote difference at Main Library (0.07%); board did not investigate further</p>
 </div>
 
-Sources: <https://apps.azsos.gov/election/2026/handcount/2026_General_HandCount_Apache.pdf>, <https://apps.azsos.gov/election/2026/handcount/2026_General_HandCount_Cochise.pdf>, <https://apps.azsos.gov/election/2026/handcount/2026_General_HandCount_Gila.pdf>, <https://apps.azsos.gov/election/2026/handcount/2026_General_HandCount_Graham.pdf>, <https://apps.azsos.gov/election/2026/handcount/2026_General_HandCount_Greenlee.pdf>, <https://apps.azsos.gov/election/2026/handcount/2026_General_HandCount_LaPaz.pdf>, <https://apps.azsos.gov/election/2026/handcount/2026_General_HandCount_Maricopa.pdf>, <https://apps.azsos.gov/election/2026/handcount/2026_General_HandCount_Mohave.pdf>, <https://apps.azsos.gov/election/2026/handcount/2026_General_HandCount_Navajo.pdf>, <https://apps.azsos.gov/election/2026/handcount/2026_General_HandCount_Pima.pdf>, <https://apps.azsos.gov/election/2026/handcount/2026_General_HandCount_Pinal.pdf>, <https://apps.azsos.gov/election/2026/handcount/2026_General_HandCount_Santa_Cruz.pdf>, <https://apps.azsos.gov/election/2026/handcount/2026_General_HandCount_Yavapai.pdf>, <https://apps.azsos.gov/election/2026/handcount/2026_General_HandCount_Yuma.pdf>, <https://apps.azsos.gov/election/2026/handcount/coconino-ge/Hand-Count-Audit-Report-Secretary-State-November-3-General-Election.pdf>
+Sources: <https://apps.azsos.gov/election/2026/canvass/4-LD27-RECOUNT-HC-Audit-Report-NOV2026-FINAL.pdf>, <https://apps.azsos.gov/election/2026/handcount/2026_General_HandCount_Apache.pdf>, <https://apps.azsos.gov/election/2026/handcount/2026_General_HandCount_Cochise.pdf>, <https://apps.azsos.gov/election/2026/handcount/2026_General_HandCount_Gila.pdf>, <https://apps.azsos.gov/election/2026/handcount/2026_General_HandCount_Graham.pdf>, <https://apps.azsos.gov/election/2026/handcount/2026_General_HandCount_Greenlee.pdf>, <https://apps.azsos.gov/election/2026/handcount/2026_General_HandCount_LaPaz.pdf>, <https://apps.azsos.gov/election/2026/handcount/2026_General_HandCount_Maricopa.pdf>, <https://apps.azsos.gov/election/2026/handcount/2026_General_HandCount_Mohave.pdf>, <https://apps.azsos.gov/election/2026/handcount/2026_General_HandCount_Navajo.pdf>, <https://apps.azsos.gov/election/2026/handcount/2026_General_HandCount_Pima.pdf>, <https://apps.azsos.gov/election/2026/handcount/2026_General_HandCount_Pinal.pdf>, <https://apps.azsos.gov/election/2026/handcount/2026_General_HandCount_Santa_Cruz.pdf>, <https://apps.azsos.gov/election/2026/handcount/2026_General_HandCount_Yavapai.pdf>, <https://apps.azsos.gov/election/2026/handcount/2026_General_HandCount_Yuma.pdf>, <https://apps.azsos.gov/election/2026/handcount/coconino-ge/Hand-Count-Audit-Report-Secretary-State-November-3-General-Election.pdf>
 
 ## Colorado
 
@@ -709,13 +710,17 @@ Sources: <https://www.sos.wa.gov/elections/data-research/election-technology/pos
 
 | Contest | Where | How chosen | Margin (votes) | Diluted margin | Sample | Outcome |
 |---|---|---|---|---|---|---|
-| contests drawn by the Wisconsin Elections Commission<sup><a href="#wi-1">1</a></sup> | City of Madison | random draw<sup><a href="#wi-2">2</a></sup> |  |  | 3 wards | not found |
+| the Commission's four contests (Governor, Attorney General, State Senator or Sheriff, Assembly), in its wards | City of Madison | random draw<sup><a href="#wi-1">1</a></sup> |  |  | 3 wards | not found |
+| Governor and Lieutenant Governor | statewide (375 reporting units in 72 counties) | random draw of reporting units<sup><a href="#wi-2">2</a></sup> |  |  | 375 reporting units | pending (no results posted) |
+| Attorney General | statewide (375 reporting units in 72 counties) | random draw of reporting units<sup><a href="#wi-2">2</a></sup> |  |  | 375 reporting units | pending (no results posted) |
+| State Senator (Sheriff where no Senate race) | statewide (375 reporting units in 72 counties) | random draw of reporting units<sup><a href="#wi-2">2</a></sup> |  |  | 375 reporting units | pending (no results posted) |
+| Representative to the Assembly | statewide (375 reporting units in 72 counties) | random draw of reporting units<sup><a href="#wi-2">2</a></sup> |  |  | 375 reporting units | pending (no results posted) |
 
 </div>
 
 <div class="table-notes">
-<p id="wi-1"><sup>1</sup> contests drawn by the Wisconsin Elections Commission (not named in the notice)</p>
-<p id="wi-2"><sup>2</sup> random draw (by the Wisconsin Elections Commission)</p>
+<p id="wi-1"><sup>1</sup> random draw (by the Wisconsin Elections Commission)</p>
+<p id="wi-2"><sup>2</sup> random draw of reporting units (10% statewide, by Commission staff, Nov 4)</p>
 </div>
 
-Sources: <https://www.cityofmadison.com/city-hall/committees/meeting-schedule/documents/agendas/Public%20Notice_1.pdf>
+Sources: <https://elections.wi.gov/2026-audit>, <https://www.cityofmadison.com/city-hall/committees/meeting-schedule/documents/agendas/Public%20Notice_1.pdf>

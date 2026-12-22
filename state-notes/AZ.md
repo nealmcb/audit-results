@@ -41,3 +41,31 @@ be stronger still if each county published, before its draw, the list of vote ce
 early-ballot batches eligible to be drawn and their machine counts, so anyone could confirm the
 sample came from records fixed in advance (see
 [Evidence-Based Elections](https://www.stat.berkeley.edu/~stark/Preprints/evidenceVote12.pdf)).
+
+## The Legislative District 27 recount
+
+The race for State Representative in Legislative District 27, which lies wholly in Maricopa County,
+was within Arizona's automatic recount margin (0.5%), and a court ordered the recount on
+[November 19](https://apps.azsos.gov/election/2026/2026-1119-Order-Conduct-Recount.pdf). Three
+separate checks touched this race:
+
+1. **The routine hand count audit** (November 4 to 9, above) did not include it: Maricopa's parties
+   drew U.S. Representative, State Senator, Corporation Commissioner and Proposition 316.
+2. **The recount** retabulated every LD27 ballot by machine, which is how Arizona recounts.
+3. **The recount's hand count audit** (A.R.S. § 16-663(B)) checks that machine recount. On
+   November 20 the Libertarian, Republican and Democratic county chairs drew by lot 11 of the 211
+   vote centers where LD27 ballots were cast, and on November 24 bipartisan boards hand-counted the
+   LD27 race on those vote centers' ballots. The
+   [report](../evidence/AZ/4-LD27-RECOUNT-HC-Audit-Report-NOV2026-FINAL.pdf) shows all 2,725 votes
+   matching the machine count exactly (Lisa Fink and Tony Rivero, the two candidates in the
+   recount).
+
+Each vote center had the same chance of being drawn, however many LD27 ballots it had. Because
+Maricopa's vote centers serve voters from the whole county, most had few LD27 ballots: two of the
+eleven drawn supplied 2,686 of the 2,725 votes, and the other nine had 20 or fewer each (two had
+none). Drawing vote centers in proportion to their LD27 ballots, or drawing batches of LD27
+ballots, would put far more of the district's votes into the check for the same effort, which
+matters most in a race close enough to be recounted. The recount's own results are in the
+Secretary of State's
+[report of recount results](https://apps.azsos.gov/election/2026/canvass/Report-Recount-Results-LD27.pdf),
+which we have not yet obtained.

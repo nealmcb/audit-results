@@ -138,8 +138,8 @@ _Not yet confirmed by an official source:_
 
 ## Watched pages
 
-- <https://sos.ga.gov/page/elections-audit-information> (RLA artifacts, hashes; kickoff expected Nov 12; fetched regularly; 2 saved copies)
-- <https://sos.ga.gov/news> (RLA kickoff media advisory and results release; fetched regularly; 2 saved copies)
+- <https://sos.ga.gov/page/elections-audit-information> (RLA artifacts, hashes; kickoff expected Nov 12; [turns away automatic capture](../access.md); 2 saved copies)
+- <https://sos.ga.gov/news> (RLA kickoff media advisory and results release; [turns away automatic capture](../access.md); 2 saved copies)
 - <https://www.fultoncountyga.gov/-/media/November-3-Election-notices/Notice-of-Risk-Limiting-Audit--1132026.pdf> (county count Nov 13-17; fetched regularly; 1 saved copy)
 - <https://www.crawfordcountyga.org/notice-risk-limiting-audit-4/> (county count Nov 13; fetched regularly; 7 saved copies)
 - <https://www.gwinnettcounty.com/documents/d/gwinnett-county/notice-november-3-general-special-election-risk-limiting-ballot-image-audit?download=true> (county RLA notice: starts Nov 12, 12 pm; fetched regularly; 1 saved copy)

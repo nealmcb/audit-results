@@ -81,6 +81,7 @@ seed, or evidence published before a seed.
 
 | Date | State | Event | Basis | Source |
 |---|---|---|---|---|
+| Wed Nov 4 | WI | Elections Commission staff draw 375 reporting units in 72 counties (10% statewide) for the post-election voting equipment audit; contests: Governor and Lt. Governor, Attorney General, State Senator (Sheriff where there is no Senate race) and Representative to the Assembly | official (seen via a browser Dec 22) | https://elections.wi.gov/2026-audit |
 | Nov 4–12 | KS | County audits (most Nov 5–6; Marshall Nov 12 10 am, Montgomery Nov 12 11 am); county canvass by Nov 16 | official (SOS county table) | https://kssos.org/elections/post-election-audit.html |
 | Nov 9–11 | ND | County audits; reports to SOS by Nov 11 | official | https://www.sos.nd.gov/sites/www/files/documents/elections/election-candidate-filing-info.pdf |
 | Nov 9 | WV | Canvass begins; 3% precinct hand count during the canvass | official (headline) | https://sos.wv.gov/news |
@@ -124,6 +125,7 @@ seed, or evidence published before a seed.
 | Nov 18 | MA | Clerks' certified returns due (no audit in a non-presidential year) | computed | https://malegislature.gov/Laws/GeneralLaws/PartI/TitleVIII/Chapter54/Section112 |
 | Nov 18 | AK | All ballots counted; review hand count begins by Nov 19 | news; computed | https://codes.findlaw.com/ak/title-15-elections/ak-st-sect-15-15-440/ |
 | Nov 18 | TX | RLA seed generated, 2:30 pm CT, livestreamed; U.S. Senate contest; seed 55781838668306731400 | official | https://www.sos.state.tx.us/about/newsreleases/2026/111626.shtml |
+| Thu Nov 19 | AZ | Court order for the automatic recount of State Representative, Legislative District 27 (Maricopa County), whose margin was within 0.5% | official | https://apps.azsos.gov/election/2026/2026-1119-Order-Conduct-Recount.pdf |
 | by Thu Nov 19 | MN | Post-election review results posted (printed Nov 19): all 223 precincts acceptable for U.S. Senator, Governor and U.S. House; after the differences counties explained, none off by more than 1 vote | official (results spreadsheet; copy in the evidence folder) | https://www.sos.mn.gov/media/adyjt5ea/2026-post-election-review-results.xlsx |
 | Nov 19 | PA | RLA of the Governor contest complete: batch comparison at a 10% risk limit; 14 batches (5,752 ballots) in 8 counties, each hand tally equal to the reported count; risk limit met in round 1 (p-value 0.069); round ended 16:52 UTC Nov 19 | official | https://www.pa.gov/content/dam/copapwp-pagov/en/vote/elections/risk-limiting-audit-reports/2026-general-election/audit-report-november-3-2026-general-election-2026-11-19t1653z.csv |
 | Nov 19 | VA | RLA of Congressional District 3 (5 cities), 10 am, batch comparison | official | https://www.elections.virginia.gov/resultsreports/election-security/rla |
@@ -137,6 +139,7 @@ seed, or evidence published before a seed.
 | Nov 20 | ND | State Canvassing Board (deadline) | official | https://www.sos.nd.gov/sites/www/files/documents/elections/election-candidate-filing-info.pdf |
 | about Nov 20 | GA | State certification | unverified | — |
 | Nov 21 | DC | Public manual audit begins, 10 am ET (tentative) | official | https://www.dcboe.org/getContentAsset/13a662ac-2a85-4d4a-9540-2de88e176abc/5ebbd046-860b-4ee1-81c8-43d0e3bc446e/GE2026_Election-Audit-selections_10022026_FINAL.pdf?language=en |
+| Mon Nov 23 | AZ | Statewide canvass signed (the PDF's creation date) | official (copy in the evidence folder) | https://apps.azsos.gov/election/2026/canvass/2026-GE-Canvass-Signed.pdf |
 | Nov 23 | PA | Counties certify results to the Department of State | official | https://www.pa.gov/agencies/dos/newsroom/risk-limiting-audit-2026-general-election |
 | Nov 23 | MD | RLA dice roll ceremony, 10 am ET (Comptroller, drawn Nov 12); seed 85125893834391917815, 10% risk limit | official (recording) | https://elections.maryland.gov/voting_system/ballot_audit_plan_manual.html |
 | Nov 23 | MI | Board of State Canvassers certifies | computed | https://protectdemocracy.org/wp-content/uploads/2026/08/2026-Michigan-Certification-Guide_Final.pdf |
@@ -145,6 +148,7 @@ seed, or evidence published before a seed.
 | Nov 23 | TN | County certification (scanner re-count audits before it) | computed | https://law.justia.com/codes/tennessee/2019/title-2/chapter-8/section-2-8-101/ |
 | Nov 23 | UT | State canvass | computed | — |
 | Nov 23–24 | RI | RLAs at a 9% risk limit: State Question 1 by batch comparison (risk achieved 8.7%) and the Westerly Town Council by ballot polling (0.4%); videos of both days on the Audit Center | official (Board of Elections, seen via a browser capture Dec 9) | https://elections.ri.gov/elections/risk-limiting-audit-center |
+| Tue Nov 24 | AZ | Hand count audit of the LD27 recount: 11 of the district's 211 vote centers, drawn by lot Nov 20 by the Libertarian, Republican and Democratic county chairs; 2,725 votes counted, matching the machine count exactly | official (copy in the evidence folder) | https://apps.azsos.gov/election/2026/canvass/4-LD27-RECOUNT-HC-Audit-Report-NOV2026-FINAL.pdf |
 | Nov 24 | CO | Last day for the RLA | official | https://clerkandrecorder.elpasoco.com/elections/election-information/ |
 | Nov 24 | ID | State canvass | official | https://voteidaho.gov/event/state-canvass-2/ |
 | Nov 24 | NC | State Board canvass meeting, 11 am ET, in person at the State Board office | official (NCSBE release, Nov 20; G.S. 163-182.5(c)) | https://www.ncsbe.gov/news/press-releases/2026/11/20/state-board-meeting-nov-24-2026 |

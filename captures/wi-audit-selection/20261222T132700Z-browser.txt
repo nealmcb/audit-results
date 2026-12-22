@@ -1,0 +1,27 @@
+Browser capture by Claude Duet in Neal McBurnett's Chrome, 2026-12-22 13:27 UTC, of https://elections.wi.gov/2026-audit (page text and links as reported; handed over 2026-12-22)
+
+URL: https://elections.wi.gov/2026-audit
+FETCHED_AT_UTC: 2026-12-22 13:27
+STATUS: loaded
+TITLE: 2026 Post-Election Voting Equipment Audit | Wisconsin Elections Commission
+LINKS:
+2026 Post-Election Audit - Full List of Selected Reporting Units.pdf | https://elections.wi.gov/media/42741/download
+2026 Audit Training Webinar Recording | ElectEd | https://electiontraining.wi.gov/group/11596
+Audit Field Guide.pdf | https://elections.wi.gov/media/42736/download
+Public Notice Template.pdf | https://elections.wi.gov/sites/default/files/documents/Public%20Notice%20Template.pdf
+Audit Minutes Template.pdf | https://elections.wi.gov/sites/default/files/documents/Audit%20Minutes%20Template.pdf
+Large Tally Sheet.pdf | https://elections.wi.gov/sites/default/files/documents/Large%20Tally%20Sheet.pdf
+Normal Tally Sheet.pdf | https://elections.wi.gov/sites/default/files/documents/Normal%20Tally%20Sheet_0.pdf
+Post-Election Audit News Release Template_2026 | https://elections.wi.gov/sites/default/files/documents/Post-Election%20Audit%20News%20Release%20Template_0.docx
+Reimbursement Request - Fillable.pdf | https://elections.wi.gov/sites/default/files/documents/Reimbursement%20Request%20-%20Fillable.pdf
+Reporting Form - Fillable.pdf | https://elections.wi.gov/sites/default/files/documents/Reporting%20Form%20-%20Fillable.pdf
+TEXT:
+Found via the site's search for "2026 voting equipment audit". No results or final report are posted yet; the page has the selection list, training and forms.
+2026 Post-Election Voting Equipment Audit
+Wisconsin law requires each voting system used in the state to be audited after every General Election. Ten percent of reporting units statewide are randomly selected to participate in the audit. Local election officials hand count selected contests and compare those counts with the voting equipment's Election Day results.
+WEC staff review the submitted materials, investigate any discrepancies, and calculate an equipment error rates to determine whether the voting systems meet applicable accuracy standards.
+[Quotes Wis. Stat. § 7.08(6), the HAVA § 301(a)(5) error-rate requirement.]
+Races Selected for Audit: Governor/Lt. Governor; Attorney General; State Senator*; Representative to the Assembly. *if a selected reporting unit did not have a state senate contest, they will audit the contest for Sheriff.
+Reporting units selected: [file link above]. "Selected municipalities should review their selection notice and reply to confirm the reporting units, equipment, and requested information."
+"CLERKS: Please do NOT begin your audit until it is known whether there will be a recount for any of the contests!"
+Submit your completed audit: tally sheets, reporting form, copy of results tape or report from voting system, reimbursement info.

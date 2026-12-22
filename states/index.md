@@ -10,7 +10,7 @@ title: States
 |---|---|---|
 | [Alabama](AL.md) | 3 | 0 |
 | [Alaska](AK.md) | 2 | 0 |
-| [Arizona](AZ.md) | 3 | 1 |
+| [Arizona](AZ.md) | 6 | 1 |
 | [Arkansas](AR.md) | 1 | 0 |
 | [California](CA.md) | 2 | 1 |
 | [Colorado](CO.md) | 15 | 28 |
@@ -57,5 +57,5 @@ title: States
 | [Virginia](VA.md) | 5 | 1 |
 | [Washington](WA.md) | 5 | 2 |
 | [West Virginia](WV.md) | 1 | 0 |
-| [Wisconsin](WI.md) | 3 | 2 |
+| [Wisconsin](WI.md) | 4 | 2 |
 | [Wyoming](WY.md) | 2 | 0 |

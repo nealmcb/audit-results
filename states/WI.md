@@ -16,11 +16,12 @@ title: Wisconsin
 
 ### Full calendar, Nov 10 – Jan 2027
 
+- **Wed Nov 4**: Elections Commission staff draw 375 reporting units in 72 counties (10% statewide) for the post-election voting equipment audit; contests: Governor and Lt. Governor, Attorney General, State Senator (Sheriff where there is no Senate race) and Representative to the Assembly. · _official (seen via a browser Dec 22)_. <https://elections.wi.gov/2026-audit>
 - **Nov 17**: County canvass deadline. · _computed_. <https://docs.legis.wisconsin.gov/statutes/statutes/7/60>
 - **Dec 1**: WEC state certification (audit due before it in 2024). · _computed_. <https://docs.legis.wisconsin.gov/statutes/statutes/7/70>
 
 ## Watched pages
 
-- <https://elections.wi.gov/node/11791> (WEC random selection; [turns away automatic capture](../access.md); 1 saved copy)
+- <https://elections.wi.gov/2026-audit> (WEC 2026 post-election voting equipment audit: selection list, then results (node/11791 was the 2024 notice); fetched regularly; 2 saved copies)
 - <https://www.cityofmadison.com/city-hall/committees/meeting-schedule/documents/agendas/Public%20Notice_1.pdf> (City of Madison voting equipment audit notice, Nov 20; fetched regularly; 1 saved copy)
 

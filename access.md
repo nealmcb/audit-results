@@ -60,7 +60,7 @@ Most useful: people who can save a page from their own browser when it changes, 
 | [NV](states/NV.md) | [nvsos.gov](https://www.nvsos.gov/elections/election-information/2026-election-information): 2026 election information page, which links each election's RLA certificate (the old RLA page is gone) | "verify you are human" page | Imperva | 91 of 208 fetches | Nov 13 |  |
 | [RI](states/RI.md) | [elections.ri.gov](https://elections.ri.gov/elections/risk-limiting-audit-center): targets by Nov 13; seed ceremony | 403 "Forbidden" | Cloudflare | every fetch | Nov 10 | 2 |
 | [TX](states/TX.md) | [sos.texas.gov](https://www.sos.texas.gov/elections/): RLA seed event notice | 403 "Forbidden" | Cloudflare | 157 of 200 fetches | Nov 10 |  |
-| [WI](states/WI.md) | [elections.wi.gov](https://elections.wi.gov/node/11791): WEC random selection | 403 "Forbidden" | Cloudflare | every fetch | Nov 10 | 1 |
+| [WI](states/WI.md) | [elections.wi.gov](https://elections.wi.gov/2026-audit): WEC 2026 post-election voting equipment audit: selection list, then results (node/11791 was the 2024 notice) | 403 "Forbidden" | Cloudflare | every fetch | Nov 10 | 2 |
 
 </div>
 
