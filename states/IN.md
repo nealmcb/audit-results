@@ -42,7 +42,7 @@ _Not yet confirmed by an official source:_
 ## Watched pages
 
 - <https://www.in.gov/sos/elections/vstop/vstop-post-election-risk-limiting-audit-reports/> (Indiana VSTOP post-election audit reports (2026 primary posted; general to come); fetched regularly; 1 saved copy)
-- <https://sites.bsu.edu/vstop/post-election-audits/audit-reports/> (VSTOP's own audit reports page; not fetched yet; 0 saved copies)
+- <https://sites.bsu.edu/vstop/post-election-audits/audit-reports/> (VSTOP's own audit reports page; fetched regularly; 1 saved copy)
 
 ## Data and sources
 
@@ -50,6 +50,7 @@ The data and documents behind this page, in the site's public repository:
 
 - The text above: [`state-notes/IN.md`](https://github.com/nealmcb/audit-results/blob/main/state-notes/IN.md) ([history](https://github.com/nealmcb/audit-results/commits/main/state-notes/IN.md)), the hand-written note this page is built from
 - Captures of https://www.in.gov/sos/elections/vstop/vstop-post-election-risk-limiting-audit-reports/: [`captures/in-vstop-rla-reports/`](https://github.com/nealmcb/audit-results/tree/main/captures/in-vstop-rla-reports/) ([history](https://github.com/nealmcb/audit-results/commits/main/captures/in-vstop-rla-reports)), dated copies, one per change
+- Captures of https://sites.bsu.edu/vstop/post-election-audits/audit-reports/: [`captures/in-vstop-bsu-reports/`](https://github.com/nealmcb/audit-results/tree/main/captures/in-vstop-bsu-reports/) ([history](https://github.com/nealmcb/audit-results/commits/main/captures/in-vstop-bsu-reports)), dated copies, one per change
 - Dates: [`calendar-source.md`](https://github.com/nealmcb/audit-results/blob/main/calendar-source.md) ([history](https://github.com/nealmcb/audit-results/commits/main/calendar-source.md)), the calendar's master table (this state's rows)
 - Audited contests: [`data/audited-contests.csv`](https://github.com/nealmcb/audit-results/blob/main/data/audited-contests.csv) ([history](https://github.com/nealmcb/audit-results/commits/main/data/audited-contests.csv)), every audited contest (this state's rows)
 - News: [`news/news.jsonl`](https://github.com/nealmcb/audit-results/blob/main/news/news.jsonl) ([history](https://github.com/nealmcb/audit-results/commits/main/news/news.jsonl)), the news log (items tagged with this state)

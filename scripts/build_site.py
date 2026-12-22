@@ -831,7 +831,7 @@ def main():
     audited_contests.write(contests)
     (ROOT / "contests.md").write_text(contests_md(contests) + "\n" + data_section([
         ("The table", "data/audited-contests.csv", "built by `scripts/audited_contests.py` from the states' audit reports"),
-        ("Entered by hand", "data/audited-contests-manual.csv", "contests read from reports that aren't machine-readable"),
+        ("Transcribed", "data/audited-contests-manual.csv", "contests read from reports and news that aren't machine-readable, transcribed with AI assistance (by reading the documents, sometimes their page images) and checked against them where noted"),
         ("Official documents", "evidence/", "the audit reports themselves, by state")]))
     opp = ROOT / "data" / "co-2026-opportunistic-contests.csv"
     if opp.exists():

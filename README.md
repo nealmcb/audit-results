@@ -47,7 +47,7 @@ and when.
 
 | Path | What it is |
 |---|---|
-| `calendar-source.md` | The master calendar, edited by hand. Each row says whether its date is official, computed, from the news, from precedent or unverified, and gives a source |
+| `calendar-source.md` | The master calendar, edited directly rather than generated. Each row says whether its date is official, computed, from the news, from precedent or unverified, and gives a source |
 | `state-notes/<XX>.md` | Hand-written notes that appear at the top of a state's page |
 | `watchlist.json` | The pages to capture, with state and reason |
 | `scripts/capture.py` | Fetches every watched page and saves a copy under `captures/<slug>/` when its content changes. Every fetch is logged in `captures/log.jsonl` (UTC time, HTTP status, sha256, whether it was blocked) |

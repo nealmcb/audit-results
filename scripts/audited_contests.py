@@ -4,9 +4,9 @@
 Purpose (2026-12-03): Neal asked for "the contest names, margins and sample sizes of all the
 audited contests you're tracking nationwide". States publish these in different forms: Arlo's
 audit report CSV (Georgia, Pennsylvania, and other Arlo states once their reports appear),
-ColoradoRLA's contest.csv and results report, and PDFs or web pages that have to be read by hand.
-This module parses the machine-readable ones and merges in hand-entered rows from
-data/audited-contests-manual.csv, writing data/audited-contests.csv.
+ColoradoRLA's contest.csv and results report, and PDFs or web pages that have to be read and
+transcribed (with AI assistance). This module parses the machine-readable ones and merges in the
+transcribed rows from data/audited-contests-manual.csv, writing data/audited-contests.csv.
 
 Fields (one row per audited contest, per state; see FIELDS):
 - selection: how the contest came to be audited: "targeted" (chosen by the state or county),

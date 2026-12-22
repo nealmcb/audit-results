@@ -42,7 +42,7 @@ _Not yet confirmed by an official source:_
 
 ## Watched pages
 
-- <https://www.michigan.gov/sos/elections/admin-info> (Michigan election administration: audit reports; not fetched yet; 0 saved copies)
+- <https://www.michigan.gov/sos/elections/admin-info> (Michigan election administration: audit reports; fetched regularly; 1 saved copy)
 
 ## In the news
 
@@ -56,6 +56,7 @@ Articles and posts from the site's [news log](../news.md), newest first. They ar
 The data and documents behind this page, in the site's public repository:
 
 - The text above: [`state-notes/MI.md`](https://github.com/nealmcb/audit-results/blob/main/state-notes/MI.md) ([history](https://github.com/nealmcb/audit-results/commits/main/state-notes/MI.md)), the hand-written note this page is built from
+- Captures of https://www.michigan.gov/sos/elections/admin-info: [`captures/mi-election-admin-info/`](https://github.com/nealmcb/audit-results/tree/main/captures/mi-election-admin-info/) ([history](https://github.com/nealmcb/audit-results/commits/main/captures/mi-election-admin-info)), dated copies, one per change
 - Dates: [`calendar-source.md`](https://github.com/nealmcb/audit-results/blob/main/calendar-source.md) ([history](https://github.com/nealmcb/audit-results/commits/main/calendar-source.md)), the calendar's master table (this state's rows)
 - Audited contests: [`data/audited-contests.csv`](https://github.com/nealmcb/audit-results/blob/main/data/audited-contests.csv) ([history](https://github.com/nealmcb/audit-results/commits/main/data/audited-contests.csv)), every audited contest (this state's rows)
 - News: [`news/news.jsonl`](https://github.com/nealmcb/audit-results/blob/main/news/news.jsonl) ([history](https://github.com/nealmcb/audit-results/commits/main/news/news.jsonl)), the news log (items tagged with this state)

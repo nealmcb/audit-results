@@ -44,7 +44,7 @@ ballots cast, would keep anyone from knowing in advance which precincts will be 
 ## Watched pages
 
 - <https://www.dcboe.org/getContentAsset/13a662ac-2a85-4d4a-9540-2de88e176abc/5ebbd046-860b-4ee1-81c8-43d0e3bc446e/GE2026_Election-Audit-selections_10022026_FINAL.pdf?language=en> (audit Nov 21; fetched regularly; 1 saved copy)
-- <https://www.dcboe.org/elections/2026-elections> (DC Board of Elections 2026 page: audit notices, draw and tables; not fetched yet; 0 saved copies)
+- <https://www.dcboe.org/elections/2026-elections> (DC Board of Elections 2026 page: audit notices, draw and tables; fetched regularly; 1 saved copy)
 
 ## Data and sources
 
@@ -53,6 +53,7 @@ The data and documents behind this page, in the site's public repository:
 - The text above: [`state-notes/DC.md`](https://github.com/nealmcb/audit-results/blob/main/state-notes/DC.md) ([history](https://github.com/nealmcb/audit-results/commits/main/state-notes/DC.md)), the hand-written note this page is built from
 - Official documents: [`evidence/DC/`](https://github.com/nealmcb/audit-results/tree/main/evidence/DC/) ([history](https://github.com/nealmcb/audit-results/commits/main/evidence/DC)), copies of the state's and counties' audit documents, with their sources and SHA-256 hashes in [`evidence/SOURCES.md`](https://github.com/nealmcb/audit-results/blob/main/evidence/SOURCES.md)
 - Captures of https://www.dcboe.org/getContentAsset/13a662ac-2a85-4d4a-9540-2de88e176abc/5ebbd046-860b-4ee1-81c8-43d0e3bc446e/GE2026_Election-Audit-selections_10022026_FINAL.pdf?language=en: [`captures/dc-audit-selections/`](https://github.com/nealmcb/audit-results/tree/main/captures/dc-audit-selections/) ([history](https://github.com/nealmcb/audit-results/commits/main/captures/dc-audit-selections)), dated copies, one per change
+- Captures of https://www.dcboe.org/elections/2026-elections: [`captures/dc-2026-elections/`](https://github.com/nealmcb/audit-results/tree/main/captures/dc-2026-elections/) ([history](https://github.com/nealmcb/audit-results/commits/main/captures/dc-2026-elections)), dated copies, one per change
 - Dates: [`calendar-source.md`](https://github.com/nealmcb/audit-results/blob/main/calendar-source.md) ([history](https://github.com/nealmcb/audit-results/commits/main/calendar-source.md)), the calendar's master table (this state's rows)
 - Audited contests: [`data/audited-contests.csv`](https://github.com/nealmcb/audit-results/blob/main/data/audited-contests.csv) ([history](https://github.com/nealmcb/audit-results/commits/main/data/audited-contests.csv)), every audited contest (this state's rows)
 - News: [`news/news.jsonl`](https://github.com/nealmcb/audit-results/blob/main/news/news.jsonl) ([history](https://github.com/nealmcb/audit-results/commits/main/news/news.jsonl)), the news log (items tagged with this state)

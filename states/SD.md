@@ -29,7 +29,7 @@ No 2026 dates found yet.
 
 ## Watched pages
 
-- <https://sdsos.gov/elections-voting/election-resources/election-history/2026/> (South Dakota's 2026 election history: audit certificates; not fetched yet; 0 saved copies)
+- <https://sdsos.gov/elections-voting/election-resources/election-history/2026/> (South Dakota's 2026 election history: audit certificates; [turns away automatic capture](../access.md); 0 saved copies)
 
 ## Data and sources
 

@@ -43,6 +43,24 @@ small:
 
 We have not yet read every county report ourselves.
 
+### Contests, samples and margins
+
+Every county audited the U.S. Senate contest and its U.S. House districts, plus county and
+municipal offices; three reports (Essex, Morris and Salem) don't name the contests they audited.
+The closest audited contest was U.S. House District 2, which Zack Mullock won from the incumbent by
+9,111 votes (3.3%), audited in Atlantic, Cape May, Cumberland, Gloucester and Ocean counties. Cory
+Booker won the U.S. Senate contest by 834,905 votes (27.9%); the other House margins run from 16.7%
+(District 7) to 84.3% (District 8).
+
+The reports vary in what they record. Most give no counts by batch; Cumberland's gives a table of
+machine and hand counts for each candidate. Cape May's cover letter says the counts were "100%
+consistent", while its Ocean City 2-1 tally sheet shows a one-vote difference in the U.S. Senate
+contest. Essex's 205 sampled batches are all mail-in or provisional ballots, with no Election Day or
+early-voting units. Hunterdon, Union and Passaic each list one batch or machine twice. Ocean compares
+countywide totals before and after the audit rather than each sampled batch. A common reporting
+form with each sampled batch's machine and hand counts for each contest would make the audits easy
+to check and compare.
+
 ## 2026 audit dates
 
 ### Main audit period (Nov 10–24)

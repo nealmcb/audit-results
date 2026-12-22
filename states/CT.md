@@ -45,14 +45,16 @@ Wanted: the audit results, the offices audited, and the 2026 pilot.
 
 ## Watched pages
 
-- <https://portal.ct.gov/sots/press-releases/2026-press-releases> (Secretary of the State releases: audit results, the RLA pilot; not fetched yet; 0 saved copies)
-- <https://voter.engr.uconn.edu/audits-2/> (UConn VoTeR Center's audit analyses; not fetched yet; 0 saved copies)
+- <https://portal.ct.gov/sots/press-releases/2026-press-releases> (Secretary of the State releases: audit results, the RLA pilot; fetched regularly; 1 saved copy)
+- <https://voter.engr.uconn.edu/audits-2/> (UConn VoTeR Center's audit analyses; fetched regularly; 1 saved copy)
 
 ## Data and sources
 
 The data and documents behind this page, in the site's public repository:
 
 - The text above: [`state-notes/CT.md`](https://github.com/nealmcb/audit-results/blob/main/state-notes/CT.md) ([history](https://github.com/nealmcb/audit-results/commits/main/state-notes/CT.md)), the hand-written note this page is built from
+- Captures of https://portal.ct.gov/sots/press-releases/2026-press-releases: [`captures/ct-sots-press-releases/`](https://github.com/nealmcb/audit-results/tree/main/captures/ct-sots-press-releases/) ([history](https://github.com/nealmcb/audit-results/commits/main/captures/ct-sots-press-releases)), dated copies, one per change
+- Captures of https://voter.engr.uconn.edu/audits-2/: [`captures/ct-uconn-audit-reports/`](https://github.com/nealmcb/audit-results/tree/main/captures/ct-uconn-audit-reports/) ([history](https://github.com/nealmcb/audit-results/commits/main/captures/ct-uconn-audit-reports)), dated copies, one per change
 - Dates: [`calendar-source.md`](https://github.com/nealmcb/audit-results/blob/main/calendar-source.md) ([history](https://github.com/nealmcb/audit-results/commits/main/calendar-source.md)), the calendar's master table (this state's rows)
 - Audited contests: [`data/audited-contests.csv`](https://github.com/nealmcb/audit-results/blob/main/data/audited-contests.csv) ([history](https://github.com/nealmcb/audit-results/commits/main/data/audited-contests.csv)), every audited contest (this state's rows)
 - News: [`news/news.jsonl`](https://github.com/nealmcb/audit-results/blob/main/news/news.jsonl) ([history](https://github.com/nealmcb/audit-results/commits/main/news/news.jsonl)), the news log (items tagged with this state)

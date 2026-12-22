@@ -16,7 +16,7 @@ This site keeps timestamped copies of the official pages where states and counti
 
 ## What we have found
 
-Of the 93 pages we watch, **18 have turned the capture script away** at least once, and **7 turn it away every time**. Counting pages we tried during searches, sites in 14 states have done so: AZ, CA, CO, FL, GA, MD, MN, MT, NV, OH, OR, RI, TX, WI. Of the watched pages, Cloudflare answers for 8, Imperva answers for 1, Sucuri answers for 1, and for 8 we could not tell which service.
+Of the 93 pages we watch, **19 have turned the capture script away** at least once, and **8 turn it away every time**. Counting pages we tried during searches, sites in 15 states have done so: AZ, CA, CO, FL, GA, MD, MN, MT, NV, OH, OR, RI, SD, TX, WI. Of the watched pages, Cloudflare answers for 8, Imperva answers for 1, Sucuri answers for 1, and for 9 we could not tell which service.
 
 Instead of the page, the site sends one of two things:
 
@@ -61,6 +61,7 @@ Most useful: people who can save a page from their own browser when it changes, 
 | [MT](states/MT.md) | [sosmt.gov](https://sosmt.gov/elections/): State Board dice draw Nov 10-12 | 403 "Forbidden" | Cloudflare | every fetch | Nov 10 | 1 |
 | [NV](states/NV.md) | [nvsos.gov](https://www.nvsos.gov/elections/election-information/2026-election-information): 2026 election information page, which links each election's RLA certificate (the old RLA page is gone) | "verify you are human" page | Imperva | 91 of 208 fetches | Nov 13 |  |
 | [RI](states/RI.md) | [elections.ri.gov](https://elections.ri.gov/elections/risk-limiting-audit-center): targets by Nov 13; seed ceremony | 403 "Forbidden" | Cloudflare | every fetch | Nov 10 | 2 |
+| [SD](states/SD.md) | [sdsos.gov](https://sdsos.gov/elections-voting/election-resources/election-history/2026/): South Dakota's 2026 election history: audit certificates | 403 "Forbidden" | not identified | every fetch | Dec 22 |  |
 | [TX](states/TX.md) | [sos.texas.gov](https://www.sos.texas.gov/elections/): RLA seed event notice | 403 "Forbidden" | Cloudflare | 157 of 200 fetches | Nov 10 |  |
 | [WI](states/WI.md) | [elections.wi.gov](https://elections.wi.gov/2026-audit): WEC 2026 post-election voting equipment audit: selection list, then results (node/11791 was the 2024 notice) | 403 "Forbidden" | Cloudflare | every fetch | Nov 10 | 2 |
 

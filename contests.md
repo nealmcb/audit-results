@@ -51,6 +51,8 @@ These are the elements of [evidence-based elections](https://www.stat.berkeley.e
 | <a href="#minnesota">Minnesota</a> | 10 | hand count |  |  | 6–223 precincts |
 | <a href="#nebraska">Nebraska</a> | 3 | hand count (Mandatory Manual Audit) |  |  |  precincts |
 | <a href="#new-hampshire">New Hampshire</a> | 9 | device audit |  |  | 1 device |
+| <a href="#new-jersey">New Jersey</a> | 13 | hand count of at least 2% of election districts (county audits) |  |  |  election districts and batches |
+| <a href="#new-mexico">New Mexico</a> | 1 | hand count (voting system check, NMSA 1-14-13.2) |  |  |  precincts |
 | <a href="#north-carolina">North Carolina</a> | 1 | hand count |  |  | 200 precincts, early-voting sites and absentee groups |
 | <a href="#ohio">Ohio</a> | 3 | hand count (sample of 5% of ballots) |  |  |   |
 | <a href="#pennsylvania">Pennsylvania</a> | 1 | batch comparison | 10% | 6.9% | 14 batches |
@@ -62,6 +64,7 @@ These are the elements of [evidence-based elections](https://www.stat.berkeley.e
 | <a href="#virginia">Virginia</a> | 1 | batch comparison | 10% |  |   |
 | <a href="#washington">Washington</a> | 6 | ballot comparison (Arlo) | 5% |  |   |
 | <a href="#wisconsin">Wisconsin</a> | 5 | voting equipment audit; voting equipment audit (hand count of the selected reporting units) |  |  | 3–375 reporting units; wards |
+| <a href="#wyoming">Wyoming</a> | 8 | hand count (SF 113, about 5% of Election Day ballots) |  |  | 2 polling places; precincts |
 
 </div>
 
@@ -599,6 +602,47 @@ Sources: <https://sos.nebraska.gov/sites/default/files/doc/elections/2026/2026_G
 
 Sources: <https://www.sos.nh.gov/sites/g/files/ehbemt561/files/media/media_document/2026-general-election-audit-report.pdf>
 
+## New Jersey
+
+<div class="table-scroll contests" markdown="1">
+
+| Contest | Where | How chosen | Margin (votes) | Diluted margin | Sample | Outcome |
+|---|---|---|---|---|---|---|
+| U.S. Senator | counties: all 21 counties (Essex, Morris and Salem do not name their contests) | required<sup><a href="#nj-1">1</a></sup> | 834,905 | 27.9% | election districts and batches | no differences that changed a result<sup><a href="#nj-2">2</a></sup> |
+| U.S. House CD1 | counties: Burlington, Camden, Gloucester | required<sup><a href="#nj-1">1</a></sup> | 108,250 | 41.2% | election districts and batches | no differences that changed a result<sup><a href="#nj-2">2</a></sup> |
+| U.S. House CD2 | counties: Atlantic, Cape May, Cumberland, Gloucester, Ocean (and likely Salem) | required<sup><a href="#nj-1">1</a></sup> | 9,111 | 3.3% | election districts and batches | no differences that changed a result<sup><a href="#nj-2">2</a></sup> |
+| U.S. House CD3 | counties: Burlington, Mercer, Monmouth | required<sup><a href="#nj-1">1</a></sup> | 77,878 | 27.8% | election districts and batches | no differences that changed a result<sup><a href="#nj-2">2</a></sup> |
+| U.S. House CD4 | counties: Monmouth, Ocean | required<sup><a href="#nj-1">1</a></sup> | 47,801 | 17.8% | election districts and batches | no differences that changed a result<sup><a href="#nj-2">2</a></sup> |
+| U.S. House CD5 | counties: Bergen, Passaic, Sussex | required<sup><a href="#nj-1">1</a></sup> | 77,755 | 28.2% | election districts and batches | no differences that changed a result<sup><a href="#nj-2">2</a></sup> |
+| U.S. House CD6 | counties: Middlesex, Monmouth | required<sup><a href="#nj-1">1</a></sup> | 85,859 | 39.3% | election districts and batches | no differences that changed a result<sup><a href="#nj-2">2</a></sup> |
+| U.S. House CD7 | counties: Hunterdon, Somerset, Sussex, Union, Warren | required<sup><a href="#nj-1">1</a></sup> | 56,389 | 16.7% | election districts and batches | no differences that changed a result<sup><a href="#nj-2">2</a></sup> |
+| U.S. House CD8 | counties: Hudson, Union | required<sup><a href="#nj-1">1</a></sup> | 107,005 | 84.3% | election districts and batches | no differences that changed a result<sup><a href="#nj-2">2</a></sup> |
+| U.S. House CD9 | counties: Bergen, Hudson, Passaic | required<sup><a href="#nj-1">1</a></sup> | 67,606 | 35.6% | election districts and batches | no differences that changed a result<sup><a href="#nj-2">2</a></sup> |
+| U.S. House CD10 | counties: Hudson, Union | required<sup><a href="#nj-1">1</a></sup> | 128,580 | 69.5% | election districts and batches | no differences that changed a result<sup><a href="#nj-2">2</a></sup> |
+| U.S. House CD11 | counties: Passaic | required<sup><a href="#nj-1">1</a></sup> | 67,086 | 23.2% | election districts and batches | no differences that changed a result<sup><a href="#nj-2">2</a></sup> |
+| U.S. House CD12 | counties: Mercer, Middlesex, Somerset, Union | required<sup><a href="#nj-1">1</a></sup> | 103,876 | 42.8% | election districts and batches | no differences that changed a result<sup><a href="#nj-2">2</a></sup> |
+
+</div>
+
+<div class="table-notes">
+<p id="nj-1"><sup>1</sup> required (N.J.S.A. 19:61-9 and the 2026 audit procedure)</p>
+<p id="nj-2"><sup>2</sup> no differences that changed a result; small differences in Bergen, Sussex, Somerset and Cape May</p>
+</div>
+
+Sources: <https://nj.gov/state/elections/election-information-2026.shtml>
+
+## New Mexico
+
+<div class="table-scroll contests" markdown="1">
+
+| Contest | Where | How chosen | Margin (votes) | Diluted margin | Sample | Outcome |
+|---|---|---|---|---|---|---|
+| Governor | statewide (precincts in every county) | required; precincts drawn by the independent auditor Nov 16 | 106,908 | 14.7% | precincts | not published |
+
+</div>
+
+Sources: <https://www.sos.nm.gov/voting-and-elections/election-audits/>
+
 ## North Carolina
 
 <div class="table-scroll contests" markdown="1">
@@ -974,10 +1018,35 @@ Sources: <https://www.sos.wa.gov/elections/data-research/election-technology/pos
 
 Sources: <https://elections.wi.gov/2026-audit>, <https://www.cityofmadison.com/city-hall/committees/meeting-schedule/documents/agendas/Public%20Notice_1.pdf>
 
+## Wyoming
+
+<div class="table-scroll contests" markdown="1">
+
+| Contest | Where | How chosen | Margin (votes) | Diluted margin | Sample | Outcome |
+|---|---|---|---|---|---|---|
+| U.S. Senator | Big Horn County | assigned by the Secretary of State (federal and statewide); every legislative contest |  |  | 2 precincts (258 ballots) | confirmed<sup><a href="#wy-1">1</a></sup> |
+| State Treasurer | Big Horn County | assigned by the Secretary of State (federal and statewide); every legislative contest |  |  | 2 precincts (258 ballots) | confirmed<sup><a href="#wy-1">1</a></sup> |
+| State Senate District 19 | Big Horn County | assigned by the Secretary of State (federal and statewide); every legislative contest |  |  | 2 precincts (258 ballots) | confirmed<sup><a href="#wy-1">1</a></sup> |
+| State House District 26 | Big Horn County | assigned by the Secretary of State (federal and statewide); every legislative contest |  |  | 2 precincts (258 ballots) | confirmed<sup><a href="#wy-1">1</a></sup> |
+| U.S. Representative | Park County | assigned by the Secretary of State (federal and statewide); every legislative contest |  |  | 2 polling places (691 ballots) | confirmed<sup><a href="#wy-2">2</a></sup> |
+| Governor | Park County | assigned by the Secretary of State (federal and statewide); every legislative contest |  |  | 2 polling places (691 ballots) | confirmed<sup><a href="#wy-2">2</a></sup> |
+| State House District 24 | Park County | assigned by the Secretary of State (federal and statewide); every legislative contest |  |  | 2 polling places (691 ballots) | confirmed<sup><a href="#wy-2">2</a></sup> |
+| contests assigned per county (not published) | all 23 counties | assigned by the Secretary of State |  |  |  | all 23 counties confirmed the machine counts<sup><a href="#wy-3">3</a></sup> |
+
+</div>
+
+<div class="table-notes">
+<p id="wy-1"><sup>1</sup> confirmed (county certification)</p>
+<p id="wy-2"><sup>2</sup> confirmed (county results form)</p>
+<p id="wy-3"><sup>3</sup> all 23 counties confirmed the machine counts; Campbell found 10 discrepancies traced to the hand-count board (WPR)</p>
+</div>
+
+Sources: <https://parkcounty-wy.gov/wp-content/uploads/2026/11/General-2026-Hand-County-Audit-Results.pdf>, <https://www.bighorncountywy.gov/images/Big_Horn_County_General_Election_Hand_County_Audit_Certification.pdf>, <https://www.wyomingpublicmedia.org/politics-government/2026-11-30/23-counties-confirm-machine-tabulator-accuracy-after-hand-count-audit>
+
 ## Data and sources
 
 The data and documents behind this page, in the site's public repository:
 
 - The table: [`data/audited-contests.csv`](https://github.com/nealmcb/audit-results/blob/main/data/audited-contests.csv) ([history](https://github.com/nealmcb/audit-results/commits/main/data/audited-contests.csv)), built by `scripts/audited_contests.py` from the states' audit reports
-- Entered by hand: [`data/audited-contests-manual.csv`](https://github.com/nealmcb/audit-results/blob/main/data/audited-contests-manual.csv) ([history](https://github.com/nealmcb/audit-results/commits/main/data/audited-contests-manual.csv)), contests read from reports that aren't machine-readable
+- Transcribed: [`data/audited-contests-manual.csv`](https://github.com/nealmcb/audit-results/blob/main/data/audited-contests-manual.csv) ([history](https://github.com/nealmcb/audit-results/commits/main/data/audited-contests-manual.csv)), contests read from reports and news that aren't machine-readable, transcribed with AI assistance (by reading the documents, sometimes their page images) and checked against them where noted
 - Official documents: [`evidence/`](https://github.com/nealmcb/audit-results/tree/main/evidence/) ([history](https://github.com/nealmcb/audit-results/commits/main/evidence)), the audit reports themselves, by state

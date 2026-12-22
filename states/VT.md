@@ -41,7 +41,7 @@ _Not yet confirmed by an official source:_
 
 ## Watched pages
 
-- <https://sos.vermont.gov/elections/election-info-resources/elections-results-data> (Vermont results and audit comparisons; not fetched yet; 0 saved copies)
+- <https://sos.vermont.gov/elections/election-info-resources/elections-results-data> (Vermont results and audit comparisons; fetched regularly; 1 saved copy)
 
 ## Data and sources
 
@@ -49,6 +49,7 @@ The data and documents behind this page, in the site's public repository:
 
 - The text above: [`state-notes/VT.md`](https://github.com/nealmcb/audit-results/blob/main/state-notes/VT.md) ([history](https://github.com/nealmcb/audit-results/commits/main/state-notes/VT.md)), the hand-written note this page is built from
 - Official documents: [`evidence/VT/`](https://github.com/nealmcb/audit-results/tree/main/evidence/VT/) ([history](https://github.com/nealmcb/audit-results/commits/main/evidence/VT)), copies of the state's and counties' audit documents, with their sources and SHA-256 hashes in [`evidence/SOURCES.md`](https://github.com/nealmcb/audit-results/blob/main/evidence/SOURCES.md)
+- Captures of https://sos.vermont.gov/elections/election-info-resources/elections-results-data: [`captures/vt-results-data/`](https://github.com/nealmcb/audit-results/tree/main/captures/vt-results-data/) ([history](https://github.com/nealmcb/audit-results/commits/main/captures/vt-results-data)), dated copies, one per change
 - Dates: [`calendar-source.md`](https://github.com/nealmcb/audit-results/blob/main/calendar-source.md) ([history](https://github.com/nealmcb/audit-results/commits/main/calendar-source.md)), the calendar's master table (this state's rows)
 - Audited contests: [`data/audited-contests.csv`](https://github.com/nealmcb/audit-results/blob/main/data/audited-contests.csv) ([history](https://github.com/nealmcb/audit-results/commits/main/data/audited-contests.csv)), every audited contest (this state's rows)
 - News: [`news/news.jsonl`](https://github.com/nealmcb/audit-results/blob/main/news/news.jsonl) ([history](https://github.com/nealmcb/audit-results/commits/main/news/news.jsonl)), the news log (items tagged with this state)

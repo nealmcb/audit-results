@@ -392,7 +392,11 @@ https://portal.ct.gov/sots/press-releases/2026-press-releases
 
 Secretary of the State releases: audit results, the RLA pilot
 
-Not fetched yet.
+Watched since 2026-12-22T19:06:18Z.
+
+| Changed at (UTC) | sha256 | Copy |
+|---|---|---|
+| 2026-12-22T19:06:18Z | `bd3ed59f4493717a…` | [20261222T190618Z.html](captures/ct-sots-press-releases/20261222T190618Z.html) |
 
 ## CT: ct-uconn-audit-reports
 
@@ -400,7 +404,11 @@ https://voter.engr.uconn.edu/audits-2/
 
 UConn VoTeR Center's audit analyses
 
-Not fetched yet.
+Watched since 2026-12-22T19:06:21Z.
+
+| Changed at (UTC) | sha256 | Copy |
+|---|---|---|
+| 2026-12-22T19:06:21Z | `d40a982dda9717ad…` | [20261222T190621Z.html](captures/ct-uconn-audit-reports/20261222T190621Z.html) |
 
 ## DC: dc-2026-elections
 
@@ -408,7 +416,11 @@ https://www.dcboe.org/elections/2026-elections
 
 DC Board of Elections 2026 page: audit notices, draw and tables
 
-Not fetched yet.
+Watched since 2026-12-22T19:06:32Z.
+
+| Changed at (UTC) | sha256 | Copy |
+|---|---|---|
+| 2026-12-22T19:06:32Z | `ceb7b954c9903bf9…` | [20261222T190632Z.html](captures/dc-2026-elections/20261222T190632Z.html) |
 
 ## DC: dc-audit-selections
 
@@ -428,7 +440,11 @@ https://elections.delaware.gov/elections/post_election_audits.html
 
 Delaware's audit index: each county's phase minutes
 
-Not fetched yet.
+Watched since 2026-12-22T19:06:16Z.
+
+| Changed at (UTC) | sha256 | Copy |
+|---|---|---|
+| 2026-12-22T19:06:16Z | `5fa2b5376eb05000…` | [20261222T190616Z.html](captures/de-post-election-audits/20261222T190616Z.html) |
 
 ## GA: ga-ballot-image-audit
 
@@ -681,7 +697,11 @@ https://sites.bsu.edu/vstop/post-election-audits/audit-reports/
 
 VSTOP's own audit reports page
 
-Not fetched yet.
+Watched since 2026-12-22T19:06:27Z.
+
+| Changed at (UTC) | sha256 | Copy |
+|---|---|---|
+| 2026-12-22T19:06:27Z | `9dde3fd8d741aa0d…` | [20261222T190627Z.html](captures/in-vstop-bsu-reports/20261222T190627Z.html) |
 
 ## IN: in-vstop-rla-reports
 
@@ -782,7 +802,11 @@ https://www.michigan.gov/sos/elections/admin-info
 
 Michigan election administration: audit reports
 
-Not fetched yet.
+Watched since 2026-12-22T19:06:37Z.
+
+| Changed at (UTC) | sha256 | Copy |
+|---|---|---|
+| 2026-12-22T19:06:37Z | `f7f11b213fb447e8…` | [20261222T190637Z.html](captures/mi-election-admin-info/20261222T190637Z.html) |
 
 ## MN: mn-post-election-reviews
 
@@ -918,7 +942,11 @@ https://oklahoma.gov/elections/security-integrity/post-election-audits/post-elec
 
 Oklahoma's 2026 audit reports
 
-Not fetched yet.
+Watched since 2026-12-22T19:06:25Z.
+
+| Changed at (UTC) | sha256 | Copy |
+|---|---|---|
+| 2026-12-22T19:06:25Z | `826aba22b2e78cce…` | [20261222T190625Z.html](captures/ok-2026-audits/20261222T190625Z.html) |
 
 ## OR: or-current-election
 
@@ -1113,7 +1141,7 @@ https://sdsos.gov/elections-voting/election-resources/election-history/2026/
 
 South Dakota's 2026 election history: audit certificates
 
-Not fetched yet.
+Watched since 2026-12-22T19:06:29Z. The site has turned away every automatic fetch (HTTP 403, "Forbidden"), so copies have to be saved by a person in a web browser; see [Pages that turn away automatic capture](access.md).
 
 ## TX: tx-elections-home
 
@@ -1190,7 +1218,11 @@ https://sos.vermont.gov/elections/election-info-resources/elections-results-data
 
 Vermont results and audit comparisons
 
-Not fetched yet.
+Watched since 2026-12-22T19:06:34Z.
+
+| Changed at (UTC) | sha256 | Copy |
+|---|---|---|
+| 2026-12-22T19:06:34Z | `4b77b527a398f1c9…` | [20261222T190634Z.html](captures/vt-results-data/20261222T190634Z.html) |
 
 ## WA: wa-king-observing
 
