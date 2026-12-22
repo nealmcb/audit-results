@@ -557,5 +557,59 @@
   "state": "CA",
   "url": "https://www.sos.ca.gov/elections/post-election-audits/1percent-manual-tally/2026-november-general-election",
   "why": "California's county 1% manual tally reports for the 2026 general (52 of 58 posted Dec 17)"
+ },
+ {
+  "slug": "de-post-election-audits",
+  "state": "DE",
+  "url": "https://elections.delaware.gov/elections/post_election_audits.html",
+  "why": "Delaware's audit index: each county's phase minutes"
+ },
+ {
+  "slug": "ct-sots-press-releases",
+  "state": "CT",
+  "url": "https://portal.ct.gov/sots/press-releases/2026-press-releases",
+  "why": "Secretary of the State releases: audit results, the RLA pilot"
+ },
+ {
+  "slug": "ct-uconn-audit-reports",
+  "state": "CT",
+  "url": "https://voter.engr.uconn.edu/audits-2/",
+  "why": "UConn VoTeR Center's audit analyses"
+ },
+ {
+  "slug": "ok-2026-audits",
+  "state": "OK",
+  "url": "https://oklahoma.gov/elections/security-integrity/post-election-audits/post-election-audit-archives/2026-post-election-audits.html",
+  "why": "Oklahoma's 2026 audit reports"
+ },
+ {
+  "slug": "in-vstop-bsu-reports",
+  "state": "IN",
+  "url": "https://sites.bsu.edu/vstop/post-election-audits/audit-reports/",
+  "why": "VSTOP's own audit reports page"
+ },
+ {
+  "slug": "sd-2026-election-history",
+  "state": "SD",
+  "url": "https://sdsos.gov/elections-voting/election-resources/election-history/2026/",
+  "why": "South Dakota's 2026 election history: audit certificates"
+ },
+ {
+  "slug": "dc-2026-elections",
+  "state": "DC",
+  "url": "https://www.dcboe.org/elections/2026-elections",
+  "why": "DC Board of Elections 2026 page: audit notices, draw and tables"
+ },
+ {
+  "slug": "vt-results-data",
+  "state": "VT",
+  "url": "https://sos.vermont.gov/elections/election-info-resources/elections-results-data",
+  "why": "Vermont results and audit comparisons"
+ },
+ {
+  "slug": "mi-election-admin-info",
+  "state": "MI",
+  "url": "https://www.michigan.gov/sos/elections/admin-info",
+  "why": "Michigan election administration: audit reports"
  }
 ]

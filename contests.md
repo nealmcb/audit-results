@@ -37,9 +37,17 @@ These are the elements of [evidence-based elections](https://www.stat.berkeley.e
 | <a href="#arizona">Arizona</a> | 66 | hand count; hand count (A.R.S. 16-663(B)) |  |  | 2–11 polling places and early-ballot batches; vote centers (of 211); vote centers and early-ballot batches |
 | <a href="#california">California</a> | every contest | hand count (1% manual tally) |  |  |  precincts and batches |
 | <a href="#colorado">Colorado</a> | 52 targeted, plus [863 compared](../colorado-opportunistic/) on the same ballot cards | ballot comparison | 3% | 2.9% | 23–273 ballot cards |
+| <a href="#delaware">Delaware</a> | 3 | hand count (15 Del. C. 5015, Phase 3) |  |  | 1–2 election districts |
+| <a href="#district-of-columbia">District of Columbia</a> | 3 | hand count (manual audit) |  |  | 1–8 precincts |
+| <a href="#florida">Florida</a> | every contest | automated independent audit (Clear Ballot); manual audit (Fla. Stat. 101.591) |  |  | 1–16 precincts |
 | <a href="#georgia">Georgia</a> | 20 | batch comparison | 5% | 4.8% | 7–67 batches |
 | <a href="#idaho">Idaho</a> | 8 | hand count (Idaho Code 34-1203A) |  |  |  precincts |
+| <a href="#indiana">Indiana</a> | 4 | ballot-level risk-limiting audit (VSTOP) | 1% |  | 46–61 ballots |
+| <a href="#iowa">Iowa</a> | 2 | hand count (Iowa Code 50.51) |  |  | 99 precincts |
+| <a href="#kansas">Kansas</a> | 7 | hand count (close-race audit); hand count (post-election audit) |  |  |  precincts |
+| <a href="#kentucky">Kentucky</a> | 1 | hand-to-eye audit (KRS 117.383(8)) |  |  | 1 scanner |
 | <a href="#maryland">Maryland</a> | 1 | batch comparison (Arlo) | 10% | 5.8% | 9 batches |
+| <a href="#michigan">Michigan</a> | 1 | hand count of random batches (statewide audit) |  |  |   |
 | <a href="#minnesota">Minnesota</a> | 10 | hand count |  |  | 6–223 precincts |
 | <a href="#nebraska">Nebraska</a> | 3 | hand count (Mandatory Manual Audit) |  |  |  precincts |
 | <a href="#new-hampshire">New Hampshire</a> | 9 | device audit |  |  | 1 device |
@@ -48,7 +56,9 @@ These are the elements of [evidence-based elections](https://www.stat.berkeley.e
 | <a href="#pennsylvania">Pennsylvania</a> | 1 | batch comparison | 10% | 6.9% | 14 batches |
 | <a href="#rhode-island">Rhode Island</a> | 2 | ballot polling; batch comparison | 9% | 8.7% | 14–900 batches; draws |
 | <a href="#south-carolina">South Carolina</a> | 170 | hand count |  |  | 1–2 early-voting centers; precincts; precincts and early-voting centers; wards |
+| <a href="#tennessee">Tennessee</a> | 1 | re-tabulation on separate equipment (Tenn. Code 2-20-103) |  |  |   |
 | <a href="#texas">Texas</a> | 2 | ballot polling; hand count (sample) | 10% | 0.48% | 1,200 ballots |
+| <a href="#vermont">Vermont</a> | every contest | hand count of all ballots in the towns (17 V.S.A. 2493) |  |  | 7 towns |
 | <a href="#virginia">Virginia</a> | 1 | batch comparison | 10% |  |   |
 | <a href="#washington">Washington</a> | 6 | ballot comparison (Arlo) | 5% |  |   |
 | <a href="#wisconsin">Wisconsin</a> | 5 | voting equipment audit; voting equipment audit (hand count of the selected reporting units) |  |  | 3–375 reporting units; wards |
@@ -294,6 +304,64 @@ the cards drawn, including these 13, is listed with its examined cards and discr
 
 </div>
 
+## Delaware
+
+<div class="table-scroll contests" markdown="1">
+
+| Contest | Where | How chosen | Margin (votes) | Diluted margin | Sample | Outcome |
+|---|---|---|---|---|---|---|
+| U.S. Representative | New Castle County | drawn by the county<sup><a href="#de-1">1</a></sup> | 108,671 |  | 2 election districts | matched (minutes) |
+| Attorney General | Sussex County | drawn by the county<sup><a href="#de-1">1</a></sup> | 103,110 |  | 1 election district<sup><a href="#de-2">2</a></sup> | matched (minutes) |
+| State Treasurer | Kent County | drawn by the county<sup><a href="#de-1">1</a></sup> | 93,967 |  | 1 election district<sup><a href="#de-2">2</a></sup> | matched (minutes) |
+
+</div>
+
+<div class="table-notes">
+<p id="de-1"><sup>1</sup> drawn by the county (statewide office for Phase 3)</p>
+<p id="de-2"><sup>2</sup> election districts</p>
+</div>
+
+Sources: <https://elections.delaware.gov/elections/post_election_audits.html>
+
+## District of Columbia
+
+<div class="table-scroll contests" markdown="1">
+
+| Contest | Where | How chosen | Margin (votes) | Diluted margin | Sample | Outcome |
+|---|---|---|---|---|---|---|
+| Initiative No. 86 | citywide | drawn by lot Oct 9<sup><a href="#dc-1">1</a></sup> |  |  | 8 precincts | within margin<sup><a href="#dc-2">2</a></sup> |
+| State Board of Education, Ward 3 | Ward 3 | drawn by lot Oct 9<sup><a href="#dc-1">1</a></sup> |  |  | 1 precinct<sup><a href="#dc-3">3</a></sup> | within margin<sup><a href="#dc-2">2</a></sup> |
+| State Board of Education, Ward 6 | Ward 6 | drawn by lot Oct 9<sup><a href="#dc-1">1</a></sup> |  |  | 1 precinct<sup><a href="#dc-3">3</a></sup> | within margin<sup><a href="#dc-2">2</a></sup> |
+
+</div>
+
+<div class="table-notes">
+<p id="dc-1"><sup>1</sup> drawn by lot Oct 9 (public, Zoom)</p>
+<p id="dc-2"><sup>2</sup> machine and hand counts within 3 votes for every choice</p>
+<p id="dc-3"><sup>3</sup> precincts</p>
+</div>
+
+Sources: <https://www.dcboe.org/getContentAsset/a1eb09f0-c0e0-409e-a8c8-b8cc4d30047d/5ebbd046-860b-4ee1-81c8-43d0e3bc446e/Public-Tables-Manual-Audit-GE-2026.pdf?language=en>
+
+## Florida
+
+<div class="table-scroll contests" markdown="1">
+
+| Contest | Where | How chosen | Margin (votes) | Diluted margin | Sample | Outcome |
+|---|---|---|---|---|---|---|
+| every contest<sup><a href="#fl-1">1</a></sup> | Jefferson County | all ballots |  |  | 16 precincts | 3 vote differences in 299,580 ovals |
+| Tourist Development Tax | Collier County | random draw<sup><a href="#fl-3">3</a></sup> |  |  | 1 precinct<sup><a href="#fl-2">2</a></sup> | not found |
+
+</div>
+
+<div class="table-notes">
+<p id="fl-1"><sup>1</sup> every contest (automated independent audit of 100% of ballots)</p>
+<p id="fl-2"><sup>2</sup> precincts</p>
+<p id="fl-3"><sup>3</sup> random draw (Nov 13)</p>
+</div>
+
+Sources: <https://jefferson-soe.s3.amazonaws.com/uploads/2026/11/18085453/Post-Election-Automated-Audit-2026-General-Election.pdf>, <https://www.wgcu.org/elections/2026-11-17/supervisor-of-elections-in-southwest-florida-counties-certify-general-election-results-and-complete-post-election-audits>
+
 ## Georgia
 
 <div class="table-scroll contests" markdown="1">
@@ -350,6 +418,77 @@ Sources: <https://mcusercontent.com/bb95d9c7cf4b94c9f44421f7c/files/>
 
 Sources: <https://archive.voteidaho.gov/results/2026/general/audit_report_2026_general.pdf>
 
+## Indiana
+
+<div class="table-scroll contests" markdown="1">
+
+| Contest | Where | How chosen | Margin (votes) | Diluted margin | Sample | Outcome |
+|---|---|---|---|---|---|---|
+| Secretary of State | Monroe County | VSTOP voluntary audit |  |  | 61 ballots | passed |
+| U.S. Representative District 9 | Monroe County | VSTOP voluntary audit |  |  | 61 ballots | passed |
+| Circuit Court Clerk | Monroe County | VSTOP voluntary audit |  |  | 61 ballots | passed |
+| three contests (not named in our source) | Lawrence County | VSTOP voluntary audit |  |  | 46 ballots | 100% match |
+
+</div>
+
+Sources: <https://bsquarebulletin.com/monroe-countys-election-results-pass-audit-61-ballots-a-10-sided-die-16-years-of-advocacy/>, <https://www.wbiw.com/2026/12/03/lawrence-county-completes-2026-general-election-post-election-audit-with-100-match-rate/>
+
+## Iowa
+
+<div class="table-scroll contests" markdown="1">
+
+| Contest | Where | How chosen | Margin (votes) | Diluted margin | Sample | Outcome |
+|---|---|---|---|---|---|---|
+| U.S. Senator | each county (one precinct) | designated by the Secretary of State; precincts drawn Nov 4 |  |  | 99 precincts | matched<sup><a href="#ia-1">1</a></sup> |
+| Treasurer of State | each county (one precinct) | designated by the Secretary of State; precincts drawn Nov 4 |  |  | 99 precincts | matched<sup><a href="#ia-1">1</a></sup> |
+
+</div>
+
+<div class="table-notes">
+<p id="ia-1"><sup>1</sup> matched in the counties reporting (Cass, Montgomery, Winnebago); statewide results not found</p>
+</div>
+
+Sources: <https://lucascounty.iowa.gov/files/auditor/post_election_audit_general_election_2026_69521.pdf>
+
+## Kansas
+
+<div class="table-scroll contests" markdown="1">
+
+| Contest | Where | How chosen | Margin (votes) | Diluted margin | Sample | Outcome |
+|---|---|---|---|---|---|---|
+| Governor | statewide (close-race audit, 10% of precincts) | close race<sup><a href="#ks-1">1</a></sup> | 11,142 |  | precincts | reported complete Nov 17<sup><a href="#ks-2">2</a></sup> |
+| Secretary of State | statewide (close-race audit, 10% of precincts) | close race<sup><a href="#ks-1">1</a></sup> | 5,649 |  | precincts | reported complete Nov 17<sup><a href="#ks-2">2</a></sup> |
+| Attorney General | statewide (close-race audit, 10% of precincts) | close race<sup><a href="#ks-1">1</a></sup> | 16,940 |  | precincts | reported complete Nov 17<sup><a href="#ks-2">2</a></sup> |
+| State Representative, District 27 | House District 27 | close race<sup><a href="#ks-1">1</a></sup> | 84 |  | precincts | reported complete Nov 17<sup><a href="#ks-2">2</a></sup> |
+| State Representative, District 40 | House District 40 | close race<sup><a href="#ks-1">1</a></sup> | 70 |  | precincts | reported complete Nov 17<sup><a href="#ks-2">2</a></sup> |
+| State Representative, District 117 | House District 117 | close race<sup><a href="#ks-1">1</a></sup> | 174 |  | precincts | reported complete Nov 17<sup><a href="#ks-2">2</a></sup> |
+| constitutional amendment, plus one federal, one legislative and one county contest per county | each county (1% of precincts) | drawn publicly by the Secretary of State Nov 4 |  |  | precincts | reported complete Nov 17<sup><a href="#ks-2">2</a></sup> |
+
+</div>
+
+<div class="table-notes">
+<p id="ks-1"><sup>1</sup> close race (Secretary of State)</p>
+<p id="ks-2"><sup>2</sup> reported complete Nov 17; results not published</p>
+</div>
+
+Sources: <https://kssos.org/elections/26elec/2026-General-Election-Official-Vote-Totals.pdf>, <https://kssos.org/elections/post-election-audit.html>
+
+## Kentucky
+
+<div class="table-scroll contests" markdown="1">
+
+| Contest | Where | How chosen | Margin (votes) | Diluted margin | Sample | Outcome |
+|---|---|---|---|---|---|---|
+| 5th Magisterial District (uncontested) | Clark County | random<sup><a href="#ky-1">1</a></sup> |  |  | 1 scanner | matched (1,578 votes) |
+
+</div>
+
+<div class="table-notes">
+<p id="ky-1"><sup>1</sup> random (Secretary of State)</p>
+</div>
+
+Sources: <https://winchestersun.com/2026/11/13/hand-to-eye-audit-helps-ensure-election-accuracy/>
+
 ## Maryland
 
 <div class="table-scroll contests" markdown="1">
@@ -365,6 +504,18 @@ Sources: <https://archive.voteidaho.gov/results/2026/general/audit_report_2026_g
 </div>
 
 Sources: <https://elections.maryland.gov/voting_system/documents/gp26%20reports/2026-Gubernatorial-General-Election-Audit_Report.pdf>
+
+## Michigan
+
+<div class="table-scroll contests" markdown="1">
+
+| Contest | Where | How chosen | Margin (votes) | Diluted margin | Sample | Outcome |
+|---|---|---|---|---|---|---|
+| U.S. Senator | statewide | selected for the statewide audit |  |  |  | pending (seed rolled Dec 2) |
+
+</div>
+
+Sources: <https://www.yahoo.com/news/politics/articles/audit-michigan-u-senate-race-213252007.html>
 
 ## Minnesota
 
@@ -710,6 +861,22 @@ Sources: <https://elections.ri.gov/elections/risk-limiting-audit-center>, <https
 
 Sources: <https://scvotes.gov/wp-content/uploads/2026/11/EVCsPctsContests-1.pdf>
 
+## Tennessee
+
+<div class="table-scroll contests" markdown="1">
+
+| Contest | Where | How chosen | Margin (votes) | Diluted margin | Sample | Outcome |
+|---|---|---|---|---|---|---|
+| Governor | Williamson County | top contest<sup><a href="#tn-1">1</a></sup> |  |  |  (3,168 ballots) | no variance |
+
+</div>
+
+<div class="table-notes">
+<p id="tn-1"><sup>1</sup> top contest (by statute)</p>
+</div>
+
+Sources: <https://www.williamsoncounty-tn.gov/DocumentCenter/View/29776/TabulationAuditDocsNov2026>
+
 ## Texas
 
 <div class="table-scroll contests" markdown="1">
@@ -727,6 +894,23 @@ Sources: <https://scvotes.gov/wp-content/uploads/2026/11/EVCsPctsContests-1.pdf>
 </div>
 
 Sources: <https://content.govdelivery.com/attachments/TXSOS/2026/11/20/file_attachments/3866638/audit-report-Texas-November-3-2026-General-Election-2026-11-20T1544Z.xlsx>, <https://www.sos.state.tx.us/about/newsreleases/2026/111626.shtml>
+
+## Vermont
+
+<div class="table-scroll contests" markdown="1">
+
+| Contest | Where | How chosen | Margin (votes) | Diluted margin | Sample | Outcome |
+|---|---|---|---|---|---|---|
+| every contest on the ballot in the towns audited | 7 towns (Jericho, Johnson, Milton, Rochester, Tinmouth, Waterford, Weathersfield) | towns selected by the Secretary of State<sup><a href="#vt-1">1</a></sup> |  |  | 7 towns | mostly write-in differences<sup><a href="#vt-2">2</a></sup> |
+
+</div>
+
+<div class="table-notes">
+<p id="vt-1"><sup>1</sup> towns selected by the Secretary of State (method not published)</p>
+<p id="vt-2"><sup>2</sup> mostly write-in differences; larger unexplained ones in Weathersfield, Waterford and Rochester</p>
+</div>
+
+Sources: <https://sos.vermont.gov/elections/election-info-resources/elections-results-data>
 
 ## Virginia
 

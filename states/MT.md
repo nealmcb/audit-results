@@ -8,6 +8,17 @@ title: Montana
 
 [← All states](index.md) · [Calendar](../calendar.md) · [Captures](../captures.md)
 
+## The 2026 post-election audit
+
+Montana's audit ([MCA 13-17-501 to -509](https://archive.legmt.gov/bills/MCA/title_0130/chapter_0170/part_0050/sections_index.html))
+hand-counts randomly selected contests in randomly selected precincts. The State Board of Canvassers
+rolled dice for the selection on November 10, 2026, in the Supreme Court chambers
+([Secretary of State's release, reprinted](https://www.phillipscountynews.com/story/2026/11/25/news/secretary-christi-jacobsen-state-board-of-canvassers-selects-races-precincts-for-2026-general-election-post-election-audit/18934.html));
+county canvasses were due by November 17 and the state canvass was November 30.
+
+The Secretary of State's site turns away automated fetches, so we haven't read the selection list
+or any results there; a browser capture of the release and its linked list is wanted.
+
 ## 2026 audit dates
 
 ### Main audit period (Nov 10–24)
@@ -30,6 +41,7 @@ _Not yet confirmed by an official source:_
 
 The data and documents behind this page, in the site's public repository:
 
+- The text above: [`state-notes/MT.md`](https://github.com/nealmcb/audit-results/blob/main/state-notes/MT.md) ([history](https://github.com/nealmcb/audit-results/commits/main/state-notes/MT.md)), the hand-written note this page is built from
 - Captures of https://sosmt.gov/elections/: [`captures/mt-elections/`](https://github.com/nealmcb/audit-results/tree/main/captures/mt-elections/) ([history](https://github.com/nealmcb/audit-results/commits/main/captures/mt-elections)), dated copies, one per change
 - Dates: [`calendar-source.md`](https://github.com/nealmcb/audit-results/blob/main/calendar-source.md) ([history](https://github.com/nealmcb/audit-results/commits/main/calendar-source.md)), the calendar's master table (this state's rows)
 - Audited contests: [`data/audited-contests.csv`](https://github.com/nealmcb/audit-results/blob/main/data/audited-contests.csv) ([history](https://github.com/nealmcb/audit-results/commits/main/data/audited-contests.csv)), every audited contest (this state's rows)

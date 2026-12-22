@@ -386,6 +386,30 @@ Watched since 2026-11-16T16:41:01Z.
 |---|---|---|
 | 2026-11-16T16:41:01Z | `773713f555ed98c8…` | [20261116T164101Z.csv](captures/co-rla-2026-general-upload-hashes/20261116T164101Z.csv) |
 
+## CT: ct-sots-press-releases
+
+https://portal.ct.gov/sots/press-releases/2026-press-releases
+
+Secretary of the State releases: audit results, the RLA pilot
+
+Not fetched yet.
+
+## CT: ct-uconn-audit-reports
+
+https://voter.engr.uconn.edu/audits-2/
+
+UConn VoTeR Center's audit analyses
+
+Not fetched yet.
+
+## DC: dc-2026-elections
+
+https://www.dcboe.org/elections/2026-elections
+
+DC Board of Elections 2026 page: audit notices, draw and tables
+
+Not fetched yet.
+
 ## DC: dc-audit-selections
 
 https://www.dcboe.org/getContentAsset/13a662ac-2a85-4d4a-9540-2de88e176abc/5ebbd046-860b-4ee1-81c8-43d0e3bc446e/GE2026_Election-Audit-selections_10022026_FINAL.pdf?language=en
@@ -397,6 +421,14 @@ Watched since 2026-11-10T15:17:44Z.
 | Changed at (UTC) | sha256 | Copy |
 |---|---|---|
 | 2026-11-10T15:17:44Z | `5afe172df10a2dad…` | [20261110T151744Z.pdf](captures/dc-audit-selections/20261110T151744Z.pdf) |
+
+## DE: de-post-election-audits
+
+https://elections.delaware.gov/elections/post_election_audits.html
+
+Delaware's audit index: each county's phase minutes
+
+Not fetched yet.
 
 ## GA: ga-ballot-image-audit
 
@@ -643,6 +675,14 @@ Watched since 2026-12-22T18:05:36Z.
 |---|---|---|
 | 2026-12-22T18:05:36Z | `3328b09c0ae7c778…` | [20261222T180536Z.html](captures/id-election-audits/20261222T180536Z.html) |
 
+## IN: in-vstop-bsu-reports
+
+https://sites.bsu.edu/vstop/post-election-audits/audit-reports/
+
+VSTOP's own audit reports page
+
+Not fetched yet.
+
 ## IN: in-vstop-rla-reports
 
 https://www.in.gov/sos/elections/vstop/vstop-post-election-risk-limiting-audit-reports/
@@ -735,6 +775,14 @@ Watched since 2026-11-10T15:19:26Z.
 | 2026-11-30T20:26:44Z | `e0606d8e7e95b92d…` | [20261130T202644Z.html](captures/md-rla-page/20261130T202644Z.html) |
 | 2026-12-04T00:20:13Z | `0df03a4ef11e4d61…` | [20261204T002013Z.html](captures/md-rla-page/20261204T002013Z.html) |
 | 2026-12-15T21:50:30Z | `35031c52c0810fcd…` | [20261215T215030Z.html](captures/md-rla-page/20261215T215030Z.html) |
+
+## MI: mi-election-admin-info
+
+https://www.michigan.gov/sos/elections/admin-info
+
+Michigan election administration: audit reports
+
+Not fetched yet.
 
 ## MN: mn-post-election-reviews
 
@@ -863,6 +911,14 @@ https://www.nvsos.gov/elections/election-information/2026-election-information
 2026 election information page, which links each election's RLA certificate (the old RLA page is gone)
 
 Watched since 2026-11-10T15:17:17Z. The site has turned away every automatic fetch (HTTP 200 or a "verify you are human" page instead of the content), so copies have to be saved by a person in a web browser; see [Pages that turn away automatic capture](access.md).
+
+## OK: ok-2026-audits
+
+https://oklahoma.gov/elections/security-integrity/post-election-audits/post-election-audit-archives/2026-post-election-audits.html
+
+Oklahoma's 2026 audit reports
+
+Not fetched yet.
 
 ## OR: or-current-election
 
@@ -1051,6 +1107,14 @@ Watched since 2026-11-10T15:17:31Z.
 | 2026-11-12T08:07:31Z | `37223284f7181fcc…` | [20261112T080731Z.html](captures/sc-hand-count-audit-2026/20261112T080731Z.html) |
 | 2026-11-12T22:48:41Z | `37223284f7181fcc…` | [20261112T224841Z.html](captures/sc-hand-count-audit-2026/20261112T224841Z.html) |
 
+## SD: sd-2026-election-history
+
+https://sdsos.gov/elections-voting/election-resources/election-history/2026/
+
+South Dakota's 2026 election history: audit certificates
+
+Not fetched yet.
+
 ## TX: tx-elections-home
 
 https://www.sos.texas.gov/elections/
@@ -1119,6 +1183,14 @@ Watched since 2026-11-10T15:17:14Z.
 | 2026-11-10T15:17:14Z | `38bd7f3df669f778…` | [20261110T151714Z.html](captures/va-rla/20261110T151714Z.html) |
 | 2026-11-13T05:25:55Z | `38bd7f3df669f778…` | [20261113T052555Z.html](captures/va-rla/20261113T052555Z.html) |
 | 2026-11-17T06:37:29Z | `34a154cfeea0bc44…` | [20261117T063729Z.html](captures/va-rla/20261117T063729Z.html) |
+
+## VT: vt-results-data
+
+https://sos.vermont.gov/elections/election-info-resources/elections-results-data
+
+Vermont results and audit comparisons
+
+Not fetched yet.
 
 ## WA: wa-king-observing
 

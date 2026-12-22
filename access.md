@@ -16,7 +16,7 @@ This site keeps timestamped copies of the official pages where states and counti
 
 ## What we have found
 
-Of the 84 pages we watch, **18 have turned the capture script away** at least once, and **7 turn it away every time**. Counting pages we tried during searches, sites in 14 states have done so: AZ, CA, CO, FL, GA, MD, MN, MT, NV, OH, OR, RI, TX, WI. Of the watched pages, Cloudflare answers for 8, Imperva answers for 1, Sucuri answers for 1, and for 8 we could not tell which service.
+Of the 93 pages we watch, **18 have turned the capture script away** at least once, and **7 turn it away every time**. Counting pages we tried during searches, sites in 14 states have done so: AZ, CA, CO, FL, GA, MD, MN, MT, NV, OH, OR, RI, TX, WI. Of the watched pages, Cloudflare answers for 8, Imperva answers for 1, Sucuri answers for 1, and for 8 we could not tell which service.
 
 Instead of the page, the site sends one of two things:
 
