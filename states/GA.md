@@ -155,6 +155,7 @@ _Not yet confirmed by an official source:_
 - <https://www.cobbcounty.gov/news/cobb-county-post-election-audits-verify-november-3-election-results> (Cobb County release: RLA and ballot image audit results; fetched regularly; 1 saved copy)
 - <https://www.crawfordcountyga.org/notice-risk-limiting-audit-results/> (Crawford County notice: RLAs complete Nov 19; fetched regularly; 4 saved copies)
 - <https://sos.ga.gov/news/historic-number-risk-limiting-audits-confirm-election-outcomes> (SOS release: RLAs confirm outcomes; [turns away automatic capture](../access.md); 0 saved copies)
+- <https://sos.ga.gov/page/ballot-image-audit> (Georgia's ballot image audit page (refuses scripts); not fetched yet; 0 saved copies)
 
 ## In the news
 

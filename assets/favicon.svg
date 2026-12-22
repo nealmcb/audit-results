@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <title>Audit Results</title>
+  <line x1="36" y1="46" x2="50" y2="60" stroke="#0072B2" stroke-width="8" stroke-linecap="round"/>
+  <circle cx="24" cy="34" r="17" fill="#56B4E9" fill-opacity="0.18" stroke="#0072B2" stroke-width="5"/>
+  <path d="M12 32 l10 10 l32 -36" fill="none" stroke="#E69F00" stroke-width="7.5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

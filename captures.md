@@ -390,6 +390,14 @@ Watched since 2026-11-10T15:17:44Z.
 |---|---|---|
 | 2026-11-10T15:17:44Z | `5afe172df10a2dad…` | [20261110T151744Z.pdf](captures/dc-audit-selections/20261110T151744Z.pdf) |
 
+## GA: ga-ballot-image-audit
+
+https://sos.ga.gov/page/ballot-image-audit
+
+Georgia's ballot image audit page (refuses scripts)
+
+Not fetched yet.
+
 ## GA: ga-clayton-rla-notice
 
 https://www.claytoncountyga.gov/news/risk-limiting-audit-november-3-2026-general-election/
@@ -615,6 +623,22 @@ SOS release: RLAs confirm outcomes
 
 Watched since 2026-11-20T02:47:56Z. The site has turned away every automatic fetch (HTTP 403, "Forbidden", curl: (6) Could not resolve host: sos.ga.gov), so copies have to be saved by a person in a web browser; see [Pages that turn away automatic capture](access.md).
 
+## ID: id-election-audits
+
+https://voteidaho.gov/election-results/election-audits/
+
+Idaho's audit reports (2026 general report posted by Nov 30)
+
+Not fetched yet.
+
+## IN: in-vstop-rla-reports
+
+https://www.in.gov/sos/elections/vstop/vstop-post-election-risk-limiting-audit-reports/
+
+Indiana VSTOP post-election audit reports (2026 primary posted; general to come)
+
+Not fetched yet.
+
 ## KS: ks-audit-dates-xlsx
 
 https://kssos.org/elections/26elec/2026-General-Election-Post-Election-Audit-Dates.xlsx
@@ -737,6 +761,14 @@ Watched since 2026-11-10T15:17:26Z.
 | 2026-11-23T19:45:03Z | `12282c0160a8a836…` | [20261123T194503Z.html](captures/nc-election-results-releases/20261123T194503Z.html) |
 | 2026-11-30T20:26:16Z | `d53f8e37e8cfb988…` | [20261130T202616Z.html](captures/nc-election-results-releases/20261130T202616Z.html) |
 
+## NC: nc-post-election-audits
+
+https://www.ncsbe.gov/about-elections/election-security/post-election-procedures-and-audits
+
+NC State Board's post-election procedures and audits page
+
+Not fetched yet.
+
 ## ND: nd-post-election-audits
 
 https://www.sos.nd.gov/elections/election-security/post-election-audits
@@ -755,13 +787,29 @@ https://sos.nebraska.gov/elections
 
 2026 election documents, including the canvass book
 
-Not fetched yet.
+Watched since 2026-12-22T17:35:29Z.
+
+| Changed at (UTC) | sha256 | Copy |
+|---|---|---|
+| 2026-12-22T17:35:29Z | `ba2693ae2aa8baed…` | [20261222T173529Z.html](captures/ne-sos-elections/20261222T173529Z.html) |
 
 ## NE: ne-sos-news-releases
 
 https://sos.nebraska.gov/news-releases
 
 Secretary of State news releases: the statewide manual audit results (2022's came Dec 14)
+
+Watched since 2026-12-22T17:35:26Z.
+
+| Changed at (UTC) | sha256 | Copy |
+|---|---|---|
+| 2026-12-22T17:35:26Z | `605e9b34519fc258…` | [20261222T173526Z.html](captures/ne-sos-news-releases/20261222T173526Z.html) |
+
+## NM: nm-election-audits
+
+https://www.sos.nm.gov/voting-and-elections/election-audits/
+
+New Mexico's election audits page
 
 Not fetched yet.
 

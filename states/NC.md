@@ -45,6 +45,7 @@ and 7 votes were blamed on distractions during the hand count. See
 ## Watched pages
 
 - <https://www.ncsbe.gov/press-release-terms/election-results> (Nov 4 sample selection release; fetched regularly; 6 saved copies)
+- <https://www.ncsbe.gov/about-elections/election-security/post-election-procedures-and-audits> (NC State Board's post-election procedures and audits page; not fetched yet; 0 saved copies)
 
 ## In the news
 

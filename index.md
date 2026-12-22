@@ -5,7 +5,7 @@ title: Audit Results 2026
 
 # Post-election audits of the November 3, 2026 general election
 
-**A provisional proposal, started 2026-11-10.** Many dates are computed from statute and not
+**An AI-assisted site, started 2026-11-10.** Many dates are computed from statute and not
 yet confirmed, and errors are likely. See the
 [README](https://github.com/nealmcb/audit-results#readme) for what this is, who it is for and
 how to help.

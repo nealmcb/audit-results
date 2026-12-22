@@ -35,8 +35,9 @@ These are the elements of [evidence-based elections](https://www.stat.berkeley.e
 | State | Contests | Method | Risk limit | Highest measured risk | Sample per contest |
 |---|---|---|---|---|---|
 | <a href="#arizona">Arizona</a> | 66 | hand count; hand count (A.R.S. 16-663(B)) |  |  | 2–11 polling places and early-ballot batches; vote centers (of 211); vote centers and early-ballot batches |
-| <a href="#colorado">Colorado</a> | 52 | ballot comparison | 3% | 2.9% | 23–273 ballot cards |
+| <a href="#colorado">Colorado</a> | 52 targeted, plus [863 compared](../colorado-opportunistic/) on the same ballot cards | ballot comparison | 3% | 2.9% | 23–273 ballot cards |
 | <a href="#georgia">Georgia</a> | 20 | batch comparison | 5% | 4.8% | 7–67 batches |
+| <a href="#idaho">Idaho</a> | 8 | hand count (Idaho Code 34-1203A) |  |  |  precincts |
 | <a href="#maryland">Maryland</a> | 1 | batch comparison (Arlo) | 10% | 5.8% | 9 batches |
 | <a href="#minnesota">Minnesota</a> | 10 | hand count |  |  | 6–223 precincts |
 | <a href="#nebraska">Nebraska</a> | 3 | hand count (Mandatory Manual Audit) |  |  |  precincts |
@@ -304,6 +305,31 @@ the cards drawn, including these 13, is listed with its examined cards and discr
 </div>
 
 Sources: <https://mcusercontent.com/bb95d9c7cf4b94c9f44421f7c/files/>
+
+## Idaho
+
+<div class="table-scroll contests" markdown="1">
+
+| Contest | Where | How chosen | Margin (votes) | Diluted margin | Sample | Outcome |
+|---|---|---|---|---|---|---|
+| Attorney General | Adams County | county drawn by the State Board of Canvassers (Nov 13); contest chosen by the Secretary of State |  |  | precincts (2,221 ballots) | matched<sup><a href="#id-1">1</a></sup> |
+| Attorney General | Bannock County | county drawn by the State Board of Canvassers (Nov 13); contest chosen by the Secretary of State |  |  | precincts (2,683 ballots) | 4 ballots short<sup><a href="#id-2">2</a></sup> |
+| Advisory Question HB932 | Benewah County | county drawn by the State Board of Canvassers (Nov 13); contest chosen by the Secretary of State |  |  | precincts (2,134 ballots) | 36 ballots short of the canvass in a hand-counted county<sup><a href="#id-3">3</a></sup> |
+| Attorney General | Caribou County | county drawn by the State Board of Canvassers (Nov 13); contest chosen by the Secretary of State |  |  | precincts (2,441 ballots) | one mark read as a vote rather than an overvote |
+| Attorney General | Gem County | county drawn by the State Board of Canvassers (Nov 13); contest chosen by the Secretary of State |  |  | precincts (3,249 ballots) | one-vote difference |
+| State Senate Legislative District 6 | Latah County | county drawn by the State Board of Canvassers (Nov 13); contest chosen by the Secretary of State |  |  | precincts (2,437 ballots) | 4 party-name marks read as votes |
+| U.S. Representative District 2 | Oneida County | county drawn by the State Board of Canvassers (Nov 13); contest chosen by the Secretary of State |  |  | precincts (1,685 ballots) | voter history one lower than ballots |
+| Advisory Question HB932 | Washington County | county drawn by the State Board of Canvassers (Nov 13); contest chosen by the Secretary of State |  |  | precincts (2,183 ballots) | no differences |
+
+</div>
+
+<div class="table-notes">
+<p id="id-1"><sup>1</sup> hand count matched after 11 party-name marks were read as votes (7 Labrador, 4 Hickman); voter history one higher (empty absentee envelope)</p>
+<p id="id-2"><sup>2</sup> 4 ballots short: write-in ballots stored apart from their precincts and batches</p>
+<p id="id-3"><sup>3</sup> 36 ballots short of the canvass in a hand-counted county (multi-sheet ballots, undervote logging)</p>
+</div>
+
+Sources: <https://archive.voteidaho.gov/results/2026/general/audit_report_2026_general.pdf>
 
 ## Maryland
 

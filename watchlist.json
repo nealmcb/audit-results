@@ -521,5 +521,35 @@
   "state": "NE",
   "url": "https://sos.nebraska.gov/elections",
   "why": "2026 election documents, including the canvass book"
+ },
+ {
+  "slug": "id-election-audits",
+  "state": "ID",
+  "url": "https://voteidaho.gov/election-results/election-audits/",
+  "why": "Idaho's audit reports (2026 general report posted by Nov 30)"
+ },
+ {
+  "slug": "in-vstop-rla-reports",
+  "state": "IN",
+  "url": "https://www.in.gov/sos/elections/vstop/vstop-post-election-risk-limiting-audit-reports/",
+  "why": "Indiana VSTOP post-election audit reports (2026 primary posted; general to come)"
+ },
+ {
+  "slug": "nc-post-election-audits",
+  "state": "NC",
+  "url": "https://www.ncsbe.gov/about-elections/election-security/post-election-procedures-and-audits",
+  "why": "NC State Board's post-election procedures and audits page"
+ },
+ {
+  "slug": "nm-election-audits",
+  "state": "NM",
+  "url": "https://www.sos.nm.gov/voting-and-elections/election-audits/",
+  "why": "New Mexico's election audits page"
+ },
+ {
+  "slug": "ga-ballot-image-audit",
+  "state": "GA",
+  "url": "https://sos.ga.gov/page/ballot-image-audit",
+  "why": "Georgia's ballot image audit page (refuses scripts)"
  }
 ]

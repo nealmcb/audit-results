@@ -630,7 +630,14 @@ def contests_md(rows):
         link = f'<a href="#{name.lower().replace(" ", "-")}">{name}</a>'
         risks = [float(r["measured_risk"]) for r in rr if r.get("measured_risk")]
         top = risk_pct(max(risks)) if risks else ""
-        lines.append(f"| {link} | {len(rr)} | {methods} | {limits} | {top} | {span} {units} |")
+        count = str(len(rr))
+        if st == "CO":  # every contest on the sampled cards is compared, not just the targets
+            opp = ROOT / "data" / "co-2026-opportunistic-contests.csv"
+            if opp.exists():
+                n = sum(1 for r in csv.DictReader(open(opp)) if r.get("coverage") == "compared")
+                count += (f" targeted, plus [{n:,} compared](../colorado-opportunistic/) on the same "
+                          f"ballot cards")
+        lines.append(f"| {link} | {count} | {methods} | {limits} | {top} | {span} {units} |")
     out += table_block(lines, cls="summary")
     for st, rr in by.items():
         risky = any(r.get("measured_risk") for r in rr)

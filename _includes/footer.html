@@ -1,7 +1,7 @@
 <footer class="site-footer">
   <div class="wrapper">
     {%- assign rev = site.github.build_revision | default: "" %}
-    <p>A provisional proposal; errors are likely. Version {{ site.data.version.version | default: site.version }},
+    <p>AI-assisted site: errors are likely. Version {{ site.data.version.version | default: site.version }},
       built {{ site.time | date: "%Y-%m-%d %H:%M UTC" }} from
       {% if rev != "" -%}
       <a href="https://github.com/nealmcb/audit-results/commit/{{ rev }}">commit <code>{{ rev | slice: 0, 7 }}</code> on GitHub</a>.

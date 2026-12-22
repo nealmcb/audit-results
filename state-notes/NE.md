@@ -36,8 +36,8 @@ no write-ins.
 
 | Election | Precincts hand-counted | Ballots | Differences found | Source |
 |---|---|---|---|---|
-| 2020 general | One per county, per the instructions; 27 county reports collected | | | [VoteWell.net archive](http://votewell.net/ne2020g.zip) |
-| 2020 primary | 20 county reports collected | | | [VoteWell.net archive](http://votewell.net/ne2020p.zip) |
+| 2020 general | 29 precincts in the 26 counties whose reports were collected (the instructions asked for one per county) | 19,583 | Vote differences on 10 of 29 forms; the largest, in Sarpy County precinct 26, traced to 10 ballots counted twice on election night | [VoteWell.net archive](http://votewell.net/ne2020g.zip) |
+| 2020 primary | 27 precincts in the 20 counties whose reports were collected | 8,685 | Vote differences on 8 of 27 forms | [VoteWell.net archive](http://votewell.net/ne2020p.zip) |
 | 2022 general | 132, in all 93 counties | 48,292 | 11 (5 of them light marks) | [Secretary of State, Dec 14, 2022](https://sos.nebraska.gov/sites/default/files/doc/news-releases/Media%20Release%20Nebraska%27s%202022%20General%20Election%20Recap.pdf) |
 | 2024 general | 133 | 69,764 | 7 | [Nebraska Public Media, Dec 2, 2024](https://nebraskapublicmedia.org/en/news/news-articles/nebraska-board-of-canvassers-certifies-election-results/) |
 
