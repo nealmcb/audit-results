@@ -66,11 +66,14 @@ of the recount counted by hand from 5% to 10% of the votes
 
 ### The Secretary of State's investigation
 
-On December 16 Secretary of State Frank LaRose released a 15-page
-[report of investigation](../../evidence/OH/oh-sos-lucas-investigation-2026-12-16.pdf) into the
-Lucas County board and, in a [letter](../../evidence/OH/oh-sos-larose-letter-lucas-2026-12-16.pdf)
-the same day, asked every board member to resign by 5 p.m. on December 18 or be removed under
-[R.C. 3501.16](https://codes.ohio.gov/ohio-revised-code/section-3501.16). The director and deputy
+On December 16 Secretary of State Frank LaRose released a 15-page [report of
+investigation](https://www.documentcloud.org/documents/28999038-report-on-lucas-county-board-of-elections-121526/)
+into the Lucas County board and, in a
+[letter](https://www.documentcloud.org/documents/28999577-sos-letter-to-lucas-county-boe-121626/)
+the same day, asked every board member to resign by 5 p.m. on December 18 or be removed under [R.C.
+3501.16](https://codes.ohio.gov/ohio-revised-code/section-3501.16). Both were posted on
+DocumentCloud by 13abc, not on the Secretary of State's website; copies are in the [evidence
+folder](https://github.com/nealmcb/audit-results/tree/main/evidence/OH). The director and deputy
 director had already resigned. LaRose removed one member, Kurt Young, on December 17 after he
 refused to resign; the other three resigned on December 18, one of them under protest. LaRose has
 asked both county parties to recommend new members, to be seated January 4, 2027

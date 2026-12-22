@@ -22,6 +22,6 @@ title: Wisconsin
 
 ## Watched pages
 
-- <https://elections.wi.gov/2026-audit> (WEC 2026 post-election voting equipment audit: selection list, then results (node/11791 was the 2024 notice); fetched regularly; 2 saved copies)
+- <https://elections.wi.gov/2026-audit> (WEC 2026 post-election voting equipment audit: selection list, then results (node/11791 was the 2024 notice); [turns away automatic capture](../access.md); 2 saved copies)
 - <https://www.cityofmadison.com/city-hall/committees/meeting-schedule/documents/agendas/Public%20Notice_1.pdf> (City of Madison voting equipment audit notice, Nov 20; fetched regularly; 1 saved copy)
 

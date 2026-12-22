@@ -10,7 +10,7 @@ title: States
 |---|---|---|
 | [Alabama](AL.md) | 3 | 0 |
 | [Alaska](AK.md) | 2 | 0 |
-| [Arizona](AZ.md) | 6 | 1 |
+| [Arizona](AZ.md) | 8 | 1 |
 | [Arkansas](AR.md) | 1 | 0 |
 | [California](CA.md) | 2 | 1 |
 | [Colorado](CO.md) | 15 | 28 |

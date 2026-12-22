@@ -32,7 +32,7 @@ margin, so no count was expanded.
 | [Navajo](../evidence/AZ/2026_General_HandCount_Navajo.pdf) | Teesto (314) and Timber Mesa Fire (234); early batches 73 and 114 (100 each) | U.S. Rep. CD2, State Senator LD7, State Rep. LD6, State Treasurer, Prop 144 | Vote centers "matched the tabulated results after justification of one ballot that was electronic adjudicated"; early ballots "no discrepancies" |
 | [Pima](../evidence/AZ/2026_General_HandCount_Pima.pdf) | 3 of 126 vote centers; 14 early batches of 250 (drawn by the Democratic, Green and Republican parties) | Governor, Prop 318, U.S. Rep., State Rep. | One-vote differences in three races (0.03%): "within the variance as defined by the Arizona Secretary of State" |
 | [Pinal](../evidence/AZ/2026_General_HandCount_Pinal.pdf) | 3 precincts; 14 early batches, 1,372 ballots | U.S. Rep., Prop 319, Superintendent of Public Instruction, State Rep. | "no discrepancies between the machine count and the hand count" |
-| [Santa Cruz](../evidence/AZ/2026_General_HandCount_Santa_Cruz.pdf) | Vote centers 8 Rio Rico Fire Station #2 and 9 Gabilondo-Zehentner County Service Center; early batches A0133 and A0042 (50 each) | State Mine Inspector, Prop 144, State Senator LD19 and LD21, U.S. Rep. CD7 | One-vote differences from a voter who marked with slashes, which the board read as clear intent: "does not exceed the designated 1% margin" |
+| [Santa Cruz](../evidence/AZ/Santa-Cruz-CountyAZ-Final-Hand-Count-Report-11062026-amended-11232026.pdf) (amended Nov 23; [original](../evidence/AZ/2026_General_HandCount_Santa_Cruz.pdf)) | Vote centers 8 Rio Rico Fire Station #2 and 9 Gabilondo-Zehentner County Service Center; early batches A0133 and A0042 (50 each) | State Mine Inspector, Prop 144, State Senator LD19 and LD21, U.S. Rep. CD7 | One-vote differences from a voter who marked with slashes, which the board read as clear intent: "does not exceed the designated 1% margin" |
 | [Yavapai](../evidence/AZ/2026_General_HandCount_Yavapai.pdf) | Vote centers 1 and 4, Prescott; 22 early batches (drawn Nov 6) | U.S. Rep. CD2, Governor, State Rep. LD30, Prop 142 | "matched the machine tabulated results perfectly, with no discrepancies" |
 | [Yuma](../evidence/AZ/2026_General_HandCount_Yuma.pdf) | Vote centers Main Library and AWC-Wellton; 9 early batches | U.S. Rep. CD7, State Rep. LD23, Superintendent of Public Instruction, Prop 319 | No difference except one vote in one race at one vote center (0.07%) |
 
@@ -65,7 +65,15 @@ Maricopa's vote centers serve voters from the whole county, most had few LD27 ba
 eleven drawn supplied 2,686 of the 2,725 votes, and the other nine had 20 or fewer each (two had
 none). Drawing vote centers in proportion to their LD27 ballots, or drawing batches of LD27
 ballots, would put far more of the district's votes into the check for the same effort, which
-matters most in a race close enough to be recounted. The recount's own results are in the
-Secretary of State's
-[report of recount results](https://apps.azsos.gov/election/2026/canvass/Report-Recount-Results-LD27.pdf),
-which we have not yet obtained.
+matters most in a race close enough to be recounted.
+
+The recount itself retabulated more than 1.5 million Maricopa ballots, 77,292 of them with votes
+for LD27, a race electing two. Its
+[results](../evidence/AZ/Report-Recount-Results-LD27.pdf), certified by the court on
+[December 2](../evidence/AZ/Order-Certifiying-Recount-Results-LD27.pdf), are Deborah Howard
+40,169, Lisa Fink 33,732 and Tony Rivero 33,420: Fink took the second seat by 312 votes, 0.40% of
+the ballots with votes in the contest. Maricopa's variance report, in the same filing, explains
+every change: 7 ballots (0.009%) counted differently, one adjudication of a write-in, light pencil
+marks read differently, and one Election Day ballot counted twice after it was re-fed into a
+tabulator following a jam. The margin between Fink and Rivero changed by one vote. Reporting the
+cause of each difference like this is exactly what makes a recount or audit convincing.

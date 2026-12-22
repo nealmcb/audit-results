@@ -14,7 +14,7 @@ https://azsos.gov/node/876
 
 hand count before canvass
 
-Watched since 2026-11-10T15:17:39Z.
+Watched since 2026-11-10T15:17:39Z; fetched successfully until 2026-12-22T05:08:00Z, turned away since (HTTP 403, "Forbidden"); see [Pages that turn away automatic capture](access.md).
 
 | Changed at (UTC) | sha256 | Copy |
 |---|---|---|
@@ -587,7 +587,7 @@ https://sos.ga.gov/page/elections-audit-information
 
 RLA artifacts, hashes; kickoff expected Nov 12
 
-Watched since 2026-11-10T15:16:45Z.
+Watched since 2026-11-10T15:16:45Z; fetched successfully until 2026-12-22T05:09:00Z, turned away since (HTTP 403, "Forbidden"); see [Pages that turn away automatic capture](access.md).
 
 | Changed at (UTC) | sha256 | Copy |
 |---|---|---|
@@ -600,7 +600,7 @@ https://sos.ga.gov/news
 
 RLA kickoff media advisory and results release
 
-Watched since 2026-11-10T15:16:48Z.
+Watched since 2026-11-10T15:16:48Z; fetched successfully until 2026-12-22T05:10:00Z, turned away since (HTTP 403, "Forbidden"); see [Pages that turn away automatic capture](access.md).
 
 | Changed at (UTC) | sha256 | Copy |
 |---|---|---|
@@ -765,6 +765,7 @@ Watched since 2026-11-10T15:17:49Z.
 | 2026-12-14T10:40:49Z | `7a170ea0546a5294…` | [20261214T104049Z.html](captures/nm-elections/20261214T104049Z.html) |
 | 2026-12-14T18:13:04Z | `a3809b1c440a930a…` | [20261214T181304Z.html](captures/nm-elections/20261214T181304Z.html) |
 | 2026-12-15T09:47:11Z | `e768da9fb37ade15…` | [20261215T094711Z.html](captures/nm-elections/20261215T094711Z.html) |
+| 2026-12-22T14:34:43Z | `45000002916aad06…` | [20261222T143443Z.html](captures/nm-elections/20261222T143443Z.html) |
 
 ## NV: nv-rla
 
@@ -1076,7 +1077,7 @@ https://elections.wi.gov/2026-audit
 
 WEC 2026 post-election voting equipment audit: selection list, then results (node/11791 was the 2024 notice)
 
-Watched since 2026-11-10T15:17:21Z.
+Watched since 2026-11-10T15:17:21Z; fetched successfully until 2026-12-22T13:27:00Z, turned away since (HTTP 403, "Forbidden"); see [Pages that turn away automatic capture](access.md).
 
 | Changed at (UTC) | sha256 | Copy |
 |---|---|---|
