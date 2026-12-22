@@ -59,3 +59,12 @@ Articles and posts from the site's [news log](../news.md), newest first. They ar
 - 2026-11-18 · Wyoming Tribune Eagle: [Lange: Wyoming can restore U.S. confidence in elections \| Guest Column \| wyomingnews.com](http://www.wyomingnews.com/opinion/guest_column/lange-wyoming-can-restore-u-s-confidence-in-elections/article_7a49d75d-9f13-4998-ba7f-a2dd90a01c1e.html)
 - 2026-11-10 · County 10: [Fremont County assembling audit board to hand count 5 percent of 2026 election ballots, per state statute](https://county10.com/fremont-county-assembling-audit-board-to-hand-count-5-percent-of-2026-election-ballots-per-state-statute/)
 
+## Data and sources
+
+The data and documents behind this page, in the site's public repository:
+
+- The text above: [`state-notes/WY.md`](https://github.com/nealmcb/audit-results/blob/main/state-notes/WY.md) ([history](https://github.com/nealmcb/audit-results/commits/main/state-notes/WY.md)), the hand-written note this page is built from
+- Dates: [`calendar-source.md`](https://github.com/nealmcb/audit-results/blob/main/calendar-source.md) ([history](https://github.com/nealmcb/audit-results/commits/main/calendar-source.md)), the calendar's master table (this state's rows)
+- Audited contests: [`data/audited-contests.csv`](https://github.com/nealmcb/audit-results/blob/main/data/audited-contests.csv) ([history](https://github.com/nealmcb/audit-results/commits/main/data/audited-contests.csv)), every audited contest (this state's rows)
+- News: [`news/news.jsonl`](https://github.com/nealmcb/audit-results/blob/main/news/news.jsonl) ([history](https://github.com/nealmcb/audit-results/commits/main/news/news.jsonl)), the news log (items tagged with this state)
+

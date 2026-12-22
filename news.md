@@ -219,3 +219,9 @@ Articles and official posts about post-election audits of the November 3, 2026 g
 
 - **[Mandatory post-election audits to start in November](https://www.decaturdaily.com/news/elections/mandatory-post-election-audits-to-start-in-november/article_9267f610-68ce-4f81-af7d-b35319a88ddd.html)**, The Decatur Daily. _Published 2026-04-10 05:15 UTC; copy kept 2026-12-14 21:37 UTC._ [AL](states/AL.md)
 
+
+## Data and sources
+
+The data and documents behind this page, in the site's public repository:
+
+- The news log: [`news/news.jsonl`](https://github.com/nealmcb/audit-results/blob/main/news/news.jsonl) ([history](https://github.com/nealmcb/audit-results/commits/main/news/news.jsonl))

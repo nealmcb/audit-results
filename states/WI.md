@@ -25,3 +25,14 @@ title: Wisconsin
 - <https://elections.wi.gov/2026-audit> (WEC 2026 post-election voting equipment audit: selection list, then results (node/11791 was the 2024 notice); [turns away automatic capture](../access.md); 2 saved copies)
 - <https://www.cityofmadison.com/city-hall/committees/meeting-schedule/documents/agendas/Public%20Notice_1.pdf> (City of Madison voting equipment audit notice, Nov 20; fetched regularly; 1 saved copy)
 
+## Data and sources
+
+The data and documents behind this page, in the site's public repository:
+
+- Official documents: [`evidence/WI/`](https://github.com/nealmcb/audit-results/tree/main/evidence/WI/) ([history](https://github.com/nealmcb/audit-results/commits/main/evidence/WI)), copies of the state's and counties' audit documents, with their sources and SHA-256 hashes in [`evidence/SOURCES.md`](https://github.com/nealmcb/audit-results/blob/main/evidence/SOURCES.md)
+- Captures of https://elections.wi.gov/2026-audit: [`captures/wi-audit-selection/`](https://github.com/nealmcb/audit-results/tree/main/captures/wi-audit-selection/) ([history](https://github.com/nealmcb/audit-results/commits/main/captures/wi-audit-selection)), dated copies, one per change
+- Captures of https://www.cityofmadison.com/city-hall/committees/meeting-schedule/documents/agendas/Public%20Notice_1.pdf: [`captures/wi-madison-audit-notice/`](https://github.com/nealmcb/audit-results/tree/main/captures/wi-madison-audit-notice/) ([history](https://github.com/nealmcb/audit-results/commits/main/captures/wi-madison-audit-notice)), dated copies, one per change
+- Dates: [`calendar-source.md`](https://github.com/nealmcb/audit-results/blob/main/calendar-source.md) ([history](https://github.com/nealmcb/audit-results/commits/main/calendar-source.md)), the calendar's master table (this state's rows)
+- Audited contests: [`data/audited-contests.csv`](https://github.com/nealmcb/audit-results/blob/main/data/audited-contests.csv) ([history](https://github.com/nealmcb/audit-results/commits/main/data/audited-contests.csv)), every audited contest (this state's rows)
+- News: [`news/news.jsonl`](https://github.com/nealmcb/audit-results/blob/main/news/news.jsonl) ([history](https://github.com/nealmcb/audit-results/commits/main/news/news.jsonl)), the news log (items tagged with this state)
+

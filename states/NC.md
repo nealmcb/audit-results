@@ -53,3 +53,15 @@ Articles and posts from the site's [news log](../news.md), newest first. They ar
 
 - 2026-11-10 · Eastern NC Now: [North Carolina Begins Post-Election Processes, Final Counting, Auditing](https://www.beaufortcountynow.com/post/41963/north-carolina-begins-post-election-processes-final-counting-auditing.html)
 
+## Data and sources
+
+The data and documents behind this page, in the site's public repository:
+
+- The text above: [`state-notes/NC.md`](https://github.com/nealmcb/audit-results/blob/main/state-notes/NC.md) ([history](https://github.com/nealmcb/audit-results/commits/main/state-notes/NC.md)), the hand-written note this page is built from
+- Official documents: [`evidence/NC/`](https://github.com/nealmcb/audit-results/tree/main/evidence/NC/) ([history](https://github.com/nealmcb/audit-results/commits/main/evidence/NC)), copies of the state's and counties' audit documents, with their sources and SHA-256 hashes in [`evidence/SOURCES.md`](https://github.com/nealmcb/audit-results/blob/main/evidence/SOURCES.md)
+- Captures of https://www.ncsbe.gov/press-release-terms/election-results: [`captures/nc-election-results-releases/`](https://github.com/nealmcb/audit-results/tree/main/captures/nc-election-results-releases/) ([history](https://github.com/nealmcb/audit-results/commits/main/captures/nc-election-results-releases)), dated copies, one per change
+- Captures of https://www.ncsbe.gov/about-elections/election-security/post-election-procedures-and-audits: [`captures/nc-post-election-audits/`](https://github.com/nealmcb/audit-results/tree/main/captures/nc-post-election-audits/) ([history](https://github.com/nealmcb/audit-results/commits/main/captures/nc-post-election-audits)), dated copies, one per change
+- Dates: [`calendar-source.md`](https://github.com/nealmcb/audit-results/blob/main/calendar-source.md) ([history](https://github.com/nealmcb/audit-results/commits/main/calendar-source.md)), the calendar's master table (this state's rows)
+- Audited contests: [`data/audited-contests.csv`](https://github.com/nealmcb/audit-results/blob/main/data/audited-contests.csv) ([history](https://github.com/nealmcb/audit-results/commits/main/data/audited-contests.csv)), every audited contest (this state's rows)
+- News: [`news/news.jsonl`](https://github.com/nealmcb/audit-results/blob/main/news/news.jsonl) ([history](https://github.com/nealmcb/audit-results/commits/main/news/news.jsonl)), the news log (items tagged with this state)
+

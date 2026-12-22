@@ -60,3 +60,14 @@ Articles and posts from the site's [news log](../news.md), newest first. They ar
 
 - 2026-11-10 · Idaho Secretary of State (VoteIdaho calendar): [Election calendar, November 13, 2026: Postelection Audit Selection](https://voteidaho.gov/calendar/tag/voting-procedure/day/2026-11-13/)
 
+## Data and sources
+
+The data and documents behind this page, in the site's public repository:
+
+- The text above: [`state-notes/ID.md`](https://github.com/nealmcb/audit-results/blob/main/state-notes/ID.md) ([history](https://github.com/nealmcb/audit-results/commits/main/state-notes/ID.md)), the hand-written note this page is built from
+- Official documents: [`evidence/ID/`](https://github.com/nealmcb/audit-results/tree/main/evidence/ID/) ([history](https://github.com/nealmcb/audit-results/commits/main/evidence/ID)), copies of the state's and counties' audit documents, with their sources and SHA-256 hashes in [`evidence/SOURCES.md`](https://github.com/nealmcb/audit-results/blob/main/evidence/SOURCES.md)
+- Captures of https://voteidaho.gov/election-results/election-audits/: [`captures/id-election-audits/`](https://github.com/nealmcb/audit-results/tree/main/captures/id-election-audits/) ([history](https://github.com/nealmcb/audit-results/commits/main/captures/id-election-audits)), dated copies, one per change
+- Dates: [`calendar-source.md`](https://github.com/nealmcb/audit-results/blob/main/calendar-source.md) ([history](https://github.com/nealmcb/audit-results/commits/main/calendar-source.md)), the calendar's master table (this state's rows)
+- Audited contests: [`data/audited-contests.csv`](https://github.com/nealmcb/audit-results/blob/main/data/audited-contests.csv) ([history](https://github.com/nealmcb/audit-results/commits/main/data/audited-contests.csv)), every audited contest (this state's rows)
+- News: [`news/news.jsonl`](https://github.com/nealmcb/audit-results/blob/main/news/news.jsonl) ([history](https://github.com/nealmcb/audit-results/commits/main/news/news.jsonl)), the news log (items tagged with this state)
+

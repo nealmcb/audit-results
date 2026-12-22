@@ -182,3 +182,17 @@ Articles and posts from the site's [news log](../news.md), newest first. They ar
 - 2026-11-17 · the Texas Secretary of State: [Texas Secretary of State Initiates Two Audits of the Nov. 3 Election as Prescribed by Law](https://www.sos.state.tx.us/about/newsreleases/2026/111626.shtml)
 - 2026-11-10 · Crossroads Today: [Texas post-election audits begin](https://www.crossroadstoday.com/news/texas-post-election-audits-begin/article_56752332-0e54-4f71-a83e-db9741557839.html)
 
+## Data and sources
+
+The data and documents behind this page, in the site's public repository:
+
+- The text above: [`state-notes/TX.md`](https://github.com/nealmcb/audit-results/blob/main/state-notes/TX.md) ([history](https://github.com/nealmcb/audit-results/commits/main/state-notes/TX.md)), the hand-written note this page is built from
+- Official documents: [`evidence/TX/`](https://github.com/nealmcb/audit-results/tree/main/evidence/TX/) ([history](https://github.com/nealmcb/audit-results/commits/main/evidence/TX)), copies of the state's and counties' audit documents, with their sources and SHA-256 hashes in [`evidence/SOURCES.md`](https://github.com/nealmcb/audit-results/blob/main/evidence/SOURCES.md)
+- Captures of https://www.sos.texas.gov/elections/forms/seminar/2026/planning-risk-limiting-audits.pdf: [`captures/tx-rla-planning-deck/`](https://github.com/nealmcb/audit-results/tree/main/captures/tx-rla-planning-deck/) ([history](https://github.com/nealmcb/audit-results/commits/main/captures/tx-rla-planning-deck)), dated copies, one per change
+- Captures of https://www.sos.texas.gov/elections/: [`captures/tx-elections-home/`](https://github.com/nealmcb/audit-results/tree/main/captures/tx-elections-home/) ([history](https://github.com/nealmcb/audit-results/commits/main/captures/tx-elections-home)), dated copies, one per change
+- Captures of https://www.sos.state.tx.us/about/newsreleases/2026/111626.shtml: [`captures/tx-sos-rla-release-2026-11-16/`](https://github.com/nealmcb/audit-results/tree/main/captures/tx-sos-rla-release-2026-11-16/) ([history](https://github.com/nealmcb/audit-results/commits/main/captures/tx-sos-rla-release-2026-11-16)), dated copies, one per change
+- Captures of https://www.sos.state.tx.us/elections/fad/index.shtml: [`captures/tx-sos-audit-program/`](https://github.com/nealmcb/audit-results/tree/main/captures/tx-sos-audit-program/) ([history](https://github.com/nealmcb/audit-results/commits/main/captures/tx-sos-audit-program)), dated copies, one per change
+- Dates: [`calendar-source.md`](https://github.com/nealmcb/audit-results/blob/main/calendar-source.md) ([history](https://github.com/nealmcb/audit-results/commits/main/calendar-source.md)), the calendar's master table (this state's rows)
+- Audited contests: [`data/audited-contests.csv`](https://github.com/nealmcb/audit-results/blob/main/data/audited-contests.csv) ([history](https://github.com/nealmcb/audit-results/commits/main/data/audited-contests.csv)), every audited contest (this state's rows)
+- News: [`news/news.jsonl`](https://github.com/nealmcb/audit-results/blob/main/news/news.jsonl) ([history](https://github.com/nealmcb/audit-results/commits/main/news/news.jsonl)), the news log (items tagged with this state)
+

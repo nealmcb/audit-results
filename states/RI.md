@@ -69,3 +69,14 @@ contain reading errors. Corrections are welcome.
 
 - <https://elections.ri.gov/elections/risk-limiting-audit-center> (targets by Nov 13; seed ceremony; [turns away automatic capture](../access.md); 2 saved copies)
 
+## Data and sources
+
+The data and documents behind this page, in the site's public repository:
+
+- The text above: [`state-notes/RI.md`](https://github.com/nealmcb/audit-results/blob/main/state-notes/RI.md) ([history](https://github.com/nealmcb/audit-results/commits/main/state-notes/RI.md)), the hand-written note this page is built from
+- Official documents: [`evidence/RI/`](https://github.com/nealmcb/audit-results/tree/main/evidence/RI/) ([history](https://github.com/nealmcb/audit-results/commits/main/evidence/RI)), copies of the state's and counties' audit documents, with their sources and SHA-256 hashes in [`evidence/SOURCES.md`](https://github.com/nealmcb/audit-results/blob/main/evidence/SOURCES.md)
+- Captures of https://elections.ri.gov/elections/risk-limiting-audit-center: [`captures/ri-rla-center/`](https://github.com/nealmcb/audit-results/tree/main/captures/ri-rla-center/) ([history](https://github.com/nealmcb/audit-results/commits/main/captures/ri-rla-center)), dated copies, one per change
+- Dates: [`calendar-source.md`](https://github.com/nealmcb/audit-results/blob/main/calendar-source.md) ([history](https://github.com/nealmcb/audit-results/commits/main/calendar-source.md)), the calendar's master table (this state's rows)
+- Audited contests: [`data/audited-contests.csv`](https://github.com/nealmcb/audit-results/blob/main/data/audited-contests.csv) ([history](https://github.com/nealmcb/audit-results/commits/main/data/audited-contests.csv)), every audited contest (this state's rows)
+- News: [`news/news.jsonl`](https://github.com/nealmcb/audit-results/blob/main/news/news.jsonl) ([history](https://github.com/nealmcb/audit-results/commits/main/news/news.jsonl)), the news log (items tagged with this state)
+

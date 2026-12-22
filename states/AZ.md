@@ -108,3 +108,14 @@ cause of each difference like this is exactly what makes a recount or audit conv
 
 - <https://azsos.gov/node/876> (hand count before canvass; [turns away automatic capture](../access.md); 1 saved copy)
 
+## Data and sources
+
+The data and documents behind this page, in the site's public repository:
+
+- The text above: [`state-notes/AZ.md`](https://github.com/nealmcb/audit-results/blob/main/state-notes/AZ.md) ([history](https://github.com/nealmcb/audit-results/commits/main/state-notes/AZ.md)), the hand-written note this page is built from
+- Official documents: [`evidence/AZ/`](https://github.com/nealmcb/audit-results/tree/main/evidence/AZ/) ([history](https://github.com/nealmcb/audit-results/commits/main/evidence/AZ)), copies of the state's and counties' audit documents, with their sources and SHA-256 hashes in [`evidence/SOURCES.md`](https://github.com/nealmcb/audit-results/blob/main/evidence/SOURCES.md)
+- Captures of https://azsos.gov/node/876: [`captures/az-sos-hand-count/`](https://github.com/nealmcb/audit-results/tree/main/captures/az-sos-hand-count/) ([history](https://github.com/nealmcb/audit-results/commits/main/captures/az-sos-hand-count)), dated copies, one per change
+- Dates: [`calendar-source.md`](https://github.com/nealmcb/audit-results/blob/main/calendar-source.md) ([history](https://github.com/nealmcb/audit-results/commits/main/calendar-source.md)), the calendar's master table (this state's rows)
+- Audited contests: [`data/audited-contests.csv`](https://github.com/nealmcb/audit-results/blob/main/data/audited-contests.csv) ([history](https://github.com/nealmcb/audit-results/commits/main/data/audited-contests.csv)), every audited contest (this state's rows)
+- News: [`news/news.jsonl`](https://github.com/nealmcb/audit-results/blob/main/news/news.jsonl) ([history](https://github.com/nealmcb/audit-results/commits/main/news/news.jsonl)), the news log (items tagged with this state)
+

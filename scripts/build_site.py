@@ -328,6 +328,40 @@ def utc_line(line):
     return "|" + "|".join(cells) + "|"
 
 
+GH = "https://github.com/nealmcb/audit-results"
+
+
+def data_section(items):
+    """A closing "Data and sources" section: (label, repo path, what it is) for each item, linked
+    to GitHub (folders as trees, files as blobs, each with its history)."""
+    out = ["## Data and sources\n",
+           "The data and documents behind this page, in the site's public repository:\n"]
+    for label, path, what in items:
+        kind = "tree" if path.endswith("/") else "blob"
+        hist = f" ([history]({GH}/commits/main/{path.rstrip('/')}))"
+        out.append(f"- {label}: [`{path}`]({GH}/{kind}/main/{path}){hist}" + (f", {what}" if what else ""))
+    return "\n".join(out) + "\n"
+
+
+def state_data(code, watch):
+    """Data and sources for a state page: the note it is built from, the evidence folder, the
+    captures of its watched pages, and the shared tables its rows come from."""
+    items = []
+    if (ROOT / "state-notes" / f"{code}.md").exists():
+        items.append(("The text above", f"state-notes/{code}.md", "the hand-written note this page is built from"))
+    if (ROOT / "evidence" / code).is_dir():
+        items.append(("Official documents", f"evidence/{code}/",
+                      "copies of the state's and counties' audit documents, with their sources and SHA-256 "
+                      "hashes in [`evidence/SOURCES.md`](" + GH + "/blob/main/evidence/SOURCES.md)"))
+    for w in watch:
+        if w["state"] == code and (ROOT / "captures" / w["slug"]).is_dir():
+            items.append((f"Captures of {w['url']}", f"captures/{w['slug']}/", "dated copies, one per change"))
+    items += [("Dates", "calendar-source.md", "the calendar's master table (this state's rows)"),
+              ("Audited contests", "data/audited-contests.csv", "every audited contest (this state's rows)"),
+              ("News", "news/news.jsonl", "the news log (items tagged with this state)")]
+    return data_section(items)
+
+
 def state_md(code, rows, watch, by):
     name = STATES[code]
     out = [front(name), f"# {name}\n", "[← All states](index.md) · [Calendar](../calendar.md) · "
@@ -375,6 +409,7 @@ def state_md(code, rows, watch, by):
         for r in sorted(news, key=lambda r: r["date"], reverse=True):
             out.append(f"- {r['date']} · {r['source']}: [{r['title']}]({r['url']})".replace("|", "\\|"))
         out.append("")
+    out.append(state_data(code, watch))
     return "\n".join(out) + "\n"
 
 
@@ -794,19 +829,28 @@ def main():
     import audited_contests
     contests = audited_contests.collect()
     audited_contests.write(contests)
-    (ROOT / "contests.md").write_text(contests_md(contests))
+    (ROOT / "contests.md").write_text(contests_md(contests) + "\n" + data_section([
+        ("The table", "data/audited-contests.csv", "built by `scripts/audited_contests.py` from the states' audit reports"),
+        ("Entered by hand", "data/audited-contests-manual.csv", "contests read from reports that aren't machine-readable"),
+        ("Official documents", "evidence/", "the audit reports themselves, by state")]))
     opp = ROOT / "data" / "co-2026-opportunistic-contests.csv"
     if opp.exists():
-        (ROOT / "colorado-opportunistic.md").write_text(colorado_opportunistic_md(opp))
+        (ROOT / "colorado-opportunistic.md").write_text(colorado_opportunistic_md(opp) + "\n" + data_section([
+            ("The table", "data/co-2026-opportunistic-contests.csv", "from ColoradoRLA's round-2 exports")]))
     src = (ROOT / "calendar-source.md").read_text()
-    (ROOT / "calendar.md").write_text(front("Calendar") + calendar_md(src))
+    (ROOT / "calendar.md").write_text(front("Calendar") + calendar_md(src) + "\n" + data_section([
+        ("The calendar", "calendar-source.md", "the master table this page is built from")]))
     rows = list(calendar_rows(src))
     watch = json.loads((ROOT / "watchlist.json").read_text())
     by = load_log()
-    (ROOT / "captures.md").write_text(captures_md(watch, by))
+    (ROOT / "captures.md").write_text(captures_md(watch, by) + "\n" + data_section([
+        ("Captures", "captures/", "every saved copy, by page"),
+        ("Fetch log", "captures/log.jsonl", "every fetch, with its time, status and hashes"),
+        ("Watched pages", "watchlist.json", "")]))
     (ROOT / "access.md").write_text(access_md(watch, by))
     version = site_version(by)
-    (ROOT / "news.md").write_text(news_md())
+    (ROOT / "news.md").write_text(news_md() + "\n" + data_section([
+        ("The news log", "news/news.jsonl", "")]))
     sd = ROOT / "states"
     sd.mkdir(exist_ok=True)
     idx = [front("States"), "# States\n", "| State | 2026 dates listed | Watched pages |", "|---|---|---|"]

@@ -72,3 +72,16 @@ Articles and posts from the site's [news log](../news.md), newest first. They ar
 - 2026-11-13 · Pennsylvania Department of State (Facebook video): [Department of State Kick Off Risk-Limiting Audit of 2026 General Election with Livestreamed Dice Roll](https://www.facebook.com/PADepartmentofState/videos/2172973120761958)
 - 2026-11-07 · WITF: [Counties to conduct audits and recount before certifying results](https://www.witf.org/2026/11/06/counties-to-conduct-audits-and-recount-before-certifying-results/)
 
+## Data and sources
+
+The data and documents behind this page, in the site's public repository:
+
+- The text above: [`state-notes/PA.md`](https://github.com/nealmcb/audit-results/blob/main/state-notes/PA.md) ([history](https://github.com/nealmcb/audit-results/commits/main/state-notes/PA.md)), the hand-written note this page is built from
+- Official documents: [`evidence/PA/`](https://github.com/nealmcb/audit-results/tree/main/evidence/PA/) ([history](https://github.com/nealmcb/audit-results/commits/main/evidence/PA)), copies of the state's and counties' audit documents, with their sources and SHA-256 hashes in [`evidence/SOURCES.md`](https://github.com/nealmcb/audit-results/blob/main/evidence/SOURCES.md)
+- Captures of https://www.pa.gov/en/agencies/vote/elections/post-election-audits.html: [`captures/pa-post-election-audits/`](https://github.com/nealmcb/audit-results/tree/main/captures/pa-post-election-audits/) ([history](https://github.com/nealmcb/audit-results/commits/main/captures/pa-post-election-audits)), dated copies, one per change
+- Captures of https://www.pa.gov/agencies/dos/newsroom: [`captures/pa-dos-newsroom/`](https://github.com/nealmcb/audit-results/tree/main/captures/pa-dos-newsroom/) ([history](https://github.com/nealmcb/audit-results/commits/main/captures/pa-dos-newsroom)), dated copies, one per change
+- Captures of https://www.pa.gov/content/dam/copapwp-pagov/en/vote/elections/risk-limiting-audit-reports/2026-general-election/audit-report-november-3-2026-general-election-2026-11-19t1653z.csv: [`captures/pa-rla-2026-general-report/`](https://github.com/nealmcb/audit-results/tree/main/captures/pa-rla-2026-general-report/) ([history](https://github.com/nealmcb/audit-results/commits/main/captures/pa-rla-2026-general-report)), dated copies, one per change
+- Dates: [`calendar-source.md`](https://github.com/nealmcb/audit-results/blob/main/calendar-source.md) ([history](https://github.com/nealmcb/audit-results/commits/main/calendar-source.md)), the calendar's master table (this state's rows)
+- Audited contests: [`data/audited-contests.csv`](https://github.com/nealmcb/audit-results/blob/main/data/audited-contests.csv) ([history](https://github.com/nealmcb/audit-results/commits/main/data/audited-contests.csv)), every audited contest (this state's rows)
+- News: [`news/news.jsonl`](https://github.com/nealmcb/audit-results/blob/main/news/news.jsonl) ([history](https://github.com/nealmcb/audit-results/commits/main/news/news.jsonl)), the news log (items tagged with this state)
+

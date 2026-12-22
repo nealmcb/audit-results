@@ -25,3 +25,12 @@ title: North Dakota
 
 - <https://www.sos.nd.gov/elections/election-security/post-election-audits> (selected polling locations; fetched regularly; 1 saved copy)
 
+## Data and sources
+
+The data and documents behind this page, in the site's public repository:
+
+- Captures of https://www.sos.nd.gov/elections/election-security/post-election-audits: [`captures/nd-post-election-audits/`](https://github.com/nealmcb/audit-results/tree/main/captures/nd-post-election-audits/) ([history](https://github.com/nealmcb/audit-results/commits/main/captures/nd-post-election-audits)), dated copies, one per change
+- Dates: [`calendar-source.md`](https://github.com/nealmcb/audit-results/blob/main/calendar-source.md) ([history](https://github.com/nealmcb/audit-results/commits/main/calendar-source.md)), the calendar's master table (this state's rows)
+- Audited contests: [`data/audited-contests.csv`](https://github.com/nealmcb/audit-results/blob/main/data/audited-contests.csv) ([history](https://github.com/nealmcb/audit-results/commits/main/data/audited-contests.csv)), every audited contest (this state's rows)
+- News: [`news/news.jsonl`](https://github.com/nealmcb/audit-results/blob/main/news/news.jsonl) ([history](https://github.com/nealmcb/audit-results/commits/main/news/news.jsonl)), the news log (items tagged with this state)
+

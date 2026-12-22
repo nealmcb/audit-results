@@ -191,3 +191,13 @@ Articles and posts from the site's [news log](../news.md), newest first. They ar
 - 2026-12-11 · Cleveland 19: [Everything we know about Lucas County election issues](https://www.cleveland19.com/2026/12/11/everything-we-know-about-lucas-county-election-issues/)
 - 2026-12-03 · Signal Ohio: [Ohio candidate's wife plays detective to discover uncounted ballots](https://signalohio.org/ohio-candidates-wife-plays-detective-to-find-uncounted-ballots-ahead-of-election-reversal/)
 
+## Data and sources
+
+The data and documents behind this page, in the site's public repository:
+
+- The text above: [`state-notes/OH.md`](https://github.com/nealmcb/audit-results/blob/main/state-notes/OH.md) ([history](https://github.com/nealmcb/audit-results/commits/main/state-notes/OH.md)), the hand-written note this page is built from
+- Official documents: [`evidence/OH/`](https://github.com/nealmcb/audit-results/tree/main/evidence/OH/) ([history](https://github.com/nealmcb/audit-results/commits/main/evidence/OH)), copies of the state's and counties' audit documents, with their sources and SHA-256 hashes in [`evidence/SOURCES.md`](https://github.com/nealmcb/audit-results/blob/main/evidence/SOURCES.md)
+- Dates: [`calendar-source.md`](https://github.com/nealmcb/audit-results/blob/main/calendar-source.md) ([history](https://github.com/nealmcb/audit-results/commits/main/calendar-source.md)), the calendar's master table (this state's rows)
+- Audited contests: [`data/audited-contests.csv`](https://github.com/nealmcb/audit-results/blob/main/data/audited-contests.csv) ([history](https://github.com/nealmcb/audit-results/commits/main/data/audited-contests.csv)), every audited contest (this state's rows)
+- News: [`news/news.jsonl`](https://github.com/nealmcb/audit-results/blob/main/news/news.jsonl) ([history](https://github.com/nealmcb/audit-results/commits/main/news/news.jsonl)), the news log (items tagged with this state)
+

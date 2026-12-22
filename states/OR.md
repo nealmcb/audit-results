@@ -50,3 +50,14 @@ wrong outcome goes uncaught.
 
 - <https://sos.oregon.gov/voting/pages/current-election.aspx> (selection Nov 25; fetched regularly; 6 saved copies)
 
+## Data and sources
+
+The data and documents behind this page, in the site's public repository:
+
+- The text above: [`state-notes/OR.md`](https://github.com/nealmcb/audit-results/blob/main/state-notes/OR.md) ([history](https://github.com/nealmcb/audit-results/commits/main/state-notes/OR.md)), the hand-written note this page is built from
+- Official documents: [`evidence/OR/`](https://github.com/nealmcb/audit-results/tree/main/evidence/OR/) ([history](https://github.com/nealmcb/audit-results/commits/main/evidence/OR)), copies of the state's and counties' audit documents, with their sources and SHA-256 hashes in [`evidence/SOURCES.md`](https://github.com/nealmcb/audit-results/blob/main/evidence/SOURCES.md)
+- Captures of https://sos.oregon.gov/voting/pages/current-election.aspx: [`captures/or-current-election/`](https://github.com/nealmcb/audit-results/tree/main/captures/or-current-election/) ([history](https://github.com/nealmcb/audit-results/commits/main/captures/or-current-election)), dated copies, one per change
+- Dates: [`calendar-source.md`](https://github.com/nealmcb/audit-results/blob/main/calendar-source.md) ([history](https://github.com/nealmcb/audit-results/commits/main/calendar-source.md)), the calendar's master table (this state's rows)
+- Audited contests: [`data/audited-contests.csv`](https://github.com/nealmcb/audit-results/blob/main/data/audited-contests.csv) ([history](https://github.com/nealmcb/audit-results/commits/main/data/audited-contests.csv)), every audited contest (this state's rows)
+- News: [`news/news.jsonl`](https://github.com/nealmcb/audit-results/blob/main/news/news.jsonl) ([history](https://github.com/nealmcb/audit-results/commits/main/news/news.jsonl)), the news log (items tagged with this state)
+

@@ -311,3 +311,9 @@ No 2026 date was found for these audit events:
 Some state and county sites turn away our capture script, so their pages have to be saved by a
 person in a browser. See [Pages that turn away automatic capture](access.md) for the list, the
 reasons and how to help.
+
+## Data and sources
+
+The data and documents behind this page, in the site's public repository:
+
+- The calendar: [`calendar-source.md`](https://github.com/nealmcb/audit-results/blob/main/calendar-source.md) ([history](https://github.com/nealmcb/audit-results/commits/main/calendar-source.md)), the master table this page is built from

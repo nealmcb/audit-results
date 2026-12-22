@@ -29,3 +29,13 @@ Articles and posts from the site's [news log](../news.md), newest first. They ar
 
 - 2026-11-09 · KCTV5: [Johnson County hand-counts approx. 125,000 ballots in close-race audit](https://www.kctv5.com/2026/11/09/johnson-county-hand-counts-approx-125000-ballots-close-race-audit/)
 
+## Data and sources
+
+The data and documents behind this page, in the site's public repository:
+
+- Captures of https://kssos.org/elections/post-election-audit.html: [`captures/ks-post-election-audit/`](https://github.com/nealmcb/audit-results/tree/main/captures/ks-post-election-audit/) ([history](https://github.com/nealmcb/audit-results/commits/main/captures/ks-post-election-audit)), dated copies, one per change
+- Captures of https://kssos.org/elections/26elec/2026-General-Election-Post-Election-Audit-Dates.xlsx: [`captures/ks-audit-dates-xlsx/`](https://github.com/nealmcb/audit-results/tree/main/captures/ks-audit-dates-xlsx/) ([history](https://github.com/nealmcb/audit-results/commits/main/captures/ks-audit-dates-xlsx)), dated copies, one per change
+- Dates: [`calendar-source.md`](https://github.com/nealmcb/audit-results/blob/main/calendar-source.md) ([history](https://github.com/nealmcb/audit-results/commits/main/calendar-source.md)), the calendar's master table (this state's rows)
+- Audited contests: [`data/audited-contests.csv`](https://github.com/nealmcb/audit-results/blob/main/data/audited-contests.csv) ([history](https://github.com/nealmcb/audit-results/commits/main/data/audited-contests.csv)), every audited contest (this state's rows)
+- News: [`news/news.jsonl`](https://github.com/nealmcb/audit-results/blob/main/news/news.jsonl) ([history](https://github.com/nealmcb/audit-results/commits/main/news/news.jsonl)), the news log (items tagged with this state)
+

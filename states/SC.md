@@ -55,3 +55,15 @@ printouts match what voters chose.
 - <https://scvotes.gov/hand-count-audit-for-the-2026-statewide-general-election/> (selected precincts and contests; fetched regularly; 4 saved copies)
 - <https://scvotes.gov/elections-statistics/election-audits/> (ballot-image audit; fetched regularly; 90 saved copies)
 
+## Data and sources
+
+The data and documents behind this page, in the site's public repository:
+
+- The text above: [`state-notes/SC.md`](https://github.com/nealmcb/audit-results/blob/main/state-notes/SC.md) ([history](https://github.com/nealmcb/audit-results/commits/main/state-notes/SC.md)), the hand-written note this page is built from
+- Official documents: [`evidence/SC/`](https://github.com/nealmcb/audit-results/tree/main/evidence/SC/) ([history](https://github.com/nealmcb/audit-results/commits/main/evidence/SC)), copies of the state's and counties' audit documents, with their sources and SHA-256 hashes in [`evidence/SOURCES.md`](https://github.com/nealmcb/audit-results/blob/main/evidence/SOURCES.md)
+- Captures of https://scvotes.gov/hand-count-audit-for-the-2026-statewide-general-election/: [`captures/sc-hand-count-audit-2026/`](https://github.com/nealmcb/audit-results/tree/main/captures/sc-hand-count-audit-2026/) ([history](https://github.com/nealmcb/audit-results/commits/main/captures/sc-hand-count-audit-2026)), dated copies, one per change
+- Captures of https://scvotes.gov/elections-statistics/election-audits/: [`captures/sc-election-audits/`](https://github.com/nealmcb/audit-results/tree/main/captures/sc-election-audits/) ([history](https://github.com/nealmcb/audit-results/commits/main/captures/sc-election-audits)), dated copies, one per change
+- Dates: [`calendar-source.md`](https://github.com/nealmcb/audit-results/blob/main/calendar-source.md) ([history](https://github.com/nealmcb/audit-results/commits/main/calendar-source.md)), the calendar's master table (this state's rows)
+- Audited contests: [`data/audited-contests.csv`](https://github.com/nealmcb/audit-results/blob/main/data/audited-contests.csv) ([history](https://github.com/nealmcb/audit-results/commits/main/data/audited-contests.csv)), every audited contest (this state's rows)
+- News: [`news/news.jsonl`](https://github.com/nealmcb/audit-results/blob/main/news/news.jsonl) ([history](https://github.com/nealmcb/audit-results/commits/main/news/news.jsonl)), the news log (items tagged with this state)
+

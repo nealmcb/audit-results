@@ -1185,3 +1185,11 @@ Watched since 2026-11-20T23:53:49Z.
 |---|---|---|
 | 2026-11-20T23:53:49Z | `8d8b30675980241e…` | [20261120T235349Z.pdf](captures/wi-madison-audit-notice/20261120T235349Z.pdf) |
 
+
+## Data and sources
+
+The data and documents behind this page, in the site's public repository:
+
+- Captures: [`captures/`](https://github.com/nealmcb/audit-results/tree/main/captures/) ([history](https://github.com/nealmcb/audit-results/commits/main/captures)), every saved copy, by page
+- Fetch log: [`captures/log.jsonl`](https://github.com/nealmcb/audit-results/blob/main/captures/log.jsonl) ([history](https://github.com/nealmcb/audit-results/commits/main/captures/log.jsonl)), every fetch, with its time, status and hashes
+- Watched pages: [`watchlist.json`](https://github.com/nealmcb/audit-results/blob/main/watchlist.json) ([history](https://github.com/nealmcb/audit-results/commits/main/watchlist.json))

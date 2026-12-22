@@ -64,3 +64,13 @@ Articles and posts from the site's [news log](../news.md), newest first. They ar
 - 2026-12-07 · New Jersey Globe: [New Jersey election audits find small vote discrepancies, no changed winners](https://newjerseyglobe.com/campaigns/new-jersey-election-audits-find-small-vote-discrepancies-no-changed-winners/)
 - 2026-11-22 · Hudson County View: [Op-Ed: New Jersey's canvass still leaves the books unbalanced - Hudson County View](https://hudsoncountyview.com/op-ed-new-jerseys-canvass-still-leaves-the-books-unbalanced/)
 
+## Data and sources
+
+The data and documents behind this page, in the site's public repository:
+
+- The text above: [`state-notes/NJ.md`](https://github.com/nealmcb/audit-results/blob/main/state-notes/NJ.md) ([history](https://github.com/nealmcb/audit-results/commits/main/state-notes/NJ.md)), the hand-written note this page is built from
+- Official documents: [`evidence/NJ/`](https://github.com/nealmcb/audit-results/tree/main/evidence/NJ/) ([history](https://github.com/nealmcb/audit-results/commits/main/evidence/NJ)), copies of the state's and counties' audit documents, with their sources and SHA-256 hashes in [`evidence/SOURCES.md`](https://github.com/nealmcb/audit-results/blob/main/evidence/SOURCES.md)
+- Dates: [`calendar-source.md`](https://github.com/nealmcb/audit-results/blob/main/calendar-source.md) ([history](https://github.com/nealmcb/audit-results/commits/main/calendar-source.md)), the calendar's master table (this state's rows)
+- Audited contests: [`data/audited-contests.csv`](https://github.com/nealmcb/audit-results/blob/main/data/audited-contests.csv) ([history](https://github.com/nealmcb/audit-results/commits/main/data/audited-contests.csv)), every audited contest (this state's rows)
+- News: [`news/news.jsonl`](https://github.com/nealmcb/audit-results/blob/main/news/news.jsonl) ([history](https://github.com/nealmcb/audit-results/commits/main/news/news.jsonl)), the news log (items tagged with this state)
+

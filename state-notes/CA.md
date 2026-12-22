@@ -53,9 +53,8 @@ contain reading errors; corrections are welcome.
   one-part method.
 - **Discrepancies:** 28 counties reported none. 22 reported some, adding up to about 58 votes where
   the reports give numbers; nearly all were traced to how ballots were marked or adjudicated (light
-  or partial marks, cross-outs, adjudication choices). A few reports leave a discrepancy unresolved
-  or don't say how it was resolved. Orange's report refers to a variance report that isn't in the
-  posted file.
+  or partial marks, cross-outs, adjudication choices). Six reports leave a discrepancy unresolved
+  or don't say how it was resolved (see below).
 - **Public observers:** 25 counties reported at least one member of the public observing in person
   (the most: Los Angeles 20, Orange 13, Fresno 10, Napa 8), and 26 reported none. Alameda and
   Santa Cruz livestreamed without counting viewers.
@@ -83,3 +82,45 @@ Fresno reports a second drawing for batches tabulated afterward. Most of the oth
 say how big the pool was. Drawing again from the later batches, as Fresno did, or drawing after
 tabulation ends, would let every ballot be checked, and publishing the list of precincts and
 batches before the drawing would let anyone confirm what was eligible.
+
+### Loose ends in the reports
+
+Section 15360 asks each report to describe every discrepancy and how it was resolved. In six
+reports, the discrepancy stands or its resolution isn't given:
+
+- **Sutter**: two votes left out of the official results, a "No" on Proposition 4 on a ballot
+  missed in inspection and a "Yes" on Proposition 37 adjudicated incorrectly.
+- **Santa Clara**: precinct 3810 is missing 3 ballot cards (machine 561, hand count 558 for one
+  candidate).
+- **Humboldt**: the tally board read a vote on a ballot that officials had adjudicated as an
+  overvote; review confirmed the original adjudication and the count was not changed.
+- **Yuba**: a variance of 2, from a ballot-inspection error on two ballots with crossed-out marks,
+  explained but not said to be corrected.
+- **Inyo**: a few discrepancies from voter marking, described in an attachment that isn't posted;
+  "no instances needed to be resolved" because none affected an outcome.
+- **Marin**: differences in overvotes in several batches and contests, with no resolution given.
+
+Five reports refer to attachments that aren't in the posted file: Inyo (its certification
+describing the discrepancies), Orange (its variance report), Sierra (its selection sheet), Solano
+(its report on the process) and Ventura (its notice and lists of precincts and batches). San
+Bernardino's posted attachment has only its odd-numbered pages. Posting the complete reports would
+fill these gaps.
+
+### How the samples were drawn
+
+The law requires precincts and batches "chosen at random", and counties describe many ways of
+doing it: ten-sided dice, chips or tickets drawn from a drum, random-number websites (random.org,
+calculator.net, wheelofnames.com, pickerwheel.com), and the election management system's own
+"random sample" job (Napa, Lake, Santa Clara). Some descriptions leave room for choice: Lassen
+wrote "Hand selected random precincts"; Glenn, "5 batches were chosen to Canvass all contests"; Plumas drew
+precincts "that would equal an 8% manual tally"; Placer ran its random-number generator six times
+and then rolled a die to pick which set to use. Tulare and Monterey pick a scanner first and then a
+batch on it, which gives batches on lightly used scanners a better chance of being drawn. Ten
+counties dated their public notice after Election Day.
+
+The tally gives the most confidence when anyone can check that the sample was random and complete:
+a public seed from dice rolled in public, a published method that turns the seed into the sample
+(software such as [Arlo](https://www.voting.works/risk-limiting-audits) or a published sampler),
+and the list of eligible precincts and batches published before the drawing. Then observers, in
+person or online, can reproduce the sample for themselves.
+

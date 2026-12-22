@@ -48,3 +48,13 @@ check the result (see
 
 - <https://www.nvsos.gov/elections/election-information/2026-election-information> (2026 election information page, which links each election's RLA certificate (the old RLA page is gone); [turns away automatic capture](../access.md); 0 saved copies)
 
+## Data and sources
+
+The data and documents behind this page, in the site's public repository:
+
+- The text above: [`state-notes/NV.md`](https://github.com/nealmcb/audit-results/blob/main/state-notes/NV.md) ([history](https://github.com/nealmcb/audit-results/commits/main/state-notes/NV.md)), the hand-written note this page is built from
+- Official documents: [`evidence/NV/`](https://github.com/nealmcb/audit-results/tree/main/evidence/NV/) ([history](https://github.com/nealmcb/audit-results/commits/main/evidence/NV)), copies of the state's and counties' audit documents, with their sources and SHA-256 hashes in [`evidence/SOURCES.md`](https://github.com/nealmcb/audit-results/blob/main/evidence/SOURCES.md)
+- Dates: [`calendar-source.md`](https://github.com/nealmcb/audit-results/blob/main/calendar-source.md) ([history](https://github.com/nealmcb/audit-results/commits/main/calendar-source.md)), the calendar's master table (this state's rows)
+- Audited contests: [`data/audited-contests.csv`](https://github.com/nealmcb/audit-results/blob/main/data/audited-contests.csv) ([history](https://github.com/nealmcb/audit-results/commits/main/data/audited-contests.csv)), every audited contest (this state's rows)
+- News: [`news/news.jsonl`](https://github.com/nealmcb/audit-results/blob/main/news/news.jsonl) ([history](https://github.com/nealmcb/audit-results/commits/main/news/news.jsonl)), the news log (items tagged with this state)
+

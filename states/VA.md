@@ -31,3 +31,13 @@ Articles and posts from the site's [news log](../news.md), newest first. They ar
 
 - 2026-12-07 · WDBJ7: [Virginia Board of Elections certifies 2026 Midterm Election results](https://www.wdbj7.com/2026/12/07/virginia-board-elections-certifies-2026-midterm-election-results/)
 
+## Data and sources
+
+The data and documents behind this page, in the site's public repository:
+
+- Official documents: [`evidence/VA/`](https://github.com/nealmcb/audit-results/tree/main/evidence/VA/) ([history](https://github.com/nealmcb/audit-results/commits/main/evidence/VA)), copies of the state's and counties' audit documents, with their sources and SHA-256 hashes in [`evidence/SOURCES.md`](https://github.com/nealmcb/audit-results/blob/main/evidence/SOURCES.md)
+- Captures of https://www.elections.virginia.gov/resultsreports/election-security/rla: [`captures/va-rla/`](https://github.com/nealmcb/audit-results/tree/main/captures/va-rla/) ([history](https://github.com/nealmcb/audit-results/commits/main/captures/va-rla)), dated copies, one per change
+- Dates: [`calendar-source.md`](https://github.com/nealmcb/audit-results/blob/main/calendar-source.md) ([history](https://github.com/nealmcb/audit-results/commits/main/calendar-source.md)), the calendar's master table (this state's rows)
+- Audited contests: [`data/audited-contests.csv`](https://github.com/nealmcb/audit-results/blob/main/data/audited-contests.csv) ([history](https://github.com/nealmcb/audit-results/commits/main/data/audited-contests.csv)), every audited contest (this state's rows)
+- News: [`news/news.jsonl`](https://github.com/nealmcb/audit-results/blob/main/news/news.jsonl) ([history](https://github.com/nealmcb/audit-results/commits/main/news/news.jsonl)), the news log (items tagged with this state)
+

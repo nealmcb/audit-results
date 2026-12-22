@@ -46,3 +46,12 @@ Articles and posts from the site's [news log](../news.md), newest first. They ar
 - 2026-11-13 · The Coosa County News: [No changes to county's election results](https://www.thecoosacountynews.com/2026/11/13/no-changes-to-countys-election-results/)
 - 2026-04-10 · The Decatur Daily: [Mandatory post-election audits to start in November](https://www.decaturdaily.com/news/elections/mandatory-post-election-audits-to-start-in-november/article_9267f610-68ce-4f81-af7d-b35319a88ddd.html)
 
+## Data and sources
+
+The data and documents behind this page, in the site's public repository:
+
+- The text above: [`state-notes/AL.md`](https://github.com/nealmcb/audit-results/blob/main/state-notes/AL.md) ([history](https://github.com/nealmcb/audit-results/commits/main/state-notes/AL.md)), the hand-written note this page is built from
+- Dates: [`calendar-source.md`](https://github.com/nealmcb/audit-results/blob/main/calendar-source.md) ([history](https://github.com/nealmcb/audit-results/commits/main/calendar-source.md)), the calendar's master table (this state's rows)
+- Audited contests: [`data/audited-contests.csv`](https://github.com/nealmcb/audit-results/blob/main/data/audited-contests.csv) ([history](https://github.com/nealmcb/audit-results/commits/main/data/audited-contests.csv)), every audited contest (this state's rows)
+- News: [`news/news.jsonl`](https://github.com/nealmcb/audit-results/blob/main/news/news.jsonl) ([history](https://github.com/nealmcb/audit-results/commits/main/news/news.jsonl)), the news log (items tagged with this state)
+

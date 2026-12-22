@@ -80,3 +80,17 @@ Articles and posts from the site's [news log](../news.md), newest first. They ar
 - 2026-11-30 · The BayNet: [Maryland Begins Random Ballot Audit To Verify 2026 Election Results - The BayNet](https://thebaynet.com/maryland-begins-random-ballot-audit-to-verify-2026-election-results/)
 - 2026-11-30 · Wisevoter: [Maryland Begins Risk-Limiting Audit of 2026 Election - Wisevoter](https://wisevoter.com/world/us/md/2026/11/24/maryland-risk-limiting-audit-2026-election)
 
+## Data and sources
+
+The data and documents behind this page, in the site's public repository:
+
+- The text above: [`state-notes/MD.md`](https://github.com/nealmcb/audit-results/blob/main/state-notes/MD.md) ([history](https://github.com/nealmcb/audit-results/commits/main/state-notes/MD.md)), the hand-written note this page is built from
+- Official documents: [`evidence/MD/`](https://github.com/nealmcb/audit-results/tree/main/evidence/MD/) ([history](https://github.com/nealmcb/audit-results/commits/main/evidence/MD)), copies of the state's and counties' audit documents, with their sources and SHA-256 hashes in [`evidence/SOURCES.md`](https://github.com/nealmcb/audit-results/blob/main/evidence/SOURCES.md)
+- Captures of https://elections.maryland.gov/elections/2026/2026_Election_Calendar.pdf: [`captures/md-2026-calendar/`](https://github.com/nealmcb/audit-results/tree/main/captures/md-2026-calendar/) ([history](https://github.com/nealmcb/audit-results/commits/main/captures/md-2026-calendar)), dated copies, one per change
+- Captures of https://elections.maryland.gov/voting_system/ballot_audit_plan_manual.html: [`captures/md-rla-page/`](https://github.com/nealmcb/audit-results/tree/main/captures/md-rla-page/) ([history](https://github.com/nealmcb/audit-results/commits/main/captures/md-rla-page)), dated copies, one per change
+- Captures of https://elections.maryland.gov/voting_system/ballot_audit_plan.html: [`captures/md-ballot-audit-plan/`](https://github.com/nealmcb/audit-results/tree/main/captures/md-ballot-audit-plan/) ([history](https://github.com/nealmcb/audit-results/commits/main/captures/md-ballot-audit-plan)), dated copies, one per change
+- Captures of https://www.aacounty.org/elections/meeting-calendar/2026-general-election-risk-limiting-audit: [`captures/md-anne-arundel-rla/`](https://github.com/nealmcb/audit-results/tree/main/captures/md-anne-arundel-rla/) ([history](https://github.com/nealmcb/audit-results/commits/main/captures/md-anne-arundel-rla)), dated copies, one per change
+- Dates: [`calendar-source.md`](https://github.com/nealmcb/audit-results/blob/main/calendar-source.md) ([history](https://github.com/nealmcb/audit-results/commits/main/calendar-source.md)), the calendar's master table (this state's rows)
+- Audited contests: [`data/audited-contests.csv`](https://github.com/nealmcb/audit-results/blob/main/data/audited-contests.csv) ([history](https://github.com/nealmcb/audit-results/commits/main/data/audited-contests.csv)), every audited contest (this state's rows)
+- News: [`news/news.jsonl`](https://github.com/nealmcb/audit-results/blob/main/news/news.jsonl) ([history](https://github.com/nealmcb/audit-results/commits/main/news/news.jsonl)), the news log (items tagged with this state)
+

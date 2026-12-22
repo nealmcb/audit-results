@@ -789,3 +789,11 @@ Sources: <https://www.sos.wa.gov/elections/data-research/election-technology/pos
 </div>
 
 Sources: <https://elections.wi.gov/2026-audit>, <https://www.cityofmadison.com/city-hall/committees/meeting-schedule/documents/agendas/Public%20Notice_1.pdf>
+
+## Data and sources
+
+The data and documents behind this page, in the site's public repository:
+
+- The table: [`data/audited-contests.csv`](https://github.com/nealmcb/audit-results/blob/main/data/audited-contests.csv) ([history](https://github.com/nealmcb/audit-results/commits/main/data/audited-contests.csv)), built by `scripts/audited_contests.py` from the states' audit reports
+- Entered by hand: [`data/audited-contests-manual.csv`](https://github.com/nealmcb/audit-results/blob/main/data/audited-contests-manual.csv) ([history](https://github.com/nealmcb/audit-results/commits/main/data/audited-contests-manual.csv)), contests read from reports that aren't machine-readable
+- Official documents: [`evidence/`](https://github.com/nealmcb/audit-results/tree/main/evidence/) ([history](https://github.com/nealmcb/audit-results/commits/main/evidence)), the audit reports themselves, by state

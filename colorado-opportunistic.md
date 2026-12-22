@@ -1054,3 +1054,9 @@ The data are in [co-2026-opportunistic-contests.csv](https://github.com/nealmcb/
 <p id="opp-84"><sup>84</sup> Vernon E. Bruse; Wyatt A. Ransom; N. J. Fulmer</p>
 <p id="opp-85"><sup>85</sup> Troy Masters; Randi Latham; Christine Daniels</p>
 </div>
+
+## Data and sources
+
+The data and documents behind this page, in the site's public repository:
+
+- The table: [`data/co-2026-opportunistic-contests.csv`](https://github.com/nealmcb/audit-results/blob/main/data/co-2026-opportunistic-contests.csv) ([history](https://github.com/nealmcb/audit-results/commits/main/data/co-2026-opportunistic-contests.csv)), from ColoradoRLA's round-2 exports

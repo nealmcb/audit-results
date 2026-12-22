@@ -84,3 +84,15 @@ Articles and posts from the site's [news log](../news.md), newest first. They ar
 - 2026-11-20 · WOWT: [Mandatory audit of Lancaster County general election completed](https://www.wowt.com/2026/11/20/mandatory-audit-lancaster-county-general-election-completed/)
 - 2026-11-17 · KLKN: [Multiple ballots to be hand counted for the Mandatory Manual Audit](https://www.klkntv.com/multiple-ballots-to-be-hand-counted-for-the-mandatory-manual-audit/)
 
+## Data and sources
+
+The data and documents behind this page, in the site's public repository:
+
+- The text above: [`state-notes/NE.md`](https://github.com/nealmcb/audit-results/blob/main/state-notes/NE.md) ([history](https://github.com/nealmcb/audit-results/commits/main/state-notes/NE.md)), the hand-written note this page is built from
+- Official documents: [`evidence/NE/`](https://github.com/nealmcb/audit-results/tree/main/evidence/NE/) ([history](https://github.com/nealmcb/audit-results/commits/main/evidence/NE)), copies of the state's and counties' audit documents, with their sources and SHA-256 hashes in [`evidence/SOURCES.md`](https://github.com/nealmcb/audit-results/blob/main/evidence/SOURCES.md)
+- Captures of https://sos.nebraska.gov/news-releases: [`captures/ne-sos-news-releases/`](https://github.com/nealmcb/audit-results/tree/main/captures/ne-sos-news-releases/) ([history](https://github.com/nealmcb/audit-results/commits/main/captures/ne-sos-news-releases)), dated copies, one per change
+- Captures of https://sos.nebraska.gov/elections: [`captures/ne-sos-elections/`](https://github.com/nealmcb/audit-results/tree/main/captures/ne-sos-elections/) ([history](https://github.com/nealmcb/audit-results/commits/main/captures/ne-sos-elections)), dated copies, one per change
+- Dates: [`calendar-source.md`](https://github.com/nealmcb/audit-results/blob/main/calendar-source.md) ([history](https://github.com/nealmcb/audit-results/commits/main/calendar-source.md)), the calendar's master table (this state's rows)
+- Audited contests: [`data/audited-contests.csv`](https://github.com/nealmcb/audit-results/blob/main/data/audited-contests.csv) ([history](https://github.com/nealmcb/audit-results/commits/main/data/audited-contests.csv)), every audited contest (this state's rows)
+- News: [`news/news.jsonl`](https://github.com/nealmcb/audit-results/blob/main/news/news.jsonl) ([history](https://github.com/nealmcb/audit-results/commits/main/news/news.jsonl)), the news log (items tagged with this state)
+

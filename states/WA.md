@@ -74,3 +74,15 @@ Wanted: the manifests and CVRs for the six audits, their upload times, and Arlo'
 - <https://www.sos.wa.gov/elections/data-research/election-technology/post-election-audits> (WA audit index; fetched regularly; 6 saved copies)
 - <https://kingcounty.gov/en/dept/elections/about-us/security-and-accountability/observing-elections-activities> (King County's observing schedule: RLA Nov 19, 9:00 am; fetched regularly; 12 saved copies)
 
+## Data and sources
+
+The data and documents behind this page, in the site's public repository:
+
+- The text above: [`state-notes/WA.md`](https://github.com/nealmcb/audit-results/blob/main/state-notes/WA.md) ([history](https://github.com/nealmcb/audit-results/commits/main/state-notes/WA.md)), the hand-written note this page is built from
+- Official documents: [`evidence/WA/`](https://github.com/nealmcb/audit-results/tree/main/evidence/WA/) ([history](https://github.com/nealmcb/audit-results/commits/main/evidence/WA)), copies of the state's and counties' audit documents, with their sources and SHA-256 hashes in [`evidence/SOURCES.md`](https://github.com/nealmcb/audit-results/blob/main/evidence/SOURCES.md)
+- Captures of https://www.sos.wa.gov/elections/data-research/election-technology/post-election-audits: [`captures/wa-post-election-audits/`](https://github.com/nealmcb/audit-results/tree/main/captures/wa-post-election-audits/) ([history](https://github.com/nealmcb/audit-results/commits/main/captures/wa-post-election-audits)), dated copies, one per change
+- Captures of https://kingcounty.gov/en/dept/elections/about-us/security-and-accountability/observing-elections-activities: [`captures/wa-king-observing/`](https://github.com/nealmcb/audit-results/tree/main/captures/wa-king-observing/) ([history](https://github.com/nealmcb/audit-results/commits/main/captures/wa-king-observing)), dated copies, one per change
+- Dates: [`calendar-source.md`](https://github.com/nealmcb/audit-results/blob/main/calendar-source.md) ([history](https://github.com/nealmcb/audit-results/commits/main/calendar-source.md)), the calendar's master table (this state's rows)
+- Audited contests: [`data/audited-contests.csv`](https://github.com/nealmcb/audit-results/blob/main/data/audited-contests.csv) ([history](https://github.com/nealmcb/audit-results/commits/main/data/audited-contests.csv)), every audited contest (this state's rows)
+- News: [`news/news.jsonl`](https://github.com/nealmcb/audit-results/blob/main/news/news.jsonl) ([history](https://github.com/nealmcb/audit-results/commits/main/news/news.jsonl)), the news log (items tagged with this state)
+
