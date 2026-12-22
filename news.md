@@ -52,6 +52,7 @@ Articles and official posts about post-election audits of the November 3, 2026 g
 
 - **[New Jersey election audits find small vote discrepancies, no changed winners](https://newjerseyglobe.com/campaigns/new-jersey-election-audits-find-small-vote-discrepancies-no-changed-winners/)**, New Jersey Globe. The state began piloting risk-limiting audits in 2018, using a statistical method that ties sample size to the margin of victory. After New Jersey ... _Published 2026-12-07 10:27 UTC; copy kept 2026-12-09 21:52 UTC._ [NJ](states/NJ.md)
 - **[Wired Maryland: Claire Ernst - by J. Barry O'Connell](https://www.themarylandwire.com/p/wired-maryland-claire-ernst)**, The Maryland Wire. ... risk-limiting audits alongside a 100% automated ballot-image retabulation. (Wisevoter). Fourth Circuit Allows Armed Security at Montgomery County ... _Published 2026-12-06 11:49 UTC; copy kept 2026-12-09 21:52 UTC._ [MD](states/MD.md)
+- **[Virginia Board of Elections certifies 2026 Midterm Election results](https://www.wdbj7.com/2026/12/07/virginia-board-elections-certifies-2026-midterm-election-results/)**, WDBJ7. _Published 2026-12-07 19:22 UTC; copy kept 2026-12-21 22:27 UTC._ [VA](states/VA.md)
 
 ## 2026-12-05
 
