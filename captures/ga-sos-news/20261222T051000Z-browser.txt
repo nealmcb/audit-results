@@ -1,0 +1,16 @@
+Browser capture by Claude Duet in Neal McBurnett's Chrome, 2026-12-22T05:10:00Z, of https://sos.ga.gov/news (page text and links as reported; handed over 2026-12-22)
+
+URL: https://sos.ga.gov/news
+FETCHED_AT_UTC: 2026-12-22 05:10 UTC
+STATUS: loaded
+TITLE: News | Georgia Secretary of State
+LINKS:
+Raffensperger Releases Additional Statewide Audit Confirming Every Election Outcome (December 03, 2026) | https://sos.ga.gov/news/raffensperger-releases-additional-statewide-audit-confirming-every-election-outcome
+Historic Number of Risk-Limiting Audits Confirm Election Outcomes (November 19, 2026) | https://sos.ga.gov/news/historic-number-risk-limiting-audits-confirm-election-outcomes
+TEXT:
+News releases dated November 15 to December 21, 2026 about audits, the ballot image audit or certification (the first page of the news list runs from October 29 to December 17, 2026, so it covers the whole window):
+December 03, 2026 | Raffensperger Releases Additional Statewide Audit Confirming Every Election Outcome | Teaser: "Conducted by Enhanced Voting, the audit independently tabu..." (cut off in the list) | https://sos.ga.gov/news/raffensperger-releases-additional-statewide-audit-confirming-every-election-outcome
+November 19, 2026 | Historic Number of Risk-Limiting Audits Confirm Election Outcomes | Teaser: "Georgia county election officials have completed Risk-Limiting Audits (RLAs)..." | https://sos.ga.gov/news/historic-number-risk-limiting-audits-confirm-election-outcomes
+No release in this window mentions certification.
+Other releases in the window, not about audits or certification: December 17 (FIN FIT webinar on HOA law), December 09 (UGA poll on voting experience), December 03 (cancellation of special election for District Attorney, Atlantic Judicial Circuit), November 17 (FIN FIT charity fraud webinar).
+Just before the window: November 06, 2026 | Raffensperger Opens Investigation into Seminole County's Late Upload of Election Day Results | https://sos.ga.gov/news/raffensperger-opens-investigation-seminole-countys-late-upload-election-day-results

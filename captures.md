@@ -14,7 +14,11 @@ https://azsos.gov/node/876
 
 hand count before canvass
 
-Watched since 2026-11-10T15:17:39Z. The site has turned away every automatic fetch (HTTP 403, "Forbidden", curl: (6) Could not resolve host: azsos.gov), so copies have to be saved by a person in a web browser; see [Pages that turn away automatic capture](access.md).
+Watched since 2026-11-10T15:17:39Z.
+
+| Changed at (UTC) | sha256 | Copy |
+|---|---|---|
+| 2026-12-22T05:08:00Z | `d3e8ba3c9aa78c0f…` | [20261222T050800Z-browser.txt](captures/az-sos-hand-count/20261222T050800Z-browser.txt) |
 
 ## CA: ca-1pct-manual-tally
 
@@ -583,11 +587,12 @@ https://sos.ga.gov/page/elections-audit-information
 
 RLA artifacts, hashes; kickoff expected Nov 12
 
-Watched since 2026-11-10T15:16:45Z; fetched successfully until 2026-11-10T15:34:04Z, turned away since (HTTP 403, "Forbidden"); see [Pages that turn away automatic capture](access.md).
+Watched since 2026-11-10T15:16:45Z.
 
 | Changed at (UTC) | sha256 | Copy |
 |---|---|---|
 | 2026-11-10T15:34:04Z | `a5c736916a083eb5…` | [20261110T153404Z-browser.html](captures/ga-sos-audit-information/20261110T153404Z-browser.html) |
+| 2026-12-22T05:09:00Z | `3f73c434eef9f3ed…` | [20261222T050900Z-browser.txt](captures/ga-sos-audit-information/20261222T050900Z-browser.txt) |
 
 ## GA: ga-sos-news
 
@@ -595,11 +600,12 @@ https://sos.ga.gov/news
 
 RLA kickoff media advisory and results release
 
-Watched since 2026-11-10T15:16:48Z; fetched successfully until 2026-11-10T15:34:19Z, turned away since (HTTP 403, "Forbidden"); see [Pages that turn away automatic capture](access.md).
+Watched since 2026-11-10T15:16:48Z.
 
 | Changed at (UTC) | sha256 | Copy |
 |---|---|---|
 | 2026-11-10T15:34:19Z | `398c4f56bcceaac4…` | [20261110T153419Z-browser.html](captures/ga-sos-news/20261110T153419Z-browser.html) |
+| 2026-12-22T05:10:00Z | `b47dfa31f35fea32…` | [20261222T051000Z-browser.txt](captures/ga-sos-news/20261222T051000Z-browser.txt) |
 
 ## GA: ga-sos-rla-results-release
 

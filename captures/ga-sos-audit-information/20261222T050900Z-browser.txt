@@ -1,0 +1,34 @@
+Browser capture by Claude Duet in Neal McBurnett's Chrome, 2026-12-22T05:09:00Z, of https://sos.ga.gov/page/elections-audit-information (page text and links as reported; handed over 2026-12-22)
+
+URL: https://sos.ga.gov/page/elections-audit-information
+FETCHED_AT_UTC: 2026-12-22 05:09 UTC
+STATUS: loaded
+TITLE: Audit Information | Georgia Secretary of State
+LINKS:
+November 2026 General Election RLA Dates, Times, and Locations reported from counties >>> | https://sos.ga.gov/sites/default/files/2026-11/november_2026_rlas_date_times_and_locations_11122026.pdf
+Statewide batch retrieval list for November 3rd General Election RLA >>> | https://sos.ga.gov/sites/default/files/2026-11/november_2026_general_election_rla_batch_retrieval_list.pdf
+Historic Number of Risk-Limiting Audits Confirm Election Outcome >>> | https://sos.ga.gov/news/historic-number-risk-limiting-audits-confirm-election-outcomes
+2026 General Election Image Audit Report >>> | https://sos.ga.gov/sites/default/files/2026-12/2026_general_election_image_audit_report_final.pdf
+Georgia 2026 General Election Contest Results Comparison >>> | https://sos.ga.gov/sites/default/files/2026-12/georgia_2026_general_election_contest_results_comparison.zip
+Georgia 2026 General Election 0.5% Discrepancy Report >>> | https://sos.ga.gov/sites/default/files/2026-12/georgia_2026_general_election_0.5_discrepancy_report.zip
+Georgia 2026 General Election Contest Results Comparison with County Breakout >>> | https://sos.ga.gov/sites/default/files/2026-12/georgia_2026_general_election_contest_results_comparison_with_county_breakout.zip
+Georgia 2026 General Election Contest Results Comparison with Jurisdiction Details >>> | https://sos.ga.gov/sites/default/files/2026-12/georgia_2026_general_election_contest_results_comparison_with_jurisdiction_details.zip
+TEXT:
+Audit Information
+Risk Limiting Audit Summary and Artifacts
+
+November 3rd General Election
+November 2026 General Election RLA Dates, Times, and Locations reported from counties >>>
+Statewide batch retrieval list for November 3rd General Election RLA >>>
+Historic Number of Risk-Limiting Audits Confirm Election Outcome >>>
+
+[... earlier 2026 and prior elections omitted: Aug 25 special runoff, Jul 28 special, Jun 16 primary runoff, May 19 primary, Nov 2025, Nov 2024, Dec 2022, Nov 2022 ...]
+
+Ballot Image Audits
+
+November 2026 General Election Ballot Image Audit
+2026 General Election Image Audit Report >>>
+Georgia 2026 General Election Contest Results Comparison >>>
+Georgia 2026 General Election 0.5% Discrepancy Report >>>
+Georgia 2026 General Election Contest Results Comparison with County Breakout >>>
+Georgia 2026 General Election Contest Results Comparison with Jurisdiction Details >>>

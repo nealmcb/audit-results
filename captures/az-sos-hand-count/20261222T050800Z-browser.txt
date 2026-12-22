@@ -1,0 +1,99 @@
+Browser capture by Claude Duet in Neal McBurnett's Chrome, 2026-12-22T05:08:00Z, of https://azsos.gov/node/876 (page text and links as reported; handed over 2026-12-22)
+
+URL: https://azsos.gov/node/876 (redirected to https://azsos.gov/elections/election-information/2026-election-info)
+FETCHED_AT_UTC: 2026-12-22 05:08 UTC
+STATUS: loaded
+TITLE: 2026 Election Info | Arizona Secretary of State
+LINKS:
+A.R.S. § 16-602 | https://www.azleg.gov/viewdocument/ (link has a query string, omitted here)
+Apache Hand Count Results | https://apps.azsos.gov/election/2026/handcount/2026_General_HandCount_Apache.pdf
+Cochise Hand Count Results | https://apps.azsos.gov/election/2026/handcount/2026_General_HandCount_Cochise.pdf
+Hand Count Audit Tally (Coconino) | https://apps.azsos.gov/election/2026/handcount/coconino-ge/2026-General-Election-Hand-Count-Audit-Tally-Sheets.pdf
+Memo Hand Count (Coconino) | https://apps.azsos.gov/election/2026/handcount/coconino-ge/Memo-Hand-Count.pdf
+Hand Count Audit Report (Coconino) | https://apps.azsos.gov/election/2026/handcount/coconino-ge/Hand-Count-Audit-Report-Secretary-State-November-3-General-Election.pdf
+Certificate of Hand Count Audit Signed (Coconino) | https://apps.azsos.gov/election/2026/handcount/coconino-ge/Certificate-Hand-Count-Audit-Signed.pdf
+Gila Hand Count Results | https://apps.azsos.gov/election/2026/handcount/2026_General_HandCount_Gila.pdf
+Graham Hand Count Results | https://apps.azsos.gov/election/2026/handcount/2026_General_HandCount_Graham.pdf
+Greenlee Hand Count Results | https://apps.azsos.gov/election/2026/handcount/2026_General_HandCount_Greenlee.pdf
+LaPaz Hand Count Results | https://apps.azsos.gov/election/2026/handcount/2026_General_HandCount_LaPaz.pdf
+Maricopa Hand Count Results | https://apps.azsos.gov/election/2026/handcount/2026_General_HandCount_Maricopa.pdf
+Mohave Hand Count Results | https://apps.azsos.gov/election/2026/handcount/2026_General_HandCount_Mohave.pdf
+Navajo Hand Count Results | https://apps.azsos.gov/election/2026/handcount/2026_General_HandCount_Navajo.pdf
+Pima Hand Count Results | https://apps.azsos.gov/election/2026/handcount/2026_General_HandCount_Pima.pdf
+Pinal Hand Count Results | https://apps.azsos.gov/election/2026/handcount/2026_General_HandCount_Pinal.pdf
+Santa Cruz Hand Count Results | https://apps.azsos.gov/election/2026/handcount/Santa-Cruz-CountyAZ-Final-Hand-Count-Report-11062026-amended-11232026.pdf
+Yavapai Hand Count Results | https://apps.azsos.gov/election/2026/handcount/2026_General_HandCount_Yavapai.pdf
+Yuma Hand Count Results | https://apps.azsos.gov/election/2026/handcount/2026_General_HandCount_Yuma.pdf
+November 3, 2026 General Election Canvass | https://apps.azsos.gov/election/2026/canvass/2026-GE-Canvass-Signed.pdf
+Approved Ballot Measure Proclamations | https://apps.azsos.gov/election/2026/canvass/2026-Proclamations-Approved-Ballot-Measures.pdf
+Disapproved Ballot Measure Proclamations | https://apps.azsos.gov/election/2026/canvass/2026-Proclamation-Disapproved-Ballot-Measures.pdf
+Court Order Recount | https://apps.azsos.gov/election/2026/2026-1119-Order-Conduct-Recount.pdf
+LD27 Recount Audit Report | https://apps.azsos.gov/election/2026/canvass/4-LD27-RECOUNT-HC-Audit-Report-NOV2026-FINAL.pdf
+LD27 Recount L&A Certificate | https://apps.azsos.gov/election/2026/LD27-Recount-LA-Test-Cert.pdf
+LD27 Order Certifiying Recount Results | https://apps.azsos.gov/election/2026/canvass/Order-Certifiying-Recount-Results-LD27.pdf
+LD27 Report of Recount Results | https://apps.azsos.gov/election/2026/canvass/Report-Recount-Results-LD27.pdf
+Apache Cover Letter | https://apps.azsos.gov/election/2026/canvass/Apache/Apache%20Cover%20Letter.pdf
+Apache Official Results by precinct | https://apps.azsos.gov/election/2026/canvass/Apache/Official%20Results%20by%20precinct.pdf
+Apache Official Results summary | https://apps.azsos.gov/election/2026/canvass/Apache/Official%20Results%20summary.pdf
+Apache Report from Recorder's | https://apps.azsos.gov/election/2026/canvass/Apache/Report%20from%20Recorder's.pdf
+Apache Report from Recorder's 2 | https://apps.azsos.gov/election/2026/canvass/Apache/Report%20from%20Recorder's%202.pdf
+Apache Official Results | https://apps.azsos.gov/election/2026/canvass/Apache/November-3-2026-General-Election-Official-Results.pdf
+Apache Accessibility Report | https://apps.azsos.gov/election/2026/canvass/Apache/Accessibility-Report.pdf
+Apache Poll Worker Training Report | https://apps.azsos.gov/election/2026/canvass/Apache/Poll-Worker-Training-Report.pdf
+Cochise Canvass | https://apps.azsos.gov/election/2026/canvass/Cochise/Cochise%20GE%20Canvass.pdf
+Coconino Precinct Official | https://apps.azsos.gov/election/2026/canvass/Coconino/Precinct_Official.pdf
+Coconino Summary Official | https://apps.azsos.gov/election/2026/canvass/Coconino/Summary_Official.pdf
+Coconino SVC Official | https://apps.azsos.gov/election/2026/canvass/Coconino/SVC_Official.pdf
+Gila Write-In Candidate Summary All | https://apps.azsos.gov/election/2026/canvass/Gila/Write-In%20Candidate%20Summary%20ALL.pdf
+Gila Canvass | https://apps.azsos.gov/election/2026/canvass/Gila/2026%20Gila%20GE%20Canvass%20Scan%20SOS.pdf
+Graham Hand Count Audit | https://apps.azsos.gov/election/2026/canvass/Graham/2026%20General%20Handcount%20Audit.pdf
+Graham Final Results Precinct Summary | https://apps.azsos.gov/election/2026/canvass/Graham/Final%20Results%20Precinct%20Summary.pdf
+Graham Canvass | https://apps.azsos.gov/election/2026/canvass/Graham/2026%20General%20Canvass.pdf
+Greenlee Canvass | https://apps.azsos.gov/election/2026/canvass/Greenlee/2026%20General%20Election%20Canvass.pdf
+La Paz Canvass | https://apps.azsos.gov/election/2026/canvass/La%20Paz/SLaPazCo-Bo26111613340.pdf
+Maricopa Clerk Certificate | https://apps.azsos.gov/election/2026/canvass/Maricopa/11-3-2026-00%20Clerk%20Certificate.pdf
+Maricopa BOS CANVASS SUMMARY | https://apps.azsos.gov/election/2026/canvass/Maricopa/11-03-2026-0%20BOS%20CANVASS%20SUMMARY.pdf
+Maricopa Final Official Summary Report | https://apps.azsos.gov/election/2026/canvass/Maricopa/11-03-2026-1%20Final%20Official%20Summary%20Report.pdf
+Maricopa Final SOV - OFFICIAL CANVASS REPORT | https://apps.azsos.gov/election/2026/canvass/Maricopa/11-03-2026-1%20Final%20SOV%20-%20OFFICIAL%20CANVASS%20REPORT.pdf
+Maricopa FILE DESCRIPTION-Final SOV and Official Canvass Report | https://apps.azsos.gov/election/2026/canvass/Maricopa/11-03-2026-2c%20FILE%20DESCRIPTION-Final%20SOV%20and%20Official%20Canvass%20Report.pdf
+Maricopa EV Rejects Summary Report | https://apps.azsos.gov/election/2026/canvass/Maricopa/11-03-2026-3a%20EV%20Rejects%20Summary%20Report.pdf
+Maricopa EV Rejects Detailed Report | https://apps.azsos.gov/election/2026/canvass/Maricopa/11-03-2026-3b%20EV%20Rejects%20Detailed%20Report.pdf
+Maricopa Provisional Totals Summary | https://apps.azsos.gov/election/2026/canvass/Maricopa/11-03-2026-4a%20Provisional%20Totals%20Summary.pdf
+Maricopa Provisional Totals Detailed | https://apps.azsos.gov/election/2026/canvass/Maricopa/11-03-2026-4b%20Provisional%20Totals%20Detailed.pdf
+Mohave Canvass | https://apps.azsos.gov/election/2026/canvass/Mohave/Mohave%20County%20Canvass%20to%20SOS.pdf
+Navajo Canvass | https://apps.azsos.gov/election/2026/canvass/Navajo/CanvassGE2026recordedA.pdf
+Pima Canvass | https://apps.azsos.gov/election/2026/canvass/Pima/2026%20General%20Canvass_Countywide_SOS%20with%20cert.pdf
+Pinal Canvass | https://apps.azsos.gov/election/2026/canvass/Pinal/Pinal%20County%2011.03.26%20General%20Election%20Canvass.pdf
+Santa Cruz Canvass | https://apps.azsos.gov/election/2026/canvass/Santa%20Cruz/General-Election-Santa-Cruz-County-AZ-Canvass-11032026-1124.pdf
+Yavapai Canvass | https://apps.azsos.gov/election/2026/canvass/Yavapai/SOS%20Canvass%2026%20GE%20Combined.pdf
+Yuma Rejected Ballot Report | https://apps.azsos.gov/election/2026/canvass/Yuma/2026%20General%20Reject%20Ballot%20Report.pdf
+Yuma Provisional Ballot Report | https://apps.azsos.gov/election/2026/canvass/Yuma/2026%20General%20Election%20Provisional%20Ballot%20Report%20.pdf
+Yuma Precinct Report | https://apps.azsos.gov/election/2026/canvass/Yuma/2026%20General%20Election%20Official%20Precinct%20Report.pdf
+Yuma Summary Report | https://apps.azsos.gov/election/2026/canvass/Yuma/2026%20General%20Election%20Official%20Summary%20Report.pdf
+Yuma Canvass Certificate | https://apps.azsos.gov/election/2026/canvass/Yuma/2026%20General%20Canvass%20Certificate.pdf
+Yuma Additional Canvass Reports | https://apps.azsos.gov/election/2026/canvass/Yuma/Yuma-County-2026-GE-Additional-SOS-Canvass-Reports.pdf
+TEXT:
+2026 General Election - November 3, 2026
+Sections: Canvass for 2026 General Election; Hand Count Results for 2026 General Election; Election Night Reporting; Early Ballots Dropped Off.
+
+Hand Count Results for 2026 General Election
+In accordance with A.R.S. § 16-602, county election officers are required to conduct a hand count of a sample of ballots to test the accuracy of the vote tabulation equipment if there is participation from the county political parties. Those counties that conduct the hand count are required by law to report the results to the Secretary of State.
+Results will be added as the Secretary of State Office receives them.
+Table with hand count results for 2026 November General Election
+County | Status | Peformed | Results | Results File(s)
+Apache | Completed | 11/6/2026 | Performed with no discrepancies found | Apache Hand Count Results
+Cochise | Completed | 11/7/2026 | Performed with no discrepancies found | Cochise Hand Count Results
+Coconino | Completed | 11/7/2026 | Performed with no discrepancies found | Hand Count Audit Tally; Memo Hand Count; Hand Count Audit Report; Certificate of Hand Count Audit Signed
+Gila | Comleted | 11/9/2026 | Performed with discrepancies found to be within the acceptable margin. | Gila Hand Count Results
+Graham | Completed | 11/7/2026 | Performed with no discrepancies found | Graham Hand Count Results
+Greenlee | Completed | 11/9/2026 | Performed with no discrepancies found | Greenlee Hand Count Results
+LaPaz | Completed | 11/9/2026 | Performed with no discrepancies found | LaPaz Hand Count Results
+Maricopa | Completed | 11/9/2026 | Performed with discrepancies found to be within the acceptable margin. | Maricopa Hand Count Results
+Mohave | Completed | 11/7/2026 | Performed with discrepancies found to be within the acceptable margin. | Mohave Hand Count Results
+Navajo | Completed | 11/7/2026 | Performed with no discrepancies found | Navajo Hand Count Results
+Pima | Completed | 11/7/2026 | Performed with discrepancies found to be within the acceptable margin. | Pima Hand Count Results
+Pinal | Completed | 11/7/2026 | Performed with no discrepancies found | Pinal Hand Count Results
+Santa Cruz | Completed | 11/6/0206 | Performed with no discrepancies found | Santa Cruz Hand Count Results
+Yavapai | Completed | 11/9/2026 | Performed with no discrepancies found | Yavapai Hand Count Results
+Yuma | Completed | 11/7/2026 | Performed with discrepancies found to be within the acceptable margin. | Yuma Hand Count Results
+(Typos "Peformed", "Comleted" and the date "11/6/0206" are as shown on the page.)
