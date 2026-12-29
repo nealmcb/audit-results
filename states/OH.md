@@ -92,9 +92,9 @@ The report's main findings:
   ballots from the Highland recount location that were not in the tabulated results of either
   earlier recount effort, and 8 more that had to be remade. Early in-person check-ins then exceeded
   ballots by 53 (40,877 to 40,824), which the investigators recorded as unresolved: the board kept
-  no reliable record of voters who checked in and left without voting. The report does not say
-  whether the results were amended again, and as of December 19 the county's website showed no
-  notice, minutes or results posted after December 8.
+  no reliable record of voters who checked in and left without voting. The board amended its
+  certified results a second time on December 16; no outcome changed
+  ([Toledo Blade, via NewsBreak](https://www.newsbreak.com/the-blade-1588774/5073939109799-lucas-county-elections-board-told-to-resign-amid-revelation-of-437-more-missed-ballots)).
 - **Records.** Scanner USB drives from the first two days were reused, and the State Highway
   Patrol's forensic lab could recover nothing from the backups. Security video was at first said to
   be past its 30-day retention, and was later believed to exist.
@@ -147,12 +147,13 @@ board's agenda and recount notice, and Ottawa County's canvass and recount are i
 [evidence folder](https://github.com/nealmcb/audit-results/tree/main/evidence/OH).
 
 Lucas County also posts a cast vote record, with images of each handwritten write-in. The copy on
-its site stops at 99,999 of the 160,547 ballots. Its records give each ballot's precinct, ballot
-style and choices; like most published cast vote records, they leave out details such as the
+its site was generated on November 30, before the omitted ballots were added, and stops at 99,999
+records. Many ballots take two records, one per sheet, so it covers about 78,000 ballots, roughly
+half of those cast. Its records give each ballot's precinct, ballot style and choices; like most published cast vote records, they leave out details such as the
 voting method, which could single out a few voters' ballots.
 
 Wanted: Lucas County's complete cast vote record, its audit's sample and precinct-level results,
-and whether its certified results changed after the 437 ballots were found.
+and the results as amended on December 16.
 
 ## 2026 audit dates
 
