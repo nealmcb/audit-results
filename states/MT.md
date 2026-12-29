@@ -34,8 +34,8 @@ county also has legislative contests:
 The margins are computed from the state's [results site](https://electionresults.mt.gov), as updated
 December 10, and are percentages of the votes shown for the contest.
 
-Wanted: the audit's results. The Secretary of State's site turns away automated fetches, so a
-browser capture is needed.
+Wanted: the audit's results. None were on the Secretary of State's elections or news pages as of
+December 29.
 
 ## 2026 audit dates
 

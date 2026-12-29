@@ -111,6 +111,29 @@ The batch retrieval list, prepared by VotingWorks, sends 601 batches in all 159 
 counted, and shows that the office drawn at random was the Commissioner of Agriculture. A copy is
 in `evidence/GA/`.
 
+## Proposed standards for Georgia's next voting system
+
+A joint committee of legislators and appointees, created by Senate Bill 3EX in 2026, published its
+[recommendations](https://github.com/nealmcb/audit-results/blob/main/evidence/GA/ga-joint-election-equipment-committee-report-2026-12.pdf)
+in December for a new statewide voting system in time for 2028. Several of them would strengthen
+audits:
+
+- **Hand-marked paper ballots by default**, with an accessible ballot-marking device by voter choice,
+  and an official count taken from the marks or text voters can read.
+- **Evidence in the counties' hands:** ballot manifests, batch totals, adjudication histories, and
+  documented exports of cast vote records and ballot images.
+- **Checks against the paper:** bidders would have to demonstrate a hand recount and the independent
+  verification of a reported contest from the paper.
+- **Finding an individual ballot:** each system's method of locating one for a comparison audit would
+  be described and scored. Comparing single ballots needs far smaller samples than the whole batches
+  Georgia counts now.
+- **Ballot secrecy:** files meant for public release would be tested for ways to link a ballot to a
+  voter.
+- **Reconciliation at the close of polls** of check-ins, ballots issued and replaced, and ballots
+  accepted.
+
+These are recommendations; any new system still has to be funded and procured.
+
 Wanted: how the Commissioner of Agriculture was drawn as the randomly chosen contest.
 
 ## 2026 audit dates
