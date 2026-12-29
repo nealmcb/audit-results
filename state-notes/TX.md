@@ -1,7 +1,8 @@
 ## Texas's first statewide risk-limiting audit: questions and answers
 
 The November 3, 2026 general election is the first in which Texas runs a statewide risk-limiting
-audit (RLA), as required by laws passed in 2021 (SB 1 and SB 598). These answers draw on the
+audit (RLA). A 2021 law, SB 598, required it for statewide contests in elections after August 31,
+2026, and SB 827 of 2025 extended it to every county. These answers draw on the
 Secretary of State's [November 16 release](https://www.sos.state.tx.us/about/newsreleases/2026/111626.shtml)
 and the livestreamed seed meeting of November 18. Corrections are welcome.
 

@@ -21,8 +21,8 @@ dice on November 20; it is given only in the
 On December 15 the Board posted two Arlo exports, generated December 14. For
 [State Question 1](https://elections.ri.gov/sites/g/files/xkgbur756/files/2026-12/audit-report-RIBOE-November-3-2026-General-Election-Audit-Statewide-Question-1-2026-12-14T1414Z.csv)
 it lists the 14 sampled batches (13,785 ballots) with each batch's reported and audited counts:
-Approve 8,678 and Reject 4,465 reported, Approve 8,686 and Reject 4,465 audited. Eleven batches
-differ, by 1 to 6 votes each. For the
+Approve 8,678 and Reject 4,465 reported, Approve 8,686 and Reject 4,465 audited. Twelve batches
+differ, by 32 votes in all, at most 6 on either choice. For the
 [Westerly Town Council](https://elections.ri.gov/sites/g/files/xkgbur756/files/2026-12/audit-report-RIBOE-November-3-2026-General-Election-Westerly-Town-Council-2026-12-14T1407Z.csv)
 it lists the 861 sampled ballots with their 900 ticket numbers, but not the audited votes. Neither
 file includes the sections of a full Arlo report that give the contest totals, the audit settings

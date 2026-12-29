@@ -36,7 +36,7 @@ manifests and of the machine-counted batch totals:
 The office promised to publish the files themselves when the audit completed, and it did: with its
 [November 19 release](https://sos.ga.gov/news/historic-number-risk-limiting-audits-confirm-election-outcomes)
 it posted the ballot manifests and machine batch totals as zip files, and both match these hashes
-byte for byte, so anyone can now check the hand counts against totals fixed before the audit. That
+byte for byte, so anyone can now check the hand counts against totals fixed before the hand counts. That
 is a commitment few states make, and Georgia kept it. (The posting times come from the posts'
 status IDs; the thread, the files and their hashes are in `evidence/GA/`.)
 

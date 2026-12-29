@@ -622,10 +622,11 @@ def contests_md(rows):
            "An outcome of \"not found\" means we haven't found the audit's results published.\n",
            "**What these tables don't show.** A confirmed outcome here means the audit's own check "
            "passed; it is not yet a public demonstration that the outcome is right. In particular:\n",
-           "- **The data audited, fixed before the draw.** Except where a state's page says otherwise "
-           "(Georgia, for example, posted hashes of its manifests and batch totals before its draw and "
-           "the files after), we did not find the data being audited (ballot manifests, batch tallies "
+           "- **The data audited, fixed before the draw.** Except where a state's page says otherwise, "
+           "we did not find the data being audited (ballot manifests, batch tallies "
            "or cast vote records) published, or committed to with hashes, before the random draw. "
+           "(Georgia posted hashes of its manifests and batch totals about 1 hour 50 minutes after its "
+           "dice roll began: before the hand counts, but after the seed was known.) "
            "Without that, the public can't confirm that the sample was checked against the results "
            "as they stood before anyone knew which ballots would be drawn.",
            "- **Voter-verified paper.** An audit can only confirm what the paper records. In Georgia "

@@ -397,6 +397,95 @@ Watched since 2026-12-22T19:06:18Z.
 | Changed at (UTC) | sha256 | Copy |
 |---|---|---|
 | 2026-12-22T19:06:18Z | `bd3ed59f4493717a…` | [20261222T190618Z.html](captures/ct-sots-press-releases/20261222T190618Z.html) |
+| 2026-12-22T19:36:58Z | `0588957e15fa04fa…` | [20261222T193658Z.html](captures/ct-sots-press-releases/20261222T193658Z.html) |
+| 2026-12-22T20:07:22Z | `e7b30991d885f31a…` | [20261222T200722Z.html](captures/ct-sots-press-releases/20261222T200722Z.html) |
+| 2026-12-22T20:37:37Z | `c6f6ff00433d3310…` | [20261222T203737Z.html](captures/ct-sots-press-releases/20261222T203737Z.html) |
+| 2026-12-22T21:08:10Z | `e49c4cd537289266…` | [20261222T210810Z.html](captures/ct-sots-press-releases/20261222T210810Z.html) |
+| 2026-12-22T21:38:24Z | `b80aa72ccc78bee0…` | [20261222T213824Z.html](captures/ct-sots-press-releases/20261222T213824Z.html) |
+| 2026-12-22T22:08:28Z | `de715a8117c13d7a…` | [20261222T220828Z.html](captures/ct-sots-press-releases/20261222T220828Z.html) |
+| 2026-12-22T22:38:35Z | `7b384eaee069257e…` | [20261222T223835Z.html](captures/ct-sots-press-releases/20261222T223835Z.html) |
+| 2026-12-23T00:10:05Z | `e0a8f1501fb49b8d…` | [20261223T001005Z.html](captures/ct-sots-press-releases/20261223T001005Z.html) |
+| 2026-12-23T00:40:13Z | `89ebc191c925ea9c…` | [20261223T004013Z.html](captures/ct-sots-press-releases/20261223T004013Z.html) |
+| 2026-12-23T02:12:17Z | `2e1d898479d8947f…` | [20261223T021217Z.html](captures/ct-sots-press-releases/20261223T021217Z.html) |
+| 2026-12-23T02:42:32Z | `9c73e005c892c16d…` | [20261223T024232Z.html](captures/ct-sots-press-releases/20261223T024232Z.html) |
+| 2026-12-23T06:13:21Z | `8470de73c50947b4…` | [20261223T061321Z.html](captures/ct-sots-press-releases/20261223T061321Z.html) |
+| 2026-12-23T09:44:01Z | `60caef0816cd25d5…` | [20261223T094401Z.html](captures/ct-sots-press-releases/20261223T094401Z.html) |
+| 2026-12-23T10:14:04Z | `2fca7ffb5c2c0fd6…` | [20261223T101404Z.html](captures/ct-sots-press-releases/20261223T101404Z.html) |
+| 2026-12-23T10:44:11Z | `ea05094264a6c090…` | [20261223T104411Z.html](captures/ct-sots-press-releases/20261223T104411Z.html) |
+| 2026-12-23T12:15:27Z | `5a4405205a063bca…` | [20261223T121527Z.html](captures/ct-sots-press-releases/20261223T121527Z.html) |
+| 2026-12-23T12:45:32Z | `6abf2c8b98e4c79e…` | [20261223T124532Z.html](captures/ct-sots-press-releases/20261223T124532Z.html) |
+| 2026-12-23T16:17:26Z | `2171f479adcfb05e…` | [20261223T161726Z.html](captures/ct-sots-press-releases/20261223T161726Z.html) |
+| 2026-12-23T17:47:51Z | `3f3c789ec4c5cbf6…` | [20261223T174751Z.html](captures/ct-sots-press-releases/20261223T174751Z.html) |
+| 2026-12-23T18:17:55Z | `4bde385c3cc23fc2…` | [20261223T181755Z.html](captures/ct-sots-press-releases/20261223T181755Z.html) |
+| 2026-12-23T19:48:10Z | `f517e98be421e7d7…` | [20261223T194810Z.html](captures/ct-sots-press-releases/20261223T194810Z.html) |
+| 2026-12-23T20:18:17Z | `412862a525c28c30…` | [20261223T201817Z.html](captures/ct-sots-press-releases/20261223T201817Z.html) |
+| 2026-12-23T20:48:21Z | `23fca0537a52d189…` | [20261223T204821Z.html](captures/ct-sots-press-releases/20261223T204821Z.html) |
+| 2026-12-24T12:24:15Z | `5106ddc228a035f2…` | [20261224T122415Z.html](captures/ct-sots-press-releases/20261224T122415Z.html) |
+| 2026-12-24T13:55:53Z | `c0a8372b8a4b075d…` | [20261224T135553Z.html](captures/ct-sots-press-releases/20261224T135553Z.html) |
+| 2026-12-24T15:26:10Z | `5b9700cda6c9bf09…` | [20261224T152610Z.html](captures/ct-sots-press-releases/20261224T152610Z.html) |
+| 2026-12-24T16:56:32Z | `e3a023301cbd7319…` | [20261224T165632Z.html](captures/ct-sots-press-releases/20261224T165632Z.html) |
+| 2026-12-24T18:26:44Z | `b298dc95583a740e…` | [20261224T182644Z.html](captures/ct-sots-press-releases/20261224T182644Z.html) |
+| 2026-12-24T18:56:51Z | `dadd8a2cee7906e3…` | [20261224T185651Z.html](captures/ct-sots-press-releases/20261224T185651Z.html) |
+| 2026-12-24T19:26:57Z | `58b7ec191e8e4eec…` | [20261224T192657Z.html](captures/ct-sots-press-releases/20261224T192657Z.html) |
+| 2026-12-24T19:57:03Z | `dbaf94509acde8fa…` | [20261224T195703Z.html](captures/ct-sots-press-releases/20261224T195703Z.html) |
+| 2026-12-24T20:27:09Z | `bc734b1a2171cdef…` | [20261224T202709Z.html](captures/ct-sots-press-releases/20261224T202709Z.html) |
+| 2026-12-24T20:57:13Z | `2e6820fc15850588…` | [20261224T205713Z.html](captures/ct-sots-press-releases/20261224T205713Z.html) |
+| 2026-12-24T21:27:23Z | `0d5ac9db7230280b…` | [20261224T212723Z.html](captures/ct-sots-press-releases/20261224T212723Z.html) |
+| 2026-12-25T00:58:56Z | `67e586aec97bc8ad…` | [20261225T005856Z.html](captures/ct-sots-press-releases/20261225T005856Z.html) |
+| 2026-12-25T01:30:30Z | `24f5c7fcbf482da3…` | [20261225T013030Z.html](captures/ct-sots-press-releases/20261225T013030Z.html) |
+| 2026-12-25T05:01:09Z | `a51662396aa988c6…` | [20261225T050109Z.html](captures/ct-sots-press-releases/20261225T050109Z.html) |
+| 2026-12-25T05:31:17Z | `05832f858414c4f0…` | [20261225T053117Z.html](captures/ct-sots-press-releases/20261225T053117Z.html) |
+| 2026-12-25T06:01:20Z | `ef645fa491dd892e…` | [20261225T060120Z.html](captures/ct-sots-press-releases/20261225T060120Z.html) |
+| 2026-12-25T06:31:23Z | `8483ba5f885fbb4c…` | [20261225T063123Z.html](captures/ct-sots-press-releases/20261225T063123Z.html) |
+| 2026-12-25T07:01:29Z | `3e319ee183e32029…` | [20261225T070129Z.html](captures/ct-sots-press-releases/20261225T070129Z.html) |
+| 2026-12-25T07:31:35Z | `abf7b65348230069…` | [20261225T073135Z.html](captures/ct-sots-press-releases/20261225T073135Z.html) |
+| 2026-12-25T15:05:01Z | `b447b30c74cbe87e…` | [20261225T150501Z.html](captures/ct-sots-press-releases/20261225T150501Z.html) |
+| 2026-12-25T15:35:04Z | `66d1f6c80c38b5c6…` | [20261225T153504Z.html](captures/ct-sots-press-releases/20261225T153504Z.html) |
+| 2026-12-26T04:34:07Z | `ace079798ab65909…` | [20261226T043407Z.html](captures/ct-sots-press-releases/20261226T043407Z.html) |
+| 2026-12-26T05:04:29Z | `47e8915b961bb227…` | [20261226T050429Z.html](captures/ct-sots-press-releases/20261226T050429Z.html) |
+| 2026-12-26T05:34:32Z | `319de8f73404214b…` | [20261226T053432Z.html](captures/ct-sots-press-releases/20261226T053432Z.html) |
+| 2026-12-26T06:04:35Z | `4562a9612fb1d399…` | [20261226T060435Z.html](captures/ct-sots-press-releases/20261226T060435Z.html) |
+| 2026-12-26T06:34:38Z | `1e1413706c182a12…` | [20261226T063438Z.html](captures/ct-sots-press-releases/20261226T063438Z.html) |
+| 2026-12-26T07:04:42Z | `bcd5b19ac8059f3b…` | [20261226T070442Z.html](captures/ct-sots-press-releases/20261226T070442Z.html) |
+| 2026-12-26T08:34:49Z | `a884ffd7a2fefeeb…` | [20261226T083449Z.html](captures/ct-sots-press-releases/20261226T083449Z.html) |
+| 2026-12-26T10:04:56Z | `bee6810db473bb47…` | [20261226T100456Z.html](captures/ct-sots-press-releases/20261226T100456Z.html) |
+| 2026-12-26T13:35:08Z | `8a652e82595d8e72…` | [20261226T133508Z.html](captures/ct-sots-press-releases/20261226T133508Z.html) |
+| 2026-12-26T14:05:11Z | `f0d79d854ac60286…` | [20261226T140511Z.html](captures/ct-sots-press-releases/20261226T140511Z.html) |
+| 2026-12-26T14:35:14Z | `68d163a76a7699eb…` | [20261226T143514Z.html](captures/ct-sots-press-releases/20261226T143514Z.html) |
+| 2026-12-26T15:05:17Z | `42b903e24e5a4704…` | [20261226T150517Z.html](captures/ct-sots-press-releases/20261226T150517Z.html) |
+| 2026-12-26T16:38:44Z | `0f78d5abed4eb54c…` | [20261226T163844Z.html](captures/ct-sots-press-releases/20261226T163844Z.html) |
+| 2026-12-26T17:09:06Z | `772872ee00aff151…` | [20261226T170906Z.html](captures/ct-sots-press-releases/20261226T170906Z.html) |
+| 2026-12-26T17:39:10Z | `5ad0e07a5d3c993d…` | [20261226T173910Z.html](captures/ct-sots-press-releases/20261226T173910Z.html) |
+| 2026-12-26T18:09:16Z | `f778c1d5d44a4849…` | [20261226T180916Z.html](captures/ct-sots-press-releases/20261226T180916Z.html) |
+| 2026-12-26T18:39:19Z | `5f490426a3a7658a…` | [20261226T183919Z.html](captures/ct-sots-press-releases/20261226T183919Z.html) |
+| 2026-12-27T02:09:44Z | `19d9baefcdcfaee6…` | [20261227T020944Z.html](captures/ct-sots-press-releases/20261227T020944Z.html) |
+| 2026-12-27T02:39:47Z | `bfb4984b6213ad07…` | [20261227T023947Z.html](captures/ct-sots-press-releases/20261227T023947Z.html) |
+| 2026-12-27T03:09:50Z | `b16e3545fff09903…` | [20261227T030950Z.html](captures/ct-sots-press-releases/20261227T030950Z.html) |
+| 2026-12-27T03:39:54Z | `dfc888daaf8a78d6…` | [20261227T033954Z.html](captures/ct-sots-press-releases/20261227T033954Z.html) |
+| 2026-12-27T04:09:57Z | `33083edc93b9129c…` | [20261227T040957Z.html](captures/ct-sots-press-releases/20261227T040957Z.html) |
+| 2026-12-27T04:43:32Z | `cf89bac2164ec1e2…` | [20261227T044332Z.html](captures/ct-sots-press-releases/20261227T044332Z.html) |
+| 2026-12-27T05:13:54Z | `2ef96020e3d1c4a8…` | [20261227T051354Z.html](captures/ct-sots-press-releases/20261227T051354Z.html) |
+| 2026-12-27T05:43:57Z | `42365a49592fd835…` | [20261227T054357Z.html](captures/ct-sots-press-releases/20261227T054357Z.html) |
+| 2026-12-27T21:18:09Z | `6f83688191521be4…` | [20261227T211809Z.html](captures/ct-sots-press-releases/20261227T211809Z.html) |
+| 2026-12-27T21:48:12Z | `e92fa304e94e4503…` | [20261227T214812Z.html](captures/ct-sots-press-releases/20261227T214812Z.html) |
+| 2026-12-27T23:18:19Z | `5468c5771743b8f7…` | [20261227T231819Z.html](captures/ct-sots-press-releases/20261227T231819Z.html) |
+| 2026-12-28T00:48:26Z | `e0d34fa5a11818cf…` | [20261228T004826Z.html](captures/ct-sots-press-releases/20261228T004826Z.html) |
+| 2026-12-28T01:18:29Z | `1c32ff5d005d6d80…` | [20261228T011829Z.html](captures/ct-sots-press-releases/20261228T011829Z.html) |
+| 2026-12-28T01:48:32Z | `7cc87f999fcd4474…` | [20261228T014832Z.html](captures/ct-sots-press-releases/20261228T014832Z.html) |
+| 2026-12-28T17:26:36Z | `9127a75f50c7e32b…` | [20261228T172636Z.html](captures/ct-sots-press-releases/20261228T172636Z.html) |
+| 2026-12-28T17:56:40Z | `50ea95ed9f1703c3…` | [20261228T175640Z.html](captures/ct-sots-press-releases/20261228T175640Z.html) |
+| 2026-12-28T18:26:43Z | `51f6e565055e98a9…` | [20261228T182643Z.html](captures/ct-sots-press-releases/20261228T182643Z.html) |
+| 2026-12-28T18:56:47Z | `37b0538951e4a36b…` | [20261228T185647Z.html](captures/ct-sots-press-releases/20261228T185647Z.html) |
+| 2026-12-29T02:27:16Z | `448c2a7ff570947d…` | [20261229T022716Z.html](captures/ct-sots-press-releases/20261229T022716Z.html) |
+| 2026-12-29T02:57:19Z | `96e27ecf6e067efc…` | [20261229T025719Z.html](captures/ct-sots-press-releases/20261229T025719Z.html) |
+| 2026-12-29T10:31:37Z | `a59e17cf2436ccdc…` | [20261229T103137Z.html](captures/ct-sots-press-releases/20261229T103137Z.html) |
+| 2026-12-29T11:01:40Z | `df36e25f3ca85621…` | [20261229T110140Z.html](captures/ct-sots-press-releases/20261229T110140Z.html) |
+| 2026-12-29T12:31:49Z | `78d9f53c304ae568…` | [20261229T123149Z.html](captures/ct-sots-press-releases/20261229T123149Z.html) |
+| 2026-12-29T14:02:00Z | `ec8c7256f342a180…` | [20261229T140200Z.html](captures/ct-sots-press-releases/20261229T140200Z.html) |
+| 2026-12-29T14:32:04Z | `f1d493eff72ed2a0…` | [20261229T143204Z.html](captures/ct-sots-press-releases/20261229T143204Z.html) |
+| 2026-12-29T15:02:08Z | `8bea6feff872aaac…` | [20261229T150208Z.html](captures/ct-sots-press-releases/20261229T150208Z.html) |
+| 2026-12-29T15:32:12Z | `07f6a481e01e28ca…` | [20261229T153212Z.html](captures/ct-sots-press-releases/20261229T153212Z.html) |
+| 2026-12-29T16:02:16Z | `c24fda56ce8e2128…` | [20261229T160216Z.html](captures/ct-sots-press-releases/20261229T160216Z.html) |
 
 ## CT: ct-uconn-audit-reports
 
@@ -409,6 +498,7 @@ Watched since 2026-12-22T19:06:21Z.
 | Changed at (UTC) | sha256 | Copy |
 |---|---|---|
 | 2026-12-22T19:06:21Z | `d40a982dda9717ad…` | [20261222T190621Z.html](captures/ct-uconn-audit-reports/20261222T190621Z.html) |
+| 2026-12-29T17:05:40Z | `1a0dce0ad682043a…` | [20261229T170540Z.html](captures/ct-uconn-audit-reports/20261229T170540Z.html) |
 
 ## DC: dc-2026-elections
 
@@ -535,6 +625,8 @@ Watched since 2026-11-12T05:24:55Z.
 | 2026-11-23T19:45:38Z | `e9366690ea36cc95…` | [20261123T194538Z.html](captures/ga-forsyth-elections/20261123T194538Z.html) |
 | 2026-11-30T20:26:55Z | `dcdc446e44b15f89…` | [20261130T202655Z.html](captures/ga-forsyth-elections/20261130T202655Z.html) |
 | 2026-12-14T21:43:27Z | `68bd0db8d420cf20…` | [20261214T214327Z.html](captures/ga-forsyth-elections/20261214T214327Z.html) |
+| 2026-12-26T16:36:36Z | `5a02ac2090102bc6…` | [20261226T163636Z.html](captures/ga-forsyth-elections/20261226T163636Z.html) |
+| 2026-12-28T20:26:54Z | `7cf6f0deb1e91b70…` | [20261228T202654Z.html](captures/ga-forsyth-elections/20261228T202654Z.html) |
 
 ## GA: ga-forsyth-rla-notice
 
@@ -848,6 +940,7 @@ Watched since 2026-11-10T15:17:26Z.
 | 2026-11-20T22:37:17Z | `34ad3962cd616b73…` | [20261120T223717Z.html](captures/nc-election-results-releases/20261120T223717Z.html) |
 | 2026-11-23T19:45:03Z | `12282c0160a8a836…` | [20261123T194503Z.html](captures/nc-election-results-releases/20261123T194503Z.html) |
 | 2026-11-30T20:26:16Z | `d53f8e37e8cfb988…` | [20261130T202616Z.html](captures/nc-election-results-releases/20261130T202616Z.html) |
+| 2026-12-22T23:09:06Z | `b0bd92262642dd62…` | [20261222T230906Z.html](captures/nc-election-results-releases/20261222T230906Z.html) |
 
 ## NC: nc-post-election-audits
 
@@ -896,6 +989,8 @@ Watched since 2026-12-22T17:35:26Z.
 | Changed at (UTC) | sha256 | Copy |
 |---|---|---|
 | 2026-12-22T17:35:26Z | `605e9b34519fc258…` | [20261222T173526Z.html](captures/ne-sos-news-releases/20261222T173526Z.html) |
+| 2026-12-23T21:18:25Z | `b89f8d4f3cfb9650…` | [20261223T211825Z.html](captures/ne-sos-news-releases/20261223T211825Z.html) |
+| 2026-12-23T21:48:38Z | `5467d9ddee7a64f9…` | [20261223T214838Z.html](captures/ne-sos-news-releases/20261223T214838Z.html) |
 
 ## NM: nm-election-audits
 
@@ -1223,6 +1318,7 @@ Watched since 2026-12-22T19:06:34Z.
 | Changed at (UTC) | sha256 | Copy |
 |---|---|---|
 | 2026-12-22T19:06:34Z | `4b77b527a398f1c9…` | [20261222T190634Z.html](captures/vt-results-data/20261222T190634Z.html) |
+| 2026-12-29T05:01:14Z | `d2524a4df4b3757d…` | [20261229T050114Z.html](captures/vt-results-data/20261229T050114Z.html) |
 
 ## WA: wa-king-observing
 

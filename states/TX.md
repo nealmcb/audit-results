@@ -11,7 +11,8 @@ title: Texas
 ## Texas's first statewide risk-limiting audit: questions and answers
 
 The November 3, 2026 general election is the first in which Texas runs a statewide risk-limiting
-audit (RLA), as required by laws passed in 2021 (SB 1 and SB 598). These answers draw on the
+audit (RLA). A 2021 law, SB 598, required it for statewide contests in elections after August 31,
+2026, and SB 827 of 2025 extended it to every county. These answers draw on the
 Secretary of State's [November 16 release](https://www.sos.state.tx.us/about/newsreleases/2026/111626.shtml)
 and the livestreamed seed meeting of November 18. Corrections are welcome.
 
@@ -136,7 +137,7 @@ for how observers can fix the evidence in time before an audit.
 ### Main audit period (Nov 10–24)
 
 - **Wed Nov 18**: Secretary of State generates the RLA's random seed, livestreamed 2:30 pm CT (20:30 UTC) ([YouTube](https://www.youtube.com/live/aPkAeLzbxVg)); the contest audited is U.S. Senate. Seed: 55781838668306731400 (shown on the livestream as 55781 83866 83067 31400), 20 digits from dice rolls called out and repeated, rolled 20:33–20:37 UTC and read back at 20:38 UTC; the audit uses Arlo, and the Secretary of State's staff noted that anyone can run the same open-source software with the same seed to get the same selection ([livestream](https://www.youtube.com/live/aPkAeLzbxVg)). · _official ([SOS release, Nov 16](https://www.sos.state.tx.us/about/newsreleases/2026/111626.shtml))_. Texas's first statewide RLA. YouTube shows the start in each viewer's own time zone, e.g. 1:30 pm in Mountain time
-- **Nov 19–20**: First risk-limiting audit under SB 827. · _official (SOS training deck)_. At the seed meeting the Secretary of State's office said counties do the audit over the next one to two days, pulling the selected ballots and reporting back, and that the results will be posted on the SOS website once reviewed
+- **Nov 19–20**: First statewide risk-limiting audit (SB 598 of 2021, as amended by SB 827 of 2025). · _official (SOS training deck)_. At the seed meeting the Secretary of State's office said counties do the audit over the next one to two days, pulling the selected ballots and reporting back, and that the results will be posted on the SOS website once reviewed
 - **Fri Nov 20**: RLA of U.S. Senate completed: risk limit (10%) met in round 1, measured risk under 1% (p = 0.0048). A ballot-polling audit of 1,200 ballots drawn from all 254 counties: Paxton 494, Talarico 613, Brown 20, and 7 ballots not found, counted for the loser. · _official ([Secretary of State's email to county officials, Nov 20](https://content.govdelivery.com/accounts/TXSOS/bulletins/4339384), with [Arlo's audit report](https://content.govdelivery.com/attachments/TXSOS/2026/11/20/file_attachments/3866638/audit-report-Texas-November-3-2026-General-Election-2026-11-20T1544Z.xlsx); copies in the evidence folder)_. The report's "Total Ballots Cast", 10,722,383, is the number of ballot sheets in the manifests. In the posted spreadsheet the seed is stored as a number, which rounds it to 55781838668306702000; the seed rolled was 55781838668306731400
 
 _Not yet confirmed by an official source:_
@@ -146,7 +147,7 @@ _Not yet confirmed by an official source:_
 ### Full calendar, Nov 10 – Jan 2027
 
 - **Nov 18**: RLA seed generated, 2:30 pm CT (20:30 UTC), livestreamed; U.S. Senate contest; seed 55781838668306731400. · _official_. <https://www.sos.state.tx.us/about/newsreleases/2026/111626.shtml>
-- **Nov 19–20**: Risk-limiting audit (first under SB 827). · _official_. <https://www.sos.texas.gov/elections/forms/seminar/2026/planning-risk-limiting-audits.pdf>
+- **Nov 19–20**: First statewide risk-limiting audit (SB 598 of 2021, as amended by SB 827 of 2025). · _official_. <https://www.sos.texas.gov/elections/forms/seminar/2026/planning-risk-limiting-audits.pdf>
 - **Dec 3**: State canvass deadline; earliest hand count audit deadline. · _computed_. <https://capitol.texas.gov/tlodocs/89R/billtext/html/SB00827F.htm>
 
 ## Watched pages

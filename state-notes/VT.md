@@ -1,8 +1,8 @@
 ## The 2026 post-election audit
 
 Vermont's Secretary of State audits a sample of towns after each general election
-([17 V.S.A. § 2493](https://legislature.vermont.gov/statutes/section/17/051/02493)), hand-counting
-every ballot and every contest in the towns drawn. For November 3, 2026 the audit was held December 1
+([17 V.S.A. § 2493](https://legislature.vermont.gov/statutes/section/17/051/02493)), re-counting
+every ballot and every contest in the towns drawn on its own auditing machines. For November 3, 2026 the audit was held December 1
 in Montpelier, after the November 10 canvass, in seven towns: Jericho, Johnson, Milton, Rochester,
 Tinmouth, Waterford and Weathersfield. The Secretary of State posted each town's comparison of
 reported and audited votes on December 7, linked from the

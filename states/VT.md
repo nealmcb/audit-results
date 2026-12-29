@@ -11,8 +11,8 @@ title: Vermont
 ## The 2026 post-election audit
 
 Vermont's Secretary of State audits a sample of towns after each general election
-([17 V.S.A. § 2493](https://legislature.vermont.gov/statutes/section/17/051/02493)), hand-counting
-every ballot and every contest in the towns drawn. For November 3, 2026 the audit was held December 1
+([17 V.S.A. § 2493](https://legislature.vermont.gov/statutes/section/17/051/02493)), re-counting
+every ballot and every contest in the towns drawn on its own auditing machines. For November 3, 2026 the audit was held December 1
 in Montpelier, after the November 10 canvass, in seven towns: Jericho, Johnson, Milton, Rochester,
 Tinmouth, Waterford and Weathersfield. The Secretary of State posted each town's comparison of
 reported and audited votes on December 7, linked from the
@@ -37,11 +37,11 @@ Wanted: how and when the towns were selected, and explanations of the larger dif
 
 _Not yet confirmed by an official source:_
 
-- Tue Dec 1: Post-election audit, 9 am ET (14:00 UTC), House chamber, State House, Montpelier (streamed by [Orca Media](https://www.orcamedia.net/show/secretary-state-2026-statewide-general-election-audit-live)): every ballot from seven randomly selected towns (Rochester, Johnson, Tinmouth, Weathersfield, Waterford, Milton, Jericho) hand-counted for every race. The Secretary of State reported no major differences from the towns' original counts ([WCAX, Dec 2](https://www.wcax.com/2026/12/02/vermont-election-audit-finds-no-major-differences-vote-counts/)); no town-by-town results found yet. · _news (WCAX, Nov 30 and Dec 2)_. <https://www.wcax.com/2026/11/30/ballots-7-vt-towns-be-hand-checked-post-election-audit/>
+- Tue Dec 1: Post-election audit, 9 am ET (14:00 UTC), House chamber, State House, Montpelier (streamed by [Orca Media](https://www.orcamedia.net/show/secretary-state-2026-statewide-general-election-audit-live)): every ballot from seven randomly selected towns (Rochester, Johnson, Tinmouth, Weathersfield, Waterford, Milton, Jericho) re-counted for every race on auditing machines. The Secretary of State reported no major differences from the towns' original counts ([WCAX, Dec 2](https://www.wcax.com/2026/12/02/vermont-election-audit-finds-no-major-differences-vote-counts/)); the town-by-town comparisons were posted December 7. · _news (WCAX, Nov 30 and Dec 2)_. <https://www.wcax.com/2026/11/30/ballots-7-vt-towns-be-hand-checked-post-election-audit/>
 
 ## Watched pages
 
-- <https://sos.vermont.gov/elections/election-info-resources/elections-results-data> (Vermont results and audit comparisons; fetched regularly; 1 saved copy)
+- <https://sos.vermont.gov/elections/election-info-resources/elections-results-data> (Vermont results and audit comparisons; fetched regularly; 2 saved copies)
 
 ## Data and sources
 

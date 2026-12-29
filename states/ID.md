@@ -35,7 +35,8 @@ by November 30, 24 pages) covers 19,033 ballots:
 The report explains the cause of each difference and gives each county recommendations. It also
 records that during the canvass Bannock County found 333 ballots that had not been reported on
 election night, in a box still sealed, with a matching seal number, in a poll worker's vehicle; they
-were counted and added. As a result of the party-name marks, the Secretary of State will add
+were counted and added, and Latah County found that 2,343 early-voting ballots had been counted but
+left out of its election-night totals, and recounted; no outcome changed. As a result of the party-name marks, the Secretary of State will add
 guidance on how party designations appear on ballots to future ballot-design directives.
 
 Margins of the audited contests: not yet on hand.

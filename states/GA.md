@@ -46,7 +46,7 @@ manifests and of the machine-counted batch totals:
 The office promised to publish the files themselves when the audit completed, and it did: with its
 [November 19 release](https://sos.ga.gov/news/historic-number-risk-limiting-audits-confirm-election-outcomes)
 it posted the ballot manifests and machine batch totals as zip files, and both match these hashes
-byte for byte, so anyone can now check the hand counts against totals fixed before the audit. That
+byte for byte, so anyone can now check the hand counts against totals fixed before the hand counts. That
 is a commitment few states make, and Georgia kept it. (The posting times come from the posts'
 status IDs; the thread, the files and their hashes are in `evidence/GA/`.)
 
@@ -144,7 +144,7 @@ _Not yet confirmed by an official source:_
 - <https://www.crawfordcountyga.org/notice-risk-limiting-audit-4/> (county count Nov 13; fetched regularly; 7 saved copies)
 - <https://www.gwinnettcounty.com/documents/d/gwinnett-county/notice-november-3-general-special-election-risk-limiting-ballot-image-audit?download=true> (county RLA notice: starts Nov 12, 12 pm; fetched regularly; 1 saved copy)
 - <https://forsythco.b-cdn.net/app/uploads/2026/11/Public-Notice-of-RLA-11-03-26-General-General-Election-Special-Elections-UA-1.pdf> (county RLA notice: starts Nov 12, 1 pm; fetched regularly; 1 saved copy)
-- <https://www.forsythco.com/government/departments/voter-registrations-elections/current-upcoming-elections/> (RLA results to be posted here; fetched regularly; 6 saved copies)
+- <https://www.forsythco.com/government/departments/voter-registrations-elections/current-upcoming-elections/> (RLA results to be posted here; fetched regularly; 8 saved copies)
 - <https://www.augustaga.gov/m/newsflash/Home/Detail/4291> (county RLA notice: starts Nov 13, 9 am; fetched regularly; 14 saved copies)
 - <https://www.cobbcounty.gov/news/cobb-county-certifies-results-november-3-general-electionspecial-election> (audits Nov 13, 16, 17; enhanced ballot-image audit; fetched regularly; 1 saved copy)
 - <https://www.claytoncountyga.gov/news/risk-limiting-audit-november-3-2026-general-election/> (county RLA notice: starts Nov 12, 12 pm; [turns away automatic capture](../access.md); 0 saved copies)

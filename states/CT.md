@@ -45,8 +45,8 @@ Wanted: the audit results, the offices audited, and the 2026 pilot.
 
 ## Watched pages
 
-- <https://portal.ct.gov/sots/press-releases/2026-press-releases> (Secretary of the State releases: audit results, the RLA pilot; fetched regularly; 1 saved copy)
-- <https://voter.engr.uconn.edu/audits-2/> (UConn VoTeR Center's audit analyses; fetched regularly; 1 saved copy)
+- <https://portal.ct.gov/sots/press-releases/2026-press-releases> (Secretary of the State releases: audit results, the RLA pilot; fetched regularly; 90 saved copies)
+- <https://voter.engr.uconn.edu/audits-2/> (UConn VoTeR Center's audit analyses; fetched regularly; 2 saved copies)
 
 ## Data and sources
 
