@@ -1,6 +1,6 @@
 ---
 layout: default
-title: Colorado: opportunistic contests
+title: "Colorado: opportunistic contests"
 ---
 
 

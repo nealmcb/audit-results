@@ -80,6 +80,9 @@ _Not yet confirmed by an official source:_
 Articles and posts from the site's [news log](../news.md), newest first. They are leads, not evidence: the dates above rest on official sources where we have them.
 
 - 2026-12-22 · Cedar County News: [Hand-counted election audit finds low error rate with Nebraska's voting machines](https://www.hartington.net/node/15697)
+- 2026-12-22 · KETV: ['Haven't found fraud': Get the Facts on Nebraska's election security](https://www.ketv.com/article/havent-found-fraud-get-the-facts-on-nebraskas-election-security/62722364)
+- 2026-12-22 · Nebraska Public Media: [Nebraska Board of Canvassers certifies election results](https://nebraskapublicmedia.org/en/news/news-articles/nebraska-board-of-canvassers-certifies-election-results/)
+- 2026-12-22 · Chadron Radio: [Scott Petersen Calls on Secretary of State Bob Evnen to Conduct a Full Hand Count of Ballots in the Secretary of State Race](https://chadronradio.com/scott-petersen-calls-on-secretary-of-state-bob-evnen-to-conduct-a-full-hand-count-of-ballots-in-the-secretary-of-state-race/)
 - 2026-12-01 · WOWT: [Nebraska officials certify 2026 general election in 4-1 vote](https://www.wowt.com/2026/12/01/nebraska-officials-certify-2026-general-election-4-1-vote/)
 - 2026-11-20 · WOWT: [Mandatory audit of Lancaster County general election completed](https://www.wowt.com/2026/11/20/mandatory-audit-lancaster-county-general-election-completed/)
 - 2026-11-17 · KLKN: [Multiple ballots to be hand counted for the Mandatory Manual Audit](https://www.klkntv.com/multiple-ballots-to-be-hand-counted-for-the-mandatory-manual-audit/)

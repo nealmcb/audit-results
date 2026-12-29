@@ -47,6 +47,8 @@ STATES = {
 
 
 def front(title):
+    if ": " in title:   # YAML needs quotes around a value that contains a colon
+        title = f'"{title}"'
     return f"---\nlayout: default\ntitle: {title}\n---\n\n"
 
 

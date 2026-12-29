@@ -8,15 +8,23 @@ title: News
 
 Articles and official posts about post-election audits of the November 3, 2026 general election, newest first, from Google Alerts and our own searches. State tags link to the state pages.
 
+## 2026-12-23
+
+- **[Georgia should move to hand-marked paper ballots, report says](https://www.ajc.com/politics/2026/12/georgia-should-move-to-hand-marked-paper-ballots-report-says/)**, Atlanta Journal-Constitution. [GA](states/GA.md)
+
 ## 2026-12-22
 
 - **[Hand-counted election audit finds low error rate with Nebraska's voting machines](https://www.hartington.net/node/15697)**, Cedar County News. [NE](states/NE.md)
+- **['Haven't found fraud': Get the Facts on Nebraska's election security](https://www.ketv.com/article/havent-found-fraud-get-the-facts-on-nebraskas-election-security/62722364)**, KETV. _Published 2024-10-28 03:30 UTC; copy kept 2026-12-22 17:30 UTC._ [NE](states/NE.md)
+- **[Nebraska Board of Canvassers certifies election results](https://nebraskapublicmedia.org/en/news/news-articles/nebraska-board-of-canvassers-certifies-election-results/)**, Nebraska Public Media. _copy kept 2026-12-22 17:30 UTC._ [NE](states/NE.md)
+- **[Scott Petersen Calls on Secretary of State Bob Evnen to Conduct a Full Hand Count of Ballots in the Secretary of State Race](https://chadronradio.com/scott-petersen-calls-on-secretary-of-state-bob-evnen-to-conduct-a-full-hand-count-of-ballots-in-the-secretary-of-state-race/)**, Chadron Radio. [NE](states/NE.md)
 
 ## 2026-12-18
 
 - **[Negative Votes: The Unexplained Arithmetic of Election Night, Part Two › American Greatness](https://amgreatness.com/2026/12/18/negative-votes-the-unexplained-arithmetic-of-election-night-part-two/)**, American Greatness. States should adopt routine risk-limiting audits of paper ballots, which test the tabulation itself rather than the reporting of it. Michigan's ... _Published 2026-12-18 07:00 UTC; copy kept 2026-12-18 17:18 UTC._ [MI](states/MI.md)
 - **[2 more Lucas County elections board members resign](https://www.toledoblade.com/local/politics/2026/12/18/lucas-county-elections-board-members-resign/stories/20261218093)**, Toledo Blade. _Published 2026-12-18 15:11 (no time zone); copy kept 2026-12-19 16:28 UTC._ [OH](states/OH.md)
 - **[Remaining three Lucas County Board of Elections members submit resignations](https://www.yahoo.com/news/politics/articles/remaining-three-lucas-county-board-205114981.html)**, Yahoo News. _Published 2026-12-18 20:51 UTC; copy kept 2026-12-19 16:28 UTC._ [OH](states/OH.md)
+- **[Ashley Reichert Delivers a Perfect Hand-Count Audit](https://www.wisconsinrightnow.com/ashley-reichert-hand-count-audit-zero-variance/)**, Wisconsin Right Now. [WI](states/WI.md)
 
 ## 2026-12-17
 

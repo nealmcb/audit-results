@@ -57,5 +57,5 @@ title: States
 | [Virginia](VA.md) | 5 | 1 |
 | [Washington](WA.md) | 5 | 2 |
 | [West Virginia](WV.md) | 1 | 0 |
-| [Wisconsin](WI.md) | 4 | 2 |
+| [Wisconsin](WI.md) | 5 | 2 |
 | [Wyoming](WY.md) | 3 | 0 |

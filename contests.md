@@ -64,7 +64,7 @@ These are the elements of [evidence-based elections](https://www.stat.berkeley.e
 | <a href="#vermont">Vermont</a> | every contest | re-count of all ballots on the Secretary of State's auditing machines (17 V.S.A. 2493) |  |  | 7 towns |
 | <a href="#virginia">Virginia</a> | 1 | batch comparison | 10% |  |   |
 | <a href="#washington">Washington</a> | 6 | ballot comparison (Arlo) | 5% |  |   |
-| <a href="#wisconsin">Wisconsin</a> | 5 | voting equipment audit; voting equipment audit (hand count of the selected reporting units) |  |  | 3–375 reporting units; wards |
+| <a href="#wisconsin">Wisconsin</a> | 7 | full hand count; voting equipment audit; voting equipment audit (hand count of the selected reporting units) |  |  | 3–71,166 ballots; reporting units; wards |
 | <a href="#wyoming">Wyoming</a> | 8 | hand count (SF 113, about 5% of Election Day ballots) |  |  | 2 polling places; precincts |
 
 </div>
@@ -1023,19 +1023,23 @@ Sources: <https://www.sos.wa.gov/elections/data-research/election-technology/pos
 | Contest | Where | How chosen | Margin (votes) | Diluted margin | Sample | Outcome |
 |---|---|---|---|---|---|---|
 | the Commission's four contests (Governor, Attorney General, State Senator or Sheriff, Assembly), in its wards | City of Madison | random draw<sup><a href="#wi-1">1</a></sup> |  |  | 3 wards | not found |
-| Governor and Lieutenant Governor | statewide (375 reporting units in 72 counties) | random draw of reporting units<sup><a href="#wi-2">2</a></sup> |  |  | 375 reporting units | pending (no results posted) |
-| Attorney General | statewide (375 reporting units in 72 counties) | random draw of reporting units<sup><a href="#wi-2">2</a></sup> |  |  | 375 reporting units | pending (no results posted) |
+| Governor and Lieutenant Governor | statewide (375 reporting units in 72 counties) | random draw of reporting units<sup><a href="#wi-2">2</a></sup> | 213,191 | 8.0% | 375 reporting units | pending (no results posted) |
+| Attorney General | statewide (375 reporting units in 72 counties) | random draw of reporting units<sup><a href="#wi-2">2</a></sup> | 246,914 | 9.3% | 375 reporting units | pending (no results posted) |
 | State Senator (Sheriff where no Senate race) | statewide (375 reporting units in 72 counties) | random draw of reporting units<sup><a href="#wi-2">2</a></sup> |  |  | 375 reporting units | pending (no results posted) |
 | Representative to the Assembly | statewide (375 reporting units in 72 counties) | random draw of reporting units<sup><a href="#wi-2">2</a></sup> |  |  | 375 reporting units | pending (no results posted) |
+| Governor and Lieutenant Governor | Washington County | all ballots<sup><a href="#wi-3">3</a></sup> | 213,191 | 8.0% | 71,166 ballots (71,166 ballots) | matched<sup><a href="#wi-4">4</a></sup> |
+| Attorney General | Washington County | all ballots<sup><a href="#wi-3">3</a></sup> | 246,914 | 9.3% | 71,166 ballots (71,166 ballots) | matched<sup><a href="#wi-4">4</a></sup> |
 
 </div>
 
 <div class="table-notes">
 <p id="wi-1"><sup>1</sup> random draw (by the Wisconsin Elections Commission)</p>
 <p id="wi-2"><sup>2</sup> random draw of reporting units (10% statewide, by Commission staff, Nov 4)</p>
+<p id="wi-3"><sup>3</sup> all ballots (voluntary county audit)</p>
+<p id="wi-4"><sup>4</sup> hand count matched the machine results with no differences, per the county</p>
 </div>
 
-Sources: <https://elections.wi.gov/2026-audit>, <https://www.cityofmadison.com/city-hall/committees/meeting-schedule/documents/agendas/Public%20Notice_1.pdf>
+Sources: <https://elections.wi.gov/2026-audit>, <https://www.cityofmadison.com/city-hall/committees/meeting-schedule/documents/agendas/Public%20Notice_1.pdf>, <https://www.wisconsinrightnow.com/ashley-reichert-hand-count-audit-zero-variance/>
 
 ## Wyoming
 
