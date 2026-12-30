@@ -41,7 +41,7 @@ _Not yet confirmed by an official source:_
 
 ## Watched pages
 
-- <https://sos.vermont.gov/elections/election-info-resources/elections-results-data> (Vermont results and audit comparisons; fetched regularly; 2 saved copies)
+- <https://sos.vermont.gov/elections/election-info-resources/elections-results-data> (Vermont results and audit comparisons; fetched regularly; 3 saved copies)
 
 ## Data and sources
 

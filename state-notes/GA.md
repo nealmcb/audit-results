@@ -109,18 +109,38 @@ in December for a new statewide voting system in time for 2028. Several of them 
 audits:
 
 - **Hand-marked paper ballots by default**, with an accessible ballot-marking device by voter choice,
-  and an official count taken from the marks or text voters can read.
+  and an official count taken from the marks or text voters can read. Voters would be asked to review
+  their selections on paper before casting.
 - **Evidence in the counties' hands:** ballot manifests, batch totals, adjudication histories, and
   documented exports of cast vote records and ballot images.
 - **Checks against the paper:** bidders would have to demonstrate a hand recount and the independent
   verification of a reported contest from the paper.
 - **Finding an individual ballot:** each system's method of locating one for a comparison audit would
-  be described and scored. Comparing single ballots needs far smaller samples than the whole batches
-  Georgia counts now.
-- **Ballot secrecy:** files meant for public release would be tested for ways to link a ballot to a
-  voter.
+  be described and scored, one of the most useful ideas in the report. Comparing single ballots needs
+  far smaller samples than the whole batches Georgia counts now.
+- **Ballot anonymity:** files for public release would be tested for ways to link a ballot to a voter
+  through order, timestamps or small groups.
 - **Reconciliation at the close of polls** of check-ins, ballots issued and replaced, and ballots
   accepted.
+
+Some points to work out as this moves toward legislation and procurement:
+
+- **Commit to the data before the draw.** The report doesn't say that all the data being audited, such
+  as ballot manifests, batch totals and cast vote records, or at least their hashes, should be public
+  before the random seed is drawn.
+- **Define "authorized audit access".** The report uses the phrase without saying who would be
+  authorized or what they alone could see. That could be a problem if it limits what the public can
+  check.
+- **Guard against ballot printing errors and attacks.** Ballots would be printed on demand, so a
+  faulty or compromised printer could change a contest or shift the marking targets. The report calls
+  for checks of ballot content and print alignment during voting; comparing samples with
+  independently approved ballot proofs would make those checks stronger.
+- **Weigh central scanning.** The report has voters feed ballots into precinct scanners. Collecting
+  them in ballot boxes and scanning them centrally, as Colorado does, means fewer machines to buy,
+  secure and maintain, and makes it easier to find individual ballots for an audit.
+- **Plan for changes to the election definition.** If ballot styles are revised during early voting,
+  the system should keep the earlier styles, each uniquely identified, rather than overwrite them, so
+  that every ballot can still be matched to the style it was printed from.
 
 These are recommendations; any new system still has to be funded and procured.
 

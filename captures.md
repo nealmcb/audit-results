@@ -486,6 +486,10 @@ Watched since 2026-12-22T19:06:18Z.
 | 2026-12-29T15:02:08Z | `8bea6feff872aaac…` | [20261229T150208Z.html](captures/ct-sots-press-releases/20261229T150208Z.html) |
 | 2026-12-29T15:32:12Z | `07f6a481e01e28ca…` | [20261229T153212Z.html](captures/ct-sots-press-releases/20261229T153212Z.html) |
 | 2026-12-29T16:02:16Z | `c24fda56ce8e2128…` | [20261229T160216Z.html](captures/ct-sots-press-releases/20261229T160216Z.html) |
+| 2026-12-29T19:59:36Z | `1b76bba0bc6cfeb7…` | [20261229T195936Z.html](captures/ct-sots-press-releases/20261229T195936Z.html) |
+| 2026-12-29T20:29:40Z | `58e67c0d5dcd8d0d…` | [20261229T202940Z.html](captures/ct-sots-press-releases/20261229T202940Z.html) |
+| 2026-12-29T20:59:43Z | `10d4af28d6e33a04…` | [20261229T205943Z.html](captures/ct-sots-press-releases/20261229T205943Z.html) |
+| 2026-12-29T21:29:53Z | `9dc184555b68eeec…` | [20261229T212953Z.html](captures/ct-sots-press-releases/20261229T212953Z.html) |
 
 ## CT: ct-uconn-audit-reports
 
@@ -1319,6 +1323,7 @@ Watched since 2026-12-22T19:06:34Z.
 |---|---|---|
 | 2026-12-22T19:06:34Z | `4b77b527a398f1c9…` | [20261222T190634Z.html](captures/vt-results-data/20261222T190634Z.html) |
 | 2026-12-29T05:01:14Z | `d2524a4df4b3757d…` | [20261229T050114Z.html](captures/vt-results-data/20261229T050114Z.html) |
+| 2026-12-29T20:59:50Z | `0d01e6b13b985c87…` | [20261229T205950Z.html](captures/vt-results-data/20261229T205950Z.html) |
 
 ## WA: wa-king-observing
 
