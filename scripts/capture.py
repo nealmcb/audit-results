@@ -18,7 +18,8 @@ Usage:
 With --loop, pages are fetched on an adaptive schedule (see interval_for): unchanged pages back off
 to every 12 hours, pages that always refuse to once a day, and "hot_until" in a watchlist entry keeps
 a page at the base interval through an event. Requests are conditional (ETag, Last-Modified) where
-the server supports it, and a 304 Not Modified is logged as unchanged.
+the server supports it, and a 304 Not Modified is logged as unchanged. "dated_list": true in a
+watchlist entry ignores the order of same-day items in a list of dated releases.
 """
 import argparse
 import datetime
@@ -192,14 +193,32 @@ def strip_chrome(s):
     return "".join(p.out)
 
 
-def text_hash(body, ctype):
+DATED_ITEM = re.compile(r'(?is)<li>\s*<span class="date">\s*(\d{1,2})/(\d{1,2})/(\d{4})\s*</span>.*?</li>')
+
+
+def settle_dated_list(s):
+    """Put a list of dated items (press releases) in a fixed order, and drop those with the oldest
+    date shown. Connecticut's server returns items that share a date in a different order on each
+    load, so they shuffle, and the oldest ones swap on and off the end of the page (2026-12-29).
+    New, reworded or withdrawn items with later dates still count as changes. Used for watchlist
+    entries with "dated_list": true."""
+    items = [((int(m[3]), int(m[1]), int(m[2])), m[0]) for m in DATED_ITEM.finditer(s)]
+    if len({d for d, _ in items}) < 2:
+        return s
+    oldest = min(d for d, _ in items)
+    return DATED_ITEM.sub(" ", s) + " ".join(t for d, t in sorted(items, reverse=True) if d > oldest)
+
+
+def text_hash(body, ctype, dated_list=False):
     """Hash of the visible text for HTML pages (so random IDs in markup don't count as changes);
-    the raw bytes for everything else."""
+    the raw bytes for everything else. dated_list: see settle_dated_list."""
     if "html" not in (ctype or ""):
         return hashlib.sha256(body).hexdigest()
     s = body.decode("utf-8", errors="replace")
     s = re.sub(r"(?is)<(script|style|noscript)[^>]*>.*?</\1>", " ", s)
     s = strip_chrome(s)
+    if dated_list:
+        s = settle_dated_list(s)
     s = re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", s))).strip()
     for rx in NOISE:
         s = rx.sub("~", s)
@@ -264,8 +283,9 @@ def one_round(watch, out, base=None):
                 last[r["slug"]] = r["text_sha256"]
     # Compare against the last saved copy, re-hashed with the current text_hash, so a change in how
     # pages are hashed (e.g. ignoring navigation) doesn't make every page look changed once.
+    dated = {w["slug"] for w in watch if w.get("dated_list")}
     for slug, (f, ctype) in last_file.items():
-        last[slug] = text_hash(f.read_bytes(), ctype)
+        last[slug] = text_hash(f.read_bytes(), ctype, slug in dated)
     with log.open("a") as lf:
         fetched = 0
         for w in watch:
@@ -288,7 +308,7 @@ def one_round(watch, out, base=None):
             if body is not None:
                 blocked = is_challenge(code, body, final)
                 sha = hashlib.sha256(body).hexdigest()
-                tsha = text_hash(body, ctype)
+                tsha = text_hash(body, ctype, w["slug"] in dated)
                 changed = tsha != last.get(w["slug"])
                 rec.update(sha256=None if blocked else sha, text_sha256=None if blocked else tsha,
                            bytes=len(body), content_type=ctype,

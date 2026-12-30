@@ -568,7 +568,8 @@
   "slug": "ct-sots-press-releases",
   "state": "CT",
   "url": "https://portal.ct.gov/sots/press-releases/2026-press-releases",
-  "why": "Secretary of the State releases: audit results, the RLA pilot"
+  "why": "Secretary of the State releases: audit results, the RLA pilot",
+  "dated_list": true
  },
  {
   "slug": "ct-uconn-audit-reports",
