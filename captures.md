@@ -995,6 +995,7 @@ Watched since 2026-12-22T17:35:26Z.
 | 2026-12-22T17:35:26Z | `605e9b34519fc258…` | [20261222T173526Z.html](captures/ne-sos-news-releases/20261222T173526Z.html) |
 | 2026-12-23T21:18:25Z | `b89f8d4f3cfb9650…` | [20261223T211825Z.html](captures/ne-sos-news-releases/20261223T211825Z.html) |
 | 2026-12-23T21:48:38Z | `5467d9ddee7a64f9…` | [20261223T214838Z.html](captures/ne-sos-news-releases/20261223T214838Z.html) |
+| 2026-12-30T05:21:41Z | `7ba81e5898afa9f8…` | [20261230T052141Z.html](captures/ne-sos-news-releases/20261230T052141Z.html) |
 
 ## NM: nm-election-audits
 
@@ -1026,6 +1027,7 @@ Watched since 2026-11-10T15:17:49Z.
 | 2026-12-15T09:47:11Z | `e768da9fb37ade15…` | [20261215T094711Z.html](captures/nm-elections/20261215T094711Z.html) |
 | 2026-12-22T14:34:43Z | `45000002916aad06…` | [20261222T143443Z.html](captures/nm-elections/20261222T143443Z.html) |
 | 2026-12-22T16:05:01Z | `5cdc7ecf75989ecd…` | [20261222T160501Z.html](captures/nm-elections/20261222T160501Z.html) |
+| 2026-12-30T17:23:56Z | `b74ef612f3379103…` | [20261230T172356Z.html](captures/nm-elections/20261230T172356Z.html) |
 
 ## NV: nv-rla
 

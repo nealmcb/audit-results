@@ -50,7 +50,7 @@ _Not yet confirmed by an official source:_
 
 ## Watched pages
 
-- <https://www.sos.nm.gov/voting-and-elections/> (auditor precinct selection by Nov 15; fetched regularly; 8 saved copies)
+- <https://www.sos.nm.gov/voting-and-elections/> (auditor precinct selection by Nov 15; fetched regularly; 9 saved copies)
 - <https://www.sos.nm.gov/voting-and-elections/election-audits/> (New Mexico's election audits page; fetched regularly; 1 saved copy)
 
 ## Data and sources

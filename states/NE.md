@@ -72,7 +72,7 @@ _Not yet confirmed by an official source:_
 
 ## Watched pages
 
-- <https://sos.nebraska.gov/news-releases> (Secretary of State news releases: the statewide manual audit results (2022's came Dec 14); fetched regularly; 3 saved copies)
+- <https://sos.nebraska.gov/news-releases> (Secretary of State news releases: the statewide manual audit results (2022's came Dec 14); fetched regularly; 4 saved copies)
 - <https://sos.nebraska.gov/elections> (2026 election documents, including the canvass book; fetched regularly; 1 saved copy)
 
 ## In the news

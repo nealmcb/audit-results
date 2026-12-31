@@ -60,7 +60,7 @@ These are the elements of [evidence-based elections](https://www.stat.berkeley.e
 | <a href="#rhode-island">Rhode Island</a> | 2 | ballot polling; batch comparison | 9% | 8.7% | 14–900 batches; draws |
 | <a href="#south-carolina">South Carolina</a> | 170 | hand count |  |  | 1–2 early-voting centers; precincts; precincts and early-voting centers; wards |
 | <a href="#tennessee">Tennessee</a> | 1 | re-tabulation on separate equipment (Tenn. Code 2-20-103) |  |  |   |
-| <a href="#texas">Texas</a> | 2 | ballot polling; hand count (sample) | 10% | 0.48% | 1,200 ballots |
+| <a href="#texas">Texas</a> | 14 | ballot polling; hand count (sample) | 10% | 0.48% | 7–1,200 ballots; voting sites and mail precincts |
 | <a href="#vermont">Vermont</a> | every contest | re-count of all ballots on the Secretary of State's auditing machines (17 V.S.A. 2493) |  |  | 7 towns |
 | <a href="#virginia">Virginia</a> | 1 | batch comparison | 10% |  |   |
 | <a href="#washington">Washington</a> | 6 | ballot comparison (Arlo) | 5% |  |   |
@@ -948,16 +948,30 @@ Sources: <https://www.williamsoncounty-tn.gov/DocumentCenter/View/29776/Tabulati
 | Contest | Where | How chosen | Margin (votes) | Diluted margin | Sample | Risk limit | Measured risk | Outcome |
 |---|---|---|---|---|---|---|---|---|
 | U.S. Senator | statewide | targeted | 1,205,314 | 11.2% | 1,200 ballots | 10% | 0.48% | risk limit met<sup><a href="#tx-1">1</a></sup> |
-| U.S. Senate; Chief Justice, Supreme Court; one local race per county | each county using electronic equipment | targeted<sup><a href="#tx-2">2</a></sup> |  |  |  |  |  | not found |
+| U.S. Senate; Chief Justice, Supreme Court; one local race per county | each county using electronic equipment | targeted<sup><a href="#tx-2">2</a></sup> |  |  |  |  |  | partly found (four counties) |
+| U.S. Senator | Dallas County | chosen by the Secretary of State | 1,205,314 | 11.2% | 16 voting sites and mail precincts (24,102 ballots) |  |  | matched<sup><a href="#tx-3">3</a></sup> |
+| Chief Justice, Supreme Court | Dallas County | chosen by the Secretary of State | 483,164 | 5.0% | 16 voting sites and mail precincts (24,102 ballots) |  |  | matched<sup><a href="#tx-3">3</a></sup> |
+| Dallas County Judge | Dallas County | chosen by the county | 309,165 | 40.3% | 16 voting sites and mail precincts (24,102 ballots) |  |  | matched<sup><a href="#tx-3">3</a></sup> |
+| U.S. Senator | Travis County | chosen by the Secretary of State | 1,205,314 | 11.2% | 9 voting sites and mail precincts (32,920 ballots) |  |  | matched<sup><a href="#tx-3">3</a></sup> |
+| Chief Justice, Supreme Court | Travis County | chosen by the Secretary of State | 483,164 | 5.0% | 9 voting sites and mail precincts (32,920 ballots) |  |  | matched<sup><a href="#tx-3">3</a></sup> |
+| U.S. Representative, District 11 | Travis County | chosen by the county | 44,315 | 18.9% | 9 voting sites and mail precincts (476 ballots) |  |  | matched<sup><a href="#tx-3">3</a></sup> |
+| U.S. Senator | Walker County | chosen by the Secretary of State | 1,205,314 | 11.2% | 7 voting sites and mail precincts (17,502 ballots) |  |  | matched<sup><a href="#tx-3">3</a></sup> |
+| Chief Justice, Supreme Court | Walker County | chosen by the Secretary of State | 483,164 | 5.0% | 7 voting sites and mail precincts (17,502 ballots) |  |  | matched<sup><a href="#tx-3">3</a></sup> |
+| State Representative, District 12 | Walker County | chosen by the county | 29,469 | 40.5% | 7 voting sites and mail precincts (17,502 ballots) |  |  | matched<sup><a href="#tx-3">3</a></sup> |
+| U.S. Senator | Concho County | chosen by the Secretary of State | 1,205,314 | 11.2% | 9 voting sites and mail precincts |  |  | matched<sup><a href="#tx-4">4</a></sup> |
+| Chief Justice, Supreme Court | Concho County | chosen by the Secretary of State | 483,164 | 5.0% | 9 voting sites and mail precincts |  |  | matched<sup><a href="#tx-3">3</a></sup> |
+| U.S. Representative, District 11 | Concho County | chosen by the county | 44,315 | 18.9% | 9 voting sites and mail precincts |  |  | matched<sup><a href="#tx-3">3</a></sup> |
 
 </div>
 
 <div class="table-notes">
 <p id="tx-1"><sup>1</sup> risk limit met; 7 sampled ballots not found, counted for the loser</p>
 <p id="tx-2"><sup>2</sup> targeted (statewide races by the Secretary of State; local race by each county)</p>
+<p id="tx-3"><sup>3</sup> hand count matched the machine count</p>
+<p id="tx-4"><sup>4</sup> matched except one line, apparently a typing error (44 machine, 4 hand)</p>
 </div>
 
-Sources: <https://content.govdelivery.com/attachments/TXSOS/2026/11/20/file_attachments/3866638/audit-report-Texas-November-3-2026-General-Election-2026-11-20T1544Z.xlsx>, <https://www.sos.state.tx.us/about/newsreleases/2026/111626.shtml>
+Sources: <https://36-156-343districtcourts.org/upload/page/6111/2026/HANDCOUNT.pdf>, <https://content.govdelivery.com/attachments/TXSOS/2026/11/20/file_attachments/3866638/audit-report-Texas-November-3-2026-General-Election-2026-11-20T1544Z.xlsx>, <https://votetravis.gov/wp-content/uploads/G26-Summary-Certification-of-PEHCA-Results.pdf>, <https://www.co.walker.tx.us/egov/documents/1796658485_60435.pdf>, <https://www.dallascountyvotes.org/wp-content/uploads/2026/12/Certification-of-Hand-Count-Dallas.pdf>, <https://www.sos.state.tx.us/about/newsreleases/2026/111626.shtml>
 
 ## Vermont
 

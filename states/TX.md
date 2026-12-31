@@ -110,6 +110,43 @@ observers confirm that the sample stayed random.
 
 Tom Green County's board noted serial numbers for three ballots it audited (6378, 306 and 372).
 
+### What did the counties' own hand counts find?
+
+Separately from the risk-limiting audit, every county that counts ballots electronically hand-counts
+all the ballots from a sample of early voting sites, election day sites and mail ballot precincts.
+The Secretary of State picks the places and two of the contests, and the county picks a third
+contested one. Each county must
+[post the results on its own website](https://www.txaceo.org/new-blog/texas-county-election-officials-conduct-post-election-audits-to-verify-security-accuracy-of-2026-general-election).
+We have found four counties' certifications so far:
+
+| County | Finished | Third contest | Ballots counted by hand | Differences |
+|---|---|---|---|---|
+| [Dallas](https://github.com/nealmcb/audit-results/blob/main/evidence/TX/dallas-county-2026-general-hand-count-audit.pdf) | Dec 16 | County Judge | 24,102 from 3 early voting sites, 5 election day sites and 8 mail precincts | none |
+| [Travis](https://github.com/nealmcb/audit-results/blob/main/evidence/TX/travis-county-2026-general-hand-count-audit.pdf) | Nov 20 | U.S. Representative, District 11 | 32,920 from 3 early voting sites, 3 election day sites and 3 mail precincts | none |
+| [Walker](https://github.com/nealmcb/audit-results/blob/main/evidence/TX/walker-county-2026-general-hand-count-audit.pdf) | Dec 4 | State Representative, District 12 | 17,502 from 1 early voting site, 3 election day sites and 3 mail precincts | none |
+| [Concho](https://github.com/nealmcb/audit-results/blob/main/evidence/TX/concho-county-2026-general-hand-count-audit.pdf) | Nov 16 | U.S. Representative, District 11 | 3 precincts, all methods of voting | one line, apparently a typing error |
+
+The ballot totals are our sums of the votes, undervotes and overvotes on each form. Concho's form
+gives Ken Paxton 44 machine-counted votes and 4 hand-counted votes on election day in precinct 407;
+every other line matches, so the 4 looks like a 44 with a digit missing.
+
+| Contest | Winner | Margin |
+|---|---|---|
+| U.S. Senator | James Talarico | 1,205,314 votes (11.2%) |
+| Chief Justice, Supreme Court | Maggie Ellis | 483,164 votes (4.9%) |
+| Dallas County Judge | Clay Jenkins | 309,165 votes (40.3%) |
+| U.S. Representative, District 11 | August Pfluger | 44,315 votes (18.9%) |
+| State Representative, District 12 | Trey Wharton | 29,469 votes (40.5%) |
+
+The margins below the first are computed from the vote totals given by Wikipedia
+([Chief Justice](https://en.wikipedia.org/wiki/2026_Texas_Supreme_Court_election),
+[Dallas County](https://en.wikipedia.org/wiki/2026_Dallas_County_elections),
+[Congress](https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Texas),
+[State House](https://en.wikipedia.org/wiki/2026_Texas_House_of_Representatives_election)).
+
+Wanted: the other counties' certifications, usually titled "Summary and Certification of
+Post-Election Hand Count Audit Results" and posted with each county's election results.
+
 ### What would make the evidence even stronger?
 
 A random sample is evidence about the records it was drawn from and compared with only if those
@@ -146,9 +183,13 @@ _Not yet confirmed by an official source:_
 
 ### Full calendar, Nov 10 – Jan 2027
 
+- **Nov 16**: Concho County finished its hand count audit of U.S. Senator, Chief Justice and U.S. Representative, District 11; all lines matched but one, apparently a typing error. · _official (county certification; [details](TX.md))_. <https://36-156-343districtcourts.org/upload/page/6111/2026/HANDCOUNT.pdf>
 - **Nov 18**: RLA seed generated, 2:30 pm CT (20:30 UTC), livestreamed; U.S. Senate contest; seed 55781838668306731400. · _official_. <https://www.sos.state.tx.us/about/newsreleases/2026/111626.shtml>
 - **Nov 19–20**: First statewide risk-limiting audit (SB 598 of 2021, as amended by SB 827 of 2025). · _official_. <https://www.sos.texas.gov/elections/forms/seminar/2026/planning-risk-limiting-audits.pdf>
+- **Nov 20**: Travis County finished its hand count audit of U.S. Senator, Chief Justice and U.S. Representative, District 11; no differences on 32,920 ballots. · _official (county certification; [details](TX.md))_. <https://votetravis.gov/wp-content/uploads/G26-Summary-Certification-of-PEHCA-Results.pdf>
 - **Dec 3**: State canvass deadline; earliest hand count audit deadline. · _computed_. <https://capitol.texas.gov/tlodocs/89R/billtext/html/SB00827F.htm>
+- **Dec 4**: Walker County finished its hand count audit of U.S. Senator, Chief Justice and State Representative, District 12; no differences on 17,502 ballots. · _official (county certification; [details](TX.md))_. <https://www.co.walker.tx.us/egov/documents/1796658485_60435.pdf>
+- **Dec 16**: Dallas County finished its hand count audit of U.S. Senator, Chief Justice and County Judge; no differences on 24,102 ballots. · _official (county certification; [details](TX.md))_. <https://www.dallascountyvotes.org/wp-content/uploads/2026/12/Certification-of-Hand-Count-Dallas.pdf>
 
 ## Watched pages
 
