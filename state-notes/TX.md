@@ -107,18 +107,49 @@ all the ballots from a sample of early voting sites, election day sites and mail
 The Secretary of State picks the places and two of the contests, and the county picks a third
 contested one. Each county must
 [post the results on its own website](https://www.txaceo.org/new-blog/texas-county-election-officials-conduct-post-election-audits-to-verify-security-accuracy-of-2026-general-election).
-We have found four counties' certifications so far:
+We have found sixteen counties' certifications so far:
 
 | County | Finished | Third contest | Ballots counted by hand | Differences |
 |---|---|---|---|---|
-| [Dallas](https://github.com/nealmcb/audit-results/blob/main/evidence/TX/dallas-county-2026-general-hand-count-audit.pdf) | Dec 16 | County Judge | 24,102 from 3 early voting sites, 5 election day sites and 8 mail precincts | none |
+| [Bexar](https://github.com/nealmcb/audit-results/blob/main/evidence/TX/bexar-county-2026-general-hand-count-audit-certification-pages.pdf) | Dec 3 | Bexar Appraisal District Director, Place 1 | 26,435 from 3 early voting sites, 4 election day sites and 6 mail precincts | 16 lines (see below) |
+| [Brazos](https://github.com/nealmcb/audit-results/blob/main/evidence/TX/brazos-county-2026-general-hand-count-audit.pdf) | Nov 10 | Brazos County Commissioner, Precinct 4 | 28,613 from 3 early voting sites, 3 election day sites and 3 mail precincts | one ballot missing (see below) |
+| [Concho](https://github.com/nealmcb/audit-results/blob/main/evidence/TX/concho-county-2026-general-hand-count-audit.pdf) | Nov 16 | U.S. Representative, District 11 | 3 precincts, all methods of voting | one line (see below) |
+| [Dallas](https://github.com/nealmcb/audit-results/blob/main/evidence/TX/dallas-county-2026-general-hand-count-audit.pdf) | Dec 16 | Dallas County Judge | 24,102 from 3 early voting sites, 5 election day sites and 8 mail precincts | none |
+| [Denton](https://github.com/nealmcb/audit-results/blob/main/evidence/TX/denton-county-2026-general-hand-count-audit.pdf) | Dec 2 | Denton County Judge | 20,223 (places not listed) | none |
+| [El Paso](https://github.com/nealmcb/audit-results/blob/main/evidence/TX/el-paso-county-2026-general-hand-count-audit.pdf) | Nov 17 | El Paso County Judge | 17,826 from 3 early voting sites, 3 election day sites and 3 mail precincts | none |
+| [Harris](https://github.com/nealmcb/audit-results/blob/main/evidence/TX/harris-county-2026-general-hand-count-audit.pdf) | Nov 18 | Railroad Commissioner | 35,766 from 3 early voting sites, 7 election day sites and 13 mail precincts | none |
+| [Hays](https://github.com/nealmcb/audit-results/blob/main/evidence/TX/hays-county-2026-general-hand-count-audit.pdf) | Nov 10 | Hays County Criminal District Attorney | 29,286 from 3 early voting sites, 3 election day sites and 3 mail precincts | none |
+| [Johnson](https://github.com/nealmcb/audit-results/blob/main/evidence/TX/johnson-county-2026-general-hand-count-audit-certification-pages.pdf) | Dec 14 | Commissioner of Agriculture | 14,245 from 3 early voting sites, 3 election day sites and 3 mail precincts | 41 lines (see below) |
+| [Kendall](https://github.com/nealmcb/audit-results/blob/main/evidence/TX/kendall-county-2026-general-hand-count-audit.pdf) | Nov 10 | Kendall County Justice of the Peace, Precinct 1 | 20,760 from 1 early voting site, 3 election day sites and 3 mail precincts | none |
+| [Lubbock](https://github.com/nealmcb/audit-results/blob/main/evidence/TX/lubbock-county-2026-general-hand-count-audit.pdf) | Nov 18 | Lubbock Central Appraisal District Director, Place 1 | 7,778 from 3 early voting sites, 3 election day sites and 3 mail precincts | none |
+| [Montgomery](https://github.com/nealmcb/audit-results/blob/main/evidence/TX/montgomery-county-2026-general-hand-count-audit.pdf) | Dec 9 | Montgomery County Judge | 64,025 from 3 early voting sites, 3 election day sites and 3 mail precincts | none |
+| [Tarrant](https://github.com/nealmcb/audit-results/blob/main/evidence/TX/tarrant-county-2026-general-hand-count-audit-certification-pages.pdf) | Dec 2 | White Settlement City Council, Place 1 | 34,092 from 3 early voting sites, 3 election day sites and 6 mail precincts | none |
 | [Travis](https://github.com/nealmcb/audit-results/blob/main/evidence/TX/travis-county-2026-general-hand-count-audit.pdf) | Nov 20 | U.S. Representative, District 11 | 32,920 from 3 early voting sites, 3 election day sites and 3 mail precincts | none |
 | [Walker](https://github.com/nealmcb/audit-results/blob/main/evidence/TX/walker-county-2026-general-hand-count-audit.pdf) | Dec 4 | State Representative, District 12 | 17,502 from 1 early voting site, 3 election day sites and 3 mail precincts | none |
-| [Concho](https://github.com/nealmcb/audit-results/blob/main/evidence/TX/concho-county-2026-general-hand-count-audit.pdf) | Nov 16 | U.S. Representative, District 11 | 3 precincts, all methods of voting | one line, apparently a typing error |
+| [Williamson](https://github.com/nealmcb/audit-results/blob/main/evidence/TX/williamson-county-2026-general-hand-count-audit.pdf) | Nov 13 | U.S. Representative, District 11 | 31,289 from 3 early voting sites, 3 election day sites and 3 mail precincts | 13 lines (see below) |
 
-The ballot totals are our sums of the votes, undervotes and overvotes on each form. Concho's form
-gives Ken Paxton 44 machine-counted votes and 4 hand-counted votes on election day in precinct 407;
-every other line matches, so the 4 looks like a 44 with a digit missing.
+The ballot totals are our sums of the figures on each form, and are approximate for Bexar and Hays.
+Twelve of the sixteen forms show exact matches or a single apparent typing error. The rest report
+small differences:
+
+- **Bexar:** the differences are all at two early voting sites. The largest for a candidate is 8
+  votes (James Talarico, 8,859 by machine and 8,867 by hand at the Igo Branch Library), and the
+  largest of all is 33 undervotes in the appraisal district contest there. The form gives no reason.
+- **Brazos:** the hand count found one ballot fewer than the machine count at the Memorial Student
+  Center, which the county reports as "Missing 1 ballot".
+- **Concho:** the form gives Ken Paxton 44 machine-counted votes and 4 hand-counted votes on election
+  day in precinct 407. Every other line matches, so the 4 looks like a 44 with a digit missing.
+- **Johnson:** the largest difference is 9 votes (Maggie Ellis, 57 by machine and 66 by hand at the
+  Rio Vista Civic Center). The county gives the reason as "Erroneously sorted, counted, or placed in
+  another ballot can".
+- **Williamson:** all but one of the differences are 1 or 2 votes. At one site the hand count gave
+  James Talarico 2 more votes and found 2 fewer overvotes. The exception is the mail ballots of
+  precinct 180, where the form gives Talarico 33 votes by machine and 23 by hand. The form gives no
+  reasons.
+
+Brazos and Johnson set a good example by publishing a reason next to each difference. Publishing what
+was found when each one was looked into, such as where a missing ballot turned up, would make these
+reports more useful still.
 
 | Contest | Winner | Margin |
 |---|---|---|
@@ -127,12 +158,34 @@ every other line matches, so the 4 looks like a 44 with a digit missing.
 | Dallas County Judge | Clay Jenkins | 309,165 votes (40.3%) |
 | U.S. Representative, District 11 | August Pfluger | 44,315 votes (18.9%) |
 | State Representative, District 12 | Trey Wharton | 29,469 votes (40.5%) |
+| Bexar Appraisal District Director, Place 1 | Diana Arévalo | 106,414 votes (28.2%) |
+| Brazos County Commissioner, Precinct 4 | Wanda J. Watson | 4,225 votes (31.6%) |
+| Denton County Judge | Andy Eads | 5,647 votes (1.5%) |
+| El Paso County Judge | Ricardo Samaniego | 80,673 votes (37.8%) |
+| Railroad Commissioner | Jon Rosenthal | 683,530 votes (7.0%) |
+| Hays County Criminal District Attorney | Alfonso Salazar | 29,109 votes (27.4%) |
+| Commissioner of Agriculture | Clayton Tucker | 457,641 votes (4.7%) |
+| Kendall County Justice of the Peace, Precinct 1 | Michele Van Stavern | 2,535 votes (44.8%) |
+| Lubbock Central Appraisal District Director, Place 1 | Scott M. Dinger | 14,349 votes (19.2%) |
+| Montgomery County Judge | Mark Keough | 78,539 votes (30.9%) |
+| White Settlement City Council, Place 1 | results not found yet | |
 
-The margins below the first are computed from the vote totals given by Wikipedia
-([Chief Justice](https://en.wikipedia.org/wiki/2026_Texas_Supreme_Court_election),
-[Dallas County](https://en.wikipedia.org/wiki/2026_Dallas_County_elections),
+The margin for U.S. Senator is from the risk-limiting audit report. The others are computed from
+vote totals, some of them unofficial, in these sources: Wikipedia for
+[Chief Justice](https://en.wikipedia.org/wiki/2026_Texas_Supreme_Court_election),
+[Railroad Commissioner](https://en.wikipedia.org/wiki/2026_Texas_Railroad_Commissioner_election),
+[Agriculture](https://en.wikipedia.org/wiki/2026_Texas_Commissioner_of_Agriculture_election),
 [Congress](https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Texas),
-[State House](https://en.wikipedia.org/wiki/2026_Texas_House_of_Representatives_election)).
+[State House](https://en.wikipedia.org/wiki/2026_Texas_House_of_Representatives_election) and
+[Dallas County](https://en.wikipedia.org/wiki/2026_Dallas_County_elections); county results for
+[Bexar](https://elections.bexar.gov/DocumentCenter/View/2168/November-3-2026-General-Election---Official-Results-PDF),
+[Denton](https://results.enr.clarityelections.com/TX/Denton/127398/),
+[El Paso](https://results.enr.clarityelections.com/TX/El_Paso/127348/),
+[Kendall](https://results.enr.clarityelections.com/TX/Kendall/127404/),
+[Lubbock](https://votelubbock.gov/wp-content/uploads/Cumulative-Results-11-10-2026-10-50-53-AM.pdf) and
+[Montgomery](https://elections.mctx.org/results/2026_November_Cumulative_Report.pdf);
+[WTAW](https://wtaw.com/latest-updates-2026-general-election-results/) for Brazos;
+and [TXElectionResults](https://txelectionresults.com/2026-general-election/races/1285653) for Hays.
 
 Wanted: the other counties' certifications, usually titled "Summary and Certification of
 Post-Election Hand Count Audit Results" and posted with each county's election results.

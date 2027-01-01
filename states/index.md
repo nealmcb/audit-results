@@ -51,7 +51,7 @@ title: States
 | [South Carolina](SC.md) | 3 | 2 |
 | [South Dakota](SD.md) | 0 | 1 |
 | [Tennessee](TN.md) | 2 | 0 |
-| [Texas](TX.md) | 11 | 4 |
+| [Texas](TX.md) | 23 | 4 |
 | [Utah](UT.md) | 4 | 0 |
 | [Vermont](VT.md) | 3 | 1 |
 | [Virginia](VA.md) | 5 | 1 |

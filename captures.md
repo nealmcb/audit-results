@@ -597,6 +597,8 @@ Watched since 2026-11-10T15:16:52Z.
 | 2026-11-20T00:56:54Z | `b354b00b3a134ab8…` | [20261120T005654Z.html](captures/ga-crawford-rla-notice/20261120T005654Z.html) |
 | 2026-12-11T23:20:10Z | `c2f6299f9a34a3fa…` | [20261211T232010Z.html](captures/ga-crawford-rla-notice/20261211T232010Z.html) |
 | 2026-12-16T15:27:39Z | `030ff774189434b1…` | [20261216T152739Z.html](captures/ga-crawford-rla-notice/20261216T152739Z.html) |
+| 2026-12-31T17:31:08Z | `8a4c03428ee5267f…` | [20261231T173108Z.html](captures/ga-crawford-rla-notice/20261231T173108Z.html) |
+| 2026-12-31T21:04:44Z | `c3ee30174045f36c…` | [20261231T210444Z.html](captures/ga-crawford-rla-notice/20261231T210444Z.html) |
 
 ## GA: ga-crawford-rla-results
 
@@ -612,6 +614,8 @@ Watched since 2026-11-20T02:47:53Z.
 | 2026-12-11T21:19:25Z | `30bbcb036fe93702…` | [20261211T211925Z.html](captures/ga-crawford-rla-results/20261211T211925Z.html) |
 | 2026-12-11T21:49:43Z | `f8682484e22122a9…` | [20261211T214943Z.html](captures/ga-crawford-rla-results/20261211T214943Z.html) |
 | 2026-12-16T13:57:28Z | `78823060686b0ea2…` | [20261216T135728Z.html](captures/ga-crawford-rla-results/20261216T135728Z.html) |
+| 2026-12-31T17:33:45Z | `80b7473d831cbcd4…` | [20261231T173345Z.html](captures/ga-crawford-rla-results/20261231T173345Z.html) |
+| 2026-12-31T21:04:49Z | `118424b23301b8c5…` | [20261231T210449Z.html](captures/ga-crawford-rla-results/20261231T210449Z.html) |
 
 ## GA: ga-forsyth-elections
 
