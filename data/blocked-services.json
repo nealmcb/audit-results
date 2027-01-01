@@ -42,6 +42,34 @@
       "what": "Georgia's ballot image audit release",
       "service": "Cloudflare",
       "result": "403 Forbidden"
+    },
+    {
+      "state": "TX",
+      "url": "https://elections.brazoscountytx.gov/wp-content/uploads/2026/11/PEHCA-certification-Nov2026.pdf",
+      "what": "Brazos County's hand count audit certification",
+      "service": "Cloudflare",
+      "result": "403 Forbidden"
+    },
+    {
+      "state": "TX",
+      "url": "https://www.hayscountytx.gov/DocumentCenter/View/5652/PEHCA-Summary-and-Certification-20261103-General",
+      "what": "Hays County's hand count audit certification",
+      "service": "Cloudflare",
+      "result": "403 Forbidden"
+    },
+    {
+      "state": "TX",
+      "url": "https://www.johnsoncountytx.org/home/showpublisheddocument/21850/639329239573000000",
+      "what": "Johnson County's hand count audit certification",
+      "service": "Akamai",
+      "result": "403 Forbidden"
+    },
+    {
+      "state": "TX",
+      "url": "https://www.wilcotx.gov/DocumentCenter/View/23066/November-3-2026-PECHA-Summary-and-Certification-14-11f",
+      "what": "Williamson County's hand count audit certification",
+      "service": "Cloudflare",
+      "result": "403 Forbidden"
     }
   ]
 }

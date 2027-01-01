@@ -192,6 +192,102 @@ def access_rows(watch, by):
     return rows, sorted(svc.get("other_pages", []), key=lambda o: (o["state"], o["url"]))
 
 
+# Dated findings for the Access page (checked 2026-12-31); sources are linked in the text.
+ACCESS_CASE = """## What it costs: one example from Texas
+
+Texas counties must hand count a sample of ballots after the election and post the results. By December
+31 we had found sixteen counties' reports for November 3 (see [Texas](states/TX.md)). We tested the
+sixteen links that day with a simple script:
+
+- **Twelve counties sent the file**: Bexar, Concho, Dallas, Denton, El Paso, Harris, Kendall, Lubbock,
+  Montgomery, Tarrant, Travis and Walker. Harris and Travis use Cloudflare, so a site can have that
+  protection and still serve its audit reports to everyone.
+- **Four refused it**: Brazos, Hays, Johnson and Williamson. Their web sites refused it on other
+  pages we tried too, so a script could not even find out that a report had been posted.
+
+For those four, an AI assistant working in a real browser found the pages and saved three files, and
+then its downloads stopped working. A volunteer had to fetch the rest by hand.
+
+How a report is posted matters too. Tarrant County's is a single 495 MB PDF. Its first 25 pages are the
+certification, in searchable text; the other 918 are scanned images with no text. Posting the
+certification as its own small file, next to the scans, would help anyone on a phone or a slow connection,
+and searchable text helps people who use screen readers.
+
+## Post it once, and nobody has to ask
+
+Running an audit is careful work, and the people who do it deserve credit for it. They get less than they
+should when the results are hard to find. Every extra step means fewer people see the work, and
+people who came to check, and perhaps to say thank you, leave frustrated instead. That does nothing for
+confidence, trust or appreciation, on either side.
+
+When election offices describe what makes this hard, they often point to outsiders: AI, bots, or people
+who send request after request for records. Those burdens are real, but putting the records on the web is often part of
+the cure.
+
+### Records requests
+
+Election offices have been flooded with public records requests since 2020, some of them copied from a
+template and some apparently meant to disrupt. Others come from people who simply could not find a
+record online. The U.S. Election Assistance Commission suggests an online "Public Records Reading Room" for
+documents people often ask for, and says that by anticipating what the public needs, "election officials
+can save valuable time for themselves and their constituents"
+([EAC best practices](https://www.eac.gov/sites/default/files/electionofficials/Public_Records_Requests_Best_Practices_508.pdf)).
+New Jersey's 2024 law calls for records to be posted on a public web site where feasible, and lets
+officials direct requesters there
+([CEIR](https://electioninnovation.org/wp-content/uploads/CEIR_Public-Records-Requests-Brief_June-2024.pdf)).
+
+There is room to grow. In a 2024 national survey of local election officials, 83% favored charging extra
+fees for unduly burdensome requests, while 48% favored posting commonly requested records online and 39%
+were neutral
+([Elections & Voting Information Center](https://www.pdx.edu/evic/blog/unduly-burdensome-public-records-requests-and-their-effects-local-election-officials)).
+Posting won't stop every request, but an audit report on an open page is one that nobody needs to ask
+for, and a link answers the next ten people who do.
+
+### Artificial intelligence
+
+Concern about artificial intelligence is now part of how election offices talk about their web sites. In
+October 2026, Georgia's Secretary of State looked into an AI agent run by Anthropic and found that it had
+reached only information that was already public. He also said of AI, "that is one of the things that
+keeps us up at night"
+([Georgia Public Broadcasting](https://www.gpb.org/news/2026/10/27/ai-company-anthropic-only-accessed-free-public-election-info-says-georgia-secretary)).
+(This site is built with Claude, which Anthropic makes.)
+
+Protecting voter registration systems and lookup tools from abuse is necessary, and attacks are real: on
+Election Day an election office reported a failed attempt to break in to its online services
+([Nextgov/FCW](https://www.nextgov.com/cybersecurity/2026/11/election-office-reports-failed-attempts-hack-its-online-services/417021/)).
+Audit notices and results are different. They are published so that people will read, copy and check
+them, and it does no harm if a program reads them too.
+
+Refusing programs also turns away more than AI: archives, news alerts, researchers, and simple scripts
+like ours, which uses no AI to fetch pages. And it can send voters who ask an AI assistant about an
+election to older or less reliable sources.
+
+Often nobody at the office chose this. None of the refusals we have seen gives AI as the reason, and
+other surveys point to default settings:
+
+- A check of 51 state and DC election sites on November 13, 2026 found that 16 turned away a simple AI
+  agent, while only two states' published rules for robots blocked AI assistants in general. The authors
+  note that AI services on a security company's approved list may still get through
+  ([X1Y1](https://dev.to/x1y1co/can-an-ai-assistant-read-your-election-office-we-checked-all-50-states-dc-and-35-countries-4aa6)).
+- A study of state and local .gov sites in October 2026 found 20 election offices whose rules shut out
+  ChatGPT's search while letting Google in. Across all the governments it found doing this, about half
+  had the identical file, apparently a web platform's default
+  ([Josh Blackburn](https://joshblackburn.co/studies/ai-crawler-access/)).
+
+## What election offices can do
+
+- **Ask your web vendor** whether audit, results and public notice pages are behind a bot check, and have
+  those pages exempted. Keep the protection on forms, logins and lookup tools.
+- **Post audit notices, reports and worksheets as soon as they are final**, without waiting for a request,
+  and when a request does bring out a record others may want, post that too.
+- **If traffic is the worry, limit the rate** instead of refusing every program, or post the files where
+  copying is welcome, such as a public file repository.
+- **Post the summary as its own small, searchable file**, with the scans and any spreadsheet alongside.
+- **Keep the address of each report stable**, and list all audit reports on one page.
+- **Test it**: ask someone outside the office to download the report with a simple script.
+"""
+
+
 def access_md(watch, by):
     """The site-wide page on pages that turn away our automatic capture program."""
     rows, other = access_rows(watch, by)
@@ -246,9 +342,7 @@ def access_md(watch, by):
            "Internet Archive's [Wayback Machine](https://web.archive.org/).",
            "- **Asking the office**: for the file itself, for a plain feed of updates, or for audit "
            "pages to be left open to archiving; and, where needed, a public records request.\n",
-           "Election offices could make all of this easier by exempting their audit and results "
-           "pages from bot checks, or by posting audit files where archiving is allowed, such as a "
-           "public file repository.\n",
+           ACCESS_CASE,
            "## Help wanted\n",
            "Most useful: people who can save a page from their own browser when it changes, such "
            "as the day results are expected to be posted, and send us the file. See "
